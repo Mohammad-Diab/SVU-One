@@ -7,13 +7,65 @@
       "date": "2026-12-06",
       "until": "2026-12-20",
       "rules": 1,
-      "title": { "ar": "خبر تجريبي لنسخ التجربة", "en": "A test news item for test builds" },
+      "title": {
+        "ar": "خبر تجريبي لنسخ التجربة",
+        "en": "A test news item for test builds"
+      },
       "text": {
         "ar": "هذا الخبر يظهر في نسخ التجربة فقط، للتأكد من أن أخبار التطبيق تصل وتظهر.\n- يفتح وحده مرة واحدة\n- ويبقى في قائمة **أخبار التطبيق**",
         "en": "This item shows in test builds only, to check that the app's news arrives and shows.\n- It opens by itself once\n- It stays in the **app news** list"
       },
-      "link": { "label": { "ar": "صفحة التطبيق", "en": "The app's page" }, "url": "https://github.com/Mohammad-Diab/SVU-One" },
-      "when": { "fact": "channel", "op": "is", "value": "beta" }
+      "link": {
+        "label": {
+          "ar": "صفحة التطبيق",
+          "en": "The app's page"
+        },
+        "url": "https://github.com/Mohammad-Diab/SVU-One"
+      },
+      "when": {
+        "fact": "channel",
+        "op": "is",
+        "value": "beta"
+      }
+    },
+    {
+      "id": "beta-test-2026-12-06-b",
+      "date": "2026-12-06",
+      "until": "2026-12-20",
+      "rules": 1,
+      "title": {
+        "ar": "خبر تجريبي ثان",
+        "en": "A second test news item"
+      },
+      "text": {
+        "ar": "خبر ثان لنسخ التجربة، بلا رابط، لتجربة قائمة الأخبار وعدّها.",
+        "en": "A second item for test builds, with no link, to try the news list and its count."
+      },
+      "when": {
+        "fact": "channel",
+        "op": "is",
+        "value": "beta"
+      }
+    },
+    {
+      "id": "beta-test-2026-12-06-c",
+      "date": "2026-12-06",
+      "until": "2026-12-20",
+      "rules": 1,
+      "dismissible": false,
+      "title": {
+        "ar": "خبر تجريبي ثالث",
+        "en": "A third test news item"
+      },
+      "text": {
+        "ar": "هذا الخبر لا يغلق بزر الرجوع ولا بمفتاح Esc، بل بزره **إغلاق** فقط.",
+        "en": "This item does not close with Back or Esc, only with its own **Close** button."
+      },
+      "when": {
+        "fact": "channel",
+        "op": "is",
+        "value": "beta"
+      }
     }
   ]
 }
