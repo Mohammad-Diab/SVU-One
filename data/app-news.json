@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "items": [],
+  "targeted": [
+    {
+      "id": "beta-test-2026-12-06",
+      "date": "2026-12-06",
+      "until": "2026-12-20",
+      "rules": 1,
+      "title": { "ar": "خبر تجريبي لنسخ التجربة", "en": "A test news item for test builds" },
+      "text": {
+        "ar": "هذا الخبر يظهر في نسخ التجربة فقط، للتأكد من أن أخبار التطبيق تصل وتظهر.\n- يفتح وحده مرة واحدة\n- ويبقى في قائمة **أخبار التطبيق**",
+        "en": "This item shows in test builds only, to check that the app's news arrives and shows.\n- It opens by itself once\n- It stays in the **app news** list"
+      },
+      "link": { "label": { "ar": "صفحة التطبيق", "en": "The app's page" }, "url": "https://github.com/Mohammad-Diab/SVU-One" },
+      "when": { "fact": "channel", "op": "is", "value": "beta" }
+    }
+  ]
+}
