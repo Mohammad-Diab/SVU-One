@@ -66,6 +66,33 @@
         "op": "is",
         "value": "beta"
       }
+    },
+    {
+      "id": "beta-test-2026-12-06-d",
+      "date": "2026-12-06",
+      "until": "2026-12-20",
+      "rules": 1,
+      "image": "svu-one-card.png",
+      "title": {
+        "ar": "خبر تجريبي بصورة",
+        "en": "A test news item with a picture"
+      },
+      "text": {
+        "ar": "خبر رابع لنسخ التجربة، فيه صورة فوق النص، لتجربة عرض الصور في الأخبار.",
+        "en": "A fourth item for test builds, with a picture above the text, to try pictures in the news."
+      },
+      "link": {
+        "label": {
+          "ar": "صفحة التطبيق",
+          "en": "The app's page"
+        },
+        "url": "https://github.com/Mohammad-Diab/SVU-One"
+      },
+      "when": {
+        "fact": "channel",
+        "op": "is",
+        "value": "beta"
+      }
     }
   ]
 }
