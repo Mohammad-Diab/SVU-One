@@ -6,7 +6,7 @@
   const translations = {
     "ar": {
       "videoEyebrow": "بالفيديو",
-      "videoTitle": "تعرّف على SVU One",
+      "videoTitle": "جولة في SVU One",
       "videoDescription": "شاهد ما يقدمه التطبيق.",
       "watchYouTube": "شاهد على YouTube",
       "playVideo": "تشغيل فيديو SVU One",
@@ -16,17 +16,17 @@
       "news": "أخبار التطبيق",
       "releaseNotes": "ما الجديد؟",
       "releaseLabel": "الإصدار",
-      "lastKnown": "آخر إصدار معروف؛ تعذّر التحقق من إصدار أحدث.",
+      "lastKnown": "آخر إصدار معروف؛ تعذر التحقق من إصدار أحدث.",
       "verified": "أحدث إصدار مستقر.",
       "heroFirst": "جامعتك",
       "heroSecond": "في مكان واحد",
-      "intro": "مقرراتك ومحاضراتك ومواعيدك، معاً في تطبيق واحد لطلاب الجامعة الافتراضية السورية.",
+      "intro": "مقرراتك ومحاضراتك ومواعيدك، معا في تطبيق واحد لطلاب الجامعة الافتراضية السورية.",
       "independentShort": "تطبيق مستقل، غير تابع للجامعة الافتراضية السورية.",
       "free": "مجاني للاستخدام الشخصي",
       "oneLogin": "دخول واحد لمواقع الجامعة",
       "downloadTitle": "تنزيل التطبيق",
       "platforms": "أنظمة التشغيل",
-      "dailyTitle": "دراستك، أكثر تنظيماً",
+      "dailyTitle": "دراستك، أكثر تنظيما",
       "coursesTitle": "المقررات والوظائف",
       "coursesText": "ملفات مقرراتك ووظائفك في متناول يدك.",
       "lecturesTitle": "المحاضرات",
@@ -37,7 +37,7 @@
       "questionsTitle": "أسئلة شائعة",
       "questionsIntro": "إجابات تساعدك على البدء.",
       "qArchitecture": "كيف أختار نسخة Windows؟",
-      "aArchitectureStore": "من متجر Microsoft، تحصل على النسخة المناسبة لجهازك تلقائياً.",
+      "aArchitectureStore": "من متجر Microsoft، تحصل على النسخة المناسبة لجهازك تلقائيا.",
       "aArchitectureSystemIntro": "لمعرفة النسخة المناسبة لجهازك عند التنزيل المباشر:",
       "systemStepSettings": "الإعدادات",
       "systemStepSystem": "النظام",
@@ -48,13 +48,13 @@
       "aArchitectureAI": "ميزات الذكاء الاصطناعي متاحة في نسخة Windows x64 فقط.",
       "qStore": "ما الفرق بين المتجر والتنزيل المباشر؟",
       "aStoreInstall": "التطبيق نفسه في الحالتين: يمكنك تثبيته من متجر Microsoft أو تنزيل ملف التثبيت مباشرة.",
-      "aStoreUpdates": "تصلك التحديثات تلقائياً، سواء ثبّت التطبيق من المتجر أو بالتنزيل المباشر.",
+      "aStoreUpdates": "تصلك التحديثات تلقائيا، سواء كان التثبيت من المتجر أو بالتنزيل المباشر.",
       "qOther": "هل يتوفر التطبيق للهواتف والأنظمة الأخرى؟",
-      "aOther": "التطبيق متاح على Windows وAndroid، وستتوفر نسخ macOS وLinux وiOS لاحقاً.",
+      "aOther": "التطبيق متاح على Windows وAndroid وLinux، وستتوفر نسختا macOS وiOS لاحقا.",
       "qSync": "لماذا يطلب التطبيق حساب Google؟",
-      "aSync": "المزامنة ميزة اختيارية تستخدم حسابك في Google ومجلداً خاصاً بالتطبيق في Google Drive لمزامنة مواعيدك والوظائف التي علّمتها مُسلَّمة وتعديلات الجدول والإشعارات المقروءة بين أجهزتك.",
+      "aSync": "المزامنة ميزة اختيارية تستخدم حسابك في Google ومجلدا خاصا بالتطبيق في Google Drive لمزامنة مواعيدك وحالة تسليم الوظائف وتعديلات الجدول والإشعارات المقروءة بين أجهزتك.",
       "syncPrivacy": "تفاصيل المزامنة في سياسة الخصوصية",
-      "independent": "تطبيق مستقل، غير تابع للجامعة الافتراضية السورية ولا يمثّلها.",
+      "independent": "تطبيق مستقل، غير تابع للجامعة الافتراضية السورية ولا يمثلها.",
       "github": "GitHub",
       "privacy": "الخصوصية",
       "telegram": "تيليغرام",
@@ -68,44 +68,53 @@
       "installer": "تنزيل",
       "requires": "Windows 10 أو أحدث",
       "requiresAndroid": "Android 8 أو أحدث",
+      "requiresLinux": "نظام 64 بت: Ubuntu 22.04 أو Debian 12 أو Fedora 36، أو أحدث",
       "siteVersion": "آخر تحديث {version}",
-      "mirrorTelegram": "لم يعمل التنزيل؟ نزّله من تيليغرام",
-      "andAlso": "وأيضاً",
-      "installApk": "كيف أثبّت ملف APK؟",
-      "qApk": "كيف أثبّت ملف APK على Android؟",
-      "aApkOpen": "نزّل الملف، ثم افتحه من الإشعارات أو من مجلد التنزيلات.",
+      "mirrorTelegram": "لم يعمل التنزيل؟ يمكنك التنزيل من تيليغرام",
+      "andAlso": "وأيضا",
+      "installApk": "ما خطوات تثبيت ملف APK؟",
+      "qApk": "ما خطوات تثبيت ملف APK على Android؟",
+      "aApkOpen": "بعد تنزيل الملف، افتحه من الإشعارات أو من مجلد التنزيلات.",
       "aApkAllow": "إن سألك الهاتف، اسمح بالتثبيت من هذا المصدر، ثم اضغط «تثبيت».",
-      "aApkUpdates": "نسخة APK لا تتحدث تلقائياً، فنزّل الملف الجديد مع كل إصدار. وحين يصل التطبيق إلى Google Play تستطيع أن تحدّثه من المتجر دون حذفه.",
+      "aApkUpdates": "نسخة APK لا تتحدث تلقائيا، فيلزم تنزيل الملف الجديد مع كل إصدار. وحين يصل التطبيق إلى Google Play تستطيع تحديثه من المتجر دون حذفه.",
       "aApkRequires": "يعمل التطبيق على Android 8 أو أحدث.",
+      "qLinux": "ما خطوات تشغيل التطبيق على Linux؟",
+      "aLinuxAllow": "بعد تنزيل الملف، افتح خصائصه، ومن «الأذونات» اسمح بتشغيله برنامجا. أو اكتب في الطرفية:",
+      "aLinuxOpen": "انقر الملف مرتين لفتح التطبيق.",
+      "aLinuxExtract": "إن لم يفتح التطبيق، فاكتب في الطرفية:",
+      "aLinuxUpdates": "تصلك التحديثات تلقائيا بدءا من الإصدار التالي.",
+      "aLinuxRequires": "يعمل التطبيق على أنظمة 64 بت: Ubuntu 22.04 أو Debian 12 أو Fedora 36، أو أحدث.",
+      "aLinuxAI": "ميزات الذكاء الاصطناعي غير متاحة في نسخة Linux.",
+      "runLinux": "ما خطوات تشغيل التطبيق؟",
       "armHint": "لأجهزة ARM، يرجى التحقق من التوافق في متجر Microsoft.",
-      "soon": "قريباً",
-      "soonOther": "نسخة {platform} ستتوفر لاحقاً.",
+      "soon": "قريبا",
+      "soonOther": "نسخة {platform} ستتوفر لاحقا.",
       "follow": "تابع أخبار التطبيق على تيليغرام",
       "googlePlay": "التنزيل من Google Play",
       "apk": "تنزيل APK",
-      "apkSoon": "تنزيل APK (قريباً)",
-      "playSoon": "Google Play (قريباً)",
+      "apkSoon": "تنزيل APK (قريبا)",
+      "playSoon": "Google Play (قريبا)",
       "playHelp": "ساعدنا للوصول إلى Google Play",
       "playHelpSmall": "ساعدنا للوصول إلى",
-      "playHelpIntro": "يحتاج التطبيق إلى مختبرين على Google Play قبل أن يُنشر للجميع. إن كان معك هاتف أندرويد، انضم في خطوتين:",
+      "playHelpIntro": "يحتاج التطبيق إلى مختبرين على Google Play قبل نشره للجميع. إن كان معك هاتف أندرويد، انضم في خطوتين:",
       "playStepGroup": "انضم إلى مجموعة المختبرين بحساب Google نفسه الذي على هاتفك.",
       "playJoinGroup": "الانضمام إلى المجموعة",
-      "playStepOptIn": "افتح صفحة الاختبار واضغط «Become a tester»، ثم نزّل التطبيق من Google Play وأبقه على هاتفك 14 يوماً.",
+      "playStepOptIn": "افتح صفحة الاختبار واضغط «Become a tester»، ثم احصل على التطبيق من Google Play وأبقه على هاتفك 14 يوما.",
       "playOptIn": "فتح صفحة الاختبار",
       "close": "إغلاق",
       "appStore": "التنزيل من App Store",
       "downloadPlatform": "تنزيل نسخة {platform}",
-      "missingAsset": "التنزيل المباشر غير متاح حالياً. يمكنك استخدام متجر Microsoft.",
+      "missingAsset": "التنزيل المباشر غير متاح حاليا. يمكنك استخدام متجر Microsoft.",
       "releases": "صفحة الإصدارات",
       "themeDark": "تفعيل المظهر الداكن",
       "themeLight": "تفعيل المظهر الفاتح",
       "title": "SVU One | تطبيق طلاب الجامعة الافتراضية السورية",
-      "description": "SVU One: جامعتك في مكان واحد. نزّل التطبيق المناسب لجهازك.",
+      "description": "تطبيق SVU One: جامعتك في مكان واحد. اختر النسخة المناسبة لجهازك.",
       "languageLabel": "اللغة",
       "chooseVersion": "أي نسخة أختار؟",
       "downloadWindows": "تنزيل Windows",
       "otherVersions": "نسخ Windows الأخرى",
-      "notAvailable": "غير متاح حالياً"
+      "notAvailable": "غير متاح حاليا"
     },
     "en": {
       "videoEyebrow": "See it in action",
@@ -153,7 +162,7 @@
       "aStoreInstall": "Both install the same app: use Microsoft Store or download the installer directly.",
       "aStoreUpdates": "Updates arrive automatically, whichever installation method you choose.",
       "qOther": "Is the app available on phones and other operating systems?",
-      "aOther": "The app is available on Windows and Android; versions for macOS, Linux and iOS are planned for later.",
+      "aOther": "The app is available on Windows, Android and Linux; macOS and iOS versions are planned for later.",
       "qSync": "Why does the app ask for a Google account?",
       "aSync": "Sync is an optional feature that uses your Google account and a private folder for the app in Google Drive to sync your events, assignments marked as handed in, timetable changes and read notices between your devices.",
       "syncPrivacy": "Sync details in the privacy policy",
@@ -171,6 +180,7 @@
       "installer": "Download",
       "requires": "Windows 10 or later",
       "requiresAndroid": "Android 8 or later",
+      "requiresLinux": "64-bit Ubuntu 22.04, Debian 12 or Fedora 36, or later",
       "siteVersion": "Last updated {version}",
       "mirrorTelegram": "Download not working? Get it from Telegram",
       "andAlso": "And also",
@@ -180,6 +190,14 @@
       "aApkAllow": "If the phone asks, allow installs from this source, then tap Install.",
       "aApkUpdates": "The APK does not update itself, so download the new file with each release. When the app reaches Google Play, you can update it from the store without removing it.",
       "aApkRequires": "The app runs on Android 8 or later.",
+      "qLinux": "How do I run the app on Linux?",
+      "aLinuxAllow": "After downloading the file, open its Properties and, under Permissions, allow it to run as a program. Or type in a terminal:",
+      "aLinuxOpen": "Double-click the file to open the app.",
+      "aLinuxExtract": "If the app doesn't open, type in a terminal:",
+      "aLinuxUpdates": "From the next release on, updates arrive automatically.",
+      "aLinuxRequires": "The app runs on 64-bit Ubuntu 22.04, Debian 12 or Fedora 36, or later.",
+      "aLinuxAI": "AI features aren't available in the Linux version.",
+      "runLinux": "How do I run the app?",
       "armHint": "For ARM devices, check compatibility in Microsoft Store.",
       "soon": "Coming soon",
       "soonOther": "The {platform} version is planned for later.",
@@ -474,6 +492,7 @@
     if (!Object.values(entry).some(value => safeURL(value))) return renderSoon(content, platform);
     const heading = el("div", "platform-intro");
     heading.append(el("strong", "", names[platform]), el("span", "status ins-pill ins-pill--ok", t("available")));
+    if (platform === "linux") heading.append(el("span", "requirements", t("requiresLinux")));   // the systems the AppImage runs on (glibc 2.35+)
     content.append(heading);
     const stack = el("div", "download-stack");
     if (platform === "android") {
@@ -487,6 +506,17 @@
       stack.append(link(t(platform === "ios" ? "appStore" : "downloadPlatform", { platform: names[platform] }), entry.store || entry.download, "button primary", platform === "ios" ? "store" : "download"));
     }
     content.append(stack);
+    if (platform === "linux") {   // the steps to run the AppImage, in the questions (as the Android pane's APK help)
+      const help = el("a", "arch-help", t("runLinux"));
+      help.href = "#run-linux";
+      help.addEventListener("click", () => {
+        const details = $("#run-linux");
+        runningAnimations.get(details)?.cancel();
+        delete details.dataset.expanded;
+        details.open = true;
+      });
+      content.append(help);
+    }
     content.append(link(t("follow"), "https://t.me/SVUOne", "store-hint"));
   }
   // The Google Play mark in its own colours (only to say where the button leads), drawn inline: the sprite's icons are one-colour strokes.

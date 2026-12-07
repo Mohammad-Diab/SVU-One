@@ -5,7 +5,7 @@ window.SVU_CONFIG = {
   repository: "https://github.com/Mohammad-Diab/SVU-One",
   releaseApi: "https://api.github.com/repos/Mohammad-Diab/SVU-One/releases/latest",
   // Last known version; download URLs always resolve to the latest release.
-  fallbackVersion: "1.2.1",
+  fallbackVersion: "1.3.0",
   windows: {
     store: "https://apps.microsoft.com/detail/9P0MXPKXVJ01",
     x64: "https://github.com/Mohammad-Diab/SVU-One/releases/latest/download/SvuOne-Setup.exe",
@@ -15,7 +15,7 @@ window.SVU_CONFIG = {
   android: { apk: "https://github.com/Mohammad-Diab/SVU-One/releases/latest/download/SvuOne-Android.apk", store: null }, // TODO: Google Play
   // This site's own version, shown small in the footer so a report can say which page the student saw. Bump it with every change to the site
   // (date, then .2, .3 … for more changes the same day).
-  siteVersion: "2026-11-23",
+  siteVersion: "2026-12-07",
   // The second download place: the pinned Telegram post with this release's files (GitHub's file server and the Microsoft Store do not work from Syria).
   // Point it at the new post with every release.
   telegramFiles: "https://t.me/SVUOne/19",
@@ -28,6 +28,6 @@ window.SVU_CONFIG = {
     days: 14
   },
   macos: { download: null },          // TODO: macOS download / release page
-  linux: { download: null },          // TODO: Linux download / release page
+  linux: { download: "https://github.com/Mohammad-Diab/SVU-One/releases/latest/download/SvuOne-linux-x64.AppImage" }, // the AppImage (1.3.0+)
   ios: { store: null }                // TODO: App Store
 };
