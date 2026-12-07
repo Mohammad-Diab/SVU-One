@@ -18,7 +18,7 @@ window.SVU_CONFIG = {
   siteVersion: "2026-12-07",
   // The second download place: the pinned Telegram post with this release's files (GitHub's file server and the Microsoft Store do not work from Syria).
   // Point it at the new post with every release.
-  telegramFiles: "https://t.me/SVUOne/19",
+  telegramFiles: "https://t.me/SVUOne/28",
   // Google Play closed test: while android.store is null, the Android tab offers a "help us reach Google Play" dialog with these two steps.
   playTesting: {
     group: "https://groups.google.com/g/svu-one-testers",

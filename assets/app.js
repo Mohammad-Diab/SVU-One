@@ -516,6 +516,8 @@
         details.open = true;
       });
       content.append(help);
+      const mirror = telegramMirror();   // the files on Telegram too, as on the Windows and Android panes
+      if (mirror) return content.append(mirror);
     }
     content.append(link(t("follow"), "https://t.me/SVUOne", "store-hint"));
   }
