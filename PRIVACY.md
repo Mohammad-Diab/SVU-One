@@ -1,13 +1,13 @@
 # سياسة خصوصية SVU One
 
-آخر تحديث: 21 تشرين الثاني 2026
+آخر تحديث: 7 كانون الأول 2026
 
 SVU One تطبيق مستقل لنظامَي Windows وAndroid، وليس منتجاً رسمياً من الجامعة الافتراضية السورية ولا يتبع لها. يجمع ما يحتاجه الطالب من مواقع الجامعة في مكان واحد على جهازه.
 
 ## الخلاصة
 
 - كل ما يقرؤه التطبيق يبقى على جهازك. ليس للتطبيق خادم خاص، ولا يجمع إحصاءات استخدام، ولا يعرض إعلانات، ولا يتتبّعك.
-- كلمة المرور لا تُرسَل إلا إلى مواقع الجامعة عند تسجيل الدخول.
+- كلمة المرور لا تُرسَل إلا إلى مواقع الجامعة عند تسجيل الدخول، ولا تُحفظ في مدير كلمات المرور على هاتفك إلا إذا اخترت ذلك.
 - المزامنة مع Google Drive اختيارية، ونسختها محفوظة في حسابك على Google ومحمية به.
 - الذكاء الاصطناعي في التطبيق (في نسخة Windows) يعمل على جهازك بالكامل، ولا يخرج منه صوت ولا صورة.
 
@@ -20,6 +20,8 @@ SVU One تطبيق مستقل لنظامَي Windows وAndroid، وليس منت
 **على Windows:** يُحفظ ذلك كله في مجلد التطبيق داخل حسابك على Windows‏ (`%LOCALAPPDATA%\SvuOne`). كلمة المرور والبيانات الدراسية والبريد تُحفظ مشفّرة بحماية Windows نفسها (DPAPI)، فلا تُقرأ إلا من حسابك على هذا الجهاز.
 
 **على Android:** يُحفظ ذلك كله في مساحة التطبيق الخاصة على الهاتف، ولا تصل إليها التطبيقات الأخرى. كلمة المرور والبيانات الدراسية تُحفظ مشفّرة (AES-256) بمفتاح يُنشأ في مخزن مفاتيح Android ولا يخرج منه. النسخ الاحتياطي التلقائي لبيانات التطبيق معطّل. أما نقل البيانات إلى هاتف جديد عبر Android فقد ينقل الملفات غير المشفّرة، كالإعدادات ومرفقات البريد، ولا يمكن فتح كلمة المرور والبيانات المشفّرة على هاتف آخر، فتسجّل الدخول من جديد.
+
+**حفظ كلمة المرور في مدير كلمات المرور (اختياري، على Android):** بعد أول تسجيل دخول يعرض Android حفظ كلمة المرور في مدير كلمات المرور على هاتفك، مثل مدير كلمات المرور في Google. إن وافقت، يحفظها مدير كلمات المرور في حسابك لديه وتنطبق عليها سياسة الخصوصية الخاصة به، ويعرضها التطبيق عليك عند تسجيل الدخول التالي فلا تكتبها. وإن لم توافق، تبقى كلمة المرور في التطبيق وحده.
 
 ## إلى أين يتصل التطبيق
 
@@ -73,14 +75,14 @@ SVU One تطبيق مستقل لنظامَي Windows وAndroid، وليس منت
 
 # SVU One Privacy Policy
 
-Last updated: 21 November 2026
+Last updated: 7 December 2026
 
 SVU One is an independent app for Windows and Android. It is not an official product of the Syrian Virtual University and is not part of it. It brings what a student needs from the university's sites into one place on their device.
 
 ## In short
 
 - Everything the app reads stays on your device. The app has no server of its own, collects no usage statistics, shows no ads and does not track you.
-- Your password is sent only to the university's sites, when signing in.
+- Your password is sent only to the university's sites, when signing in, and is saved in your phone's password manager only if you choose to.
 - Syncing with Google Drive is optional; its copy is kept in your Google account and protected by it.
 - The app's AI (in the Windows version) runs entirely on your PC; no sound or picture leaves it.
 
@@ -93,6 +95,8 @@ SVU One is an independent app for Windows and Android. It is not an official pro
 **On Windows:** all of it is kept in the app's folder in your Windows profile (`%LOCALAPPDATA%\SvuOne`). The password, the study data and the mail are encrypted with Windows' own protection (DPAPI), so only your Windows account on this PC can read them.
 
 **On Android:** all of it is kept in the app's private storage on the phone, which other apps cannot reach. The password and the study data are encrypted (AES-256) with a key created in the Android Keystore that never leaves it. Automatic backup of the app's data is turned off. Android's transfer to a new phone may still move the unencrypted files, such as the settings and mail attachments; the password and the encrypted data cannot be opened on another phone, so you sign in again there.
+
+**Saving the password in your password manager (optional, on Android):** after your first sign-in, Android offers to save the password in your phone's password manager, such as Google Password Manager. If you agree, the password manager keeps it in your account there, under its own privacy policy, and the app offers it to you at your next sign-in so you need not type it. If you decline, the password stays in the app only.
 
 ## What the app connects to
 
