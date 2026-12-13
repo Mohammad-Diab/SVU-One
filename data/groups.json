@@ -1,14 +1,1284 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-13",
   "programs": {
     "ITE": {
-      "specialties": {},
-      "courses": [],
-      "general": []
+      "specialties": {
+        "ML": "تعلم الآلة"
+      },
+      "courses": [
+        {
+          "code": "ACV601",
+          "name": "الرؤية الحاسوبية (باللغة الإنكليزية)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/ILWQwwOv09bEZqXgAUxGoW",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "AIP601",
+          "name": "معالجة الصورة الرقمية (باللغة الإنكليزية)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/CvmE6DlqoP8A8846DXUlCK",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "AML601",
+          "name": "تعلم الآلة",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/BitwyutjNxwF4nqbgbQvRp",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "ANL601",
+          "name": "معالجة اللغات الطبيعية",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/Gf0kORICzGJLjKTp0SXqYN",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "ANN601",
+          "name": "الشبكات العصبونية والمنطق العائم",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/BRNIoRLx8goEPc9P9eeAFf",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "BAI501",
+          "name": "الذكاء الصنعي",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/Kiq1pF50n4pDcruliQjbyo",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/LHQKYQLrEtU5qGMX3mBYh8",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+-476jPHXl-5hYTc0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BAS401",
+          "name": "بنى جبرية",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/Dr1nlPGopzfG0Wif0Wo8Zx",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/JJPR7k7I9duAyGa4w0rEuG",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+xOrnBn2726AxMGJk",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BAU501",
+          "name": "أوتومات ولغات صورية",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/HrWmC3lZd5VA86RfaLRRCP",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/JE1M0EDmIgCJXDF7GefYnp",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+eSGu-NlP5PFmMWJk",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BCA501",
+          "name": "بنيان الحاسوب (1)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/KXoodlNdqOF2vqlvAVbXlJ",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/GQ8zKp8sZkVBKSnESoC4gg",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+NykWwdxZQ9wxYjI0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BCG601",
+          "name": "البيانيات",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/DxSFKnoUvSrKjhms4lUWSw",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/ImQVl37e6Db2aY4L90yma7",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+HzPV8Qq5kawyNjI0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BCM601",
+          "name": "المترجمات",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/FKtkvh0gt0RDmXh5SlElAY",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/DcamVcRelI9KIT6fnZ2WwT",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+aXlg1edXXTgyZmFk",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BDA501",
+          "name": "بنى المعطيات والخوارزميات (1)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/H4q8mzV269zFKKwXbETNvy",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/Bq249YaPPeF6Mq3yMoQMM1",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+dTIEWu-ZNHBhZDM8",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BDB501",
+          "name": "نظم قواعد البيانات (1)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/K4PMrvDVEZPLYTaXo1zEol",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/KkGFGKxPk2sBSnAtfVxkGt",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+l9u3OgKA0FFmYzM8",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BDBL501",
+          "name": "مخبر نظم قواعد البيانات (1)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/F3VHKuSHc664Vf1j7e5kkb",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/D8RQ3HhhDwN6O7jJRymuC7",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+GtGNVc07vM0xZmM0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BDM501",
+          "name": "الرياضيات المتقطعة",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/IzilckIoGhJ5GcY4Li8yuI",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/GQJfa4kjHl9CbfdkpVExQM",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+1XTdv1R3kuxlZGE0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BEC401",
+          "name": "الدارات الإلكترونية",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/L9v9NWCWY6n5u3wHUf6uYv",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/KjVWUBlWjbAFvoscZUWFfs",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+tKwTRoJWKKg0OTlk",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BIA601",
+          "name": "الخوارزميات الذكية",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/HoO8Nu3nzuh9RidwaRtTbq",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/JO0EEp6Ad7WLTt93C83Da1",
+              "label": "مع د. عصام"
+            }
+          ]
+        },
+        {
+          "code": "BID601",
+          "name": "تحليل وتصميم نظم المعلومات",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/GA4ZlW0o17a0A5s7XsTmzS",
+              "label": "SVU.ITE.2022/2023"
+            }
+          ]
+        },
+        {
+          "code": "BIS601",
+          "name": "أمن نظم المعلومات",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/Fu2HPKxIGVL0zpFboRbZNS",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/DNbLc9MIAyc5qOlt9TzTiC",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "BLA401",
+          "name": "الجبر الخطي",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/EpR282gd7zuFkEel9Lexxz",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/L2H932ZsGG857ybnPso1bZ",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+cKJLTAQ8fycyZDU0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BLC401",
+          "name": "الدارات المنطقية",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/BSkzbRpIaaj2VS79ngVYkh",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/INXEfnJlgnD7D8JCnin2Av",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+d-WXbxQLUDI0ZDFk",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BMA401",
+          "name": "التحليل الرياضي (1)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/Cxn8eqw4brY8LioBbrz55v",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/Lhp2ld8XhI4Ll6lj7OHCOf",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+BZRfjIEVR7dlMDA0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BMA402",
+          "name": "التحليل الرياضي (2)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/K6B0o1TwZAr7DScR5YlRId",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/G0BbNsKcBUc12JNV5cLsUe",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+8GQQ3rIUI040MDJk",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BMM601",
+          "name": "نظم الوسائط المتعددة",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/D3bz25P9dfWG7QvMxNZcY0",
+              "label": "SVU.ITE.2022/2023"
+            }
+          ]
+        },
+        {
+          "code": "BMP601",
+          "name": "برمجة تطبيقات النقال",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/JFBmXVf5BakLB5oekBQKXw",
+              "label": "SVU.ITE.2022/2023"
+            }
+          ]
+        },
+        {
+          "code": "BNA401",
+          "name": "تحليل عددي",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/HBqzCtmNLpbEFhSDreKtFc",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/HYBg0Piw1X04WhV5US1qnw",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+kjgvpjUubydiNGZk",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BNT501",
+          "name": "الشبكات الحاسوبية (1)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/J0DYP7haPR304bIwnecKjs",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/E3a4HoXuUzhHS5aszIsr8R",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+wwSrBCHkDvQxNTM0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BOS501",
+          "name": "نظم التشغيل (1)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/CmGo8U4BlYdBkAyApnOroA",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/DURo4mwWVcZ8kQnl4m1HCu",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+y-rb8IpXOfo4Y2Q0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BOSL501",
+          "name": "مخبر نظم التشغيل (1)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/DXoI5pH8OERGabs6EWg521",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/FA4dpiD3jQ17pk6C0GrLWP",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+Nm25Whbh1Bw0MWZk",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BPG401",
+          "name": "برمجة (1)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/HbOtIBtbuDs7V2bEPA5OZW",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/DX7MurRjPIeIcmiSP57wfW",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+z_2z8mf32YdjZDM0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BPG402",
+          "name": "برمجة (2)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/KFk6CgMtzwfLO7EWhQif2d",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/GLLENTOOGNqLtI6cX1TIz0",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+wlBiZgFsFo4zNGI0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BPG601",
+          "name": "برمجة (3)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/FKX256Z54i5CDigWpZrNzz",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/GgDNzt1VnFXIWFlbjYO5KK",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+U02JzdwgU6NkNDk0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BPH401",
+          "name": "الفيزياء",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/DfZeYc0TaVGGKrpRAhSP89",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+6kHPY5vV0J43OGRk",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BPR601",
+          "name": "مشروع (1)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/CtjJnHVhLgQ66FbgA2bLDK",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/GYlHc2GnIap67NUliMdiCt",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "BPR602",
+          "name": "مشروع (2)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/BfwJZ52EZHc10MPwu1QLCw",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/GrOu6NW1hhK83rQZX0pScw",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "BPS601",
+          "name": "الاحتمالات والإحصاء",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/GqwkAm2Nsvx2n82FiOrqjZ",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/KoaRSxaOKbHGRrLnRX9FO9",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+Mz61XhdaUIMwMWY0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BSE601",
+          "name": "هندسة البرمجيات (1)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/JsJGcnvjawTG3eMW4yD8nl",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/B5MFtefFCm75sW0AtNxcgV",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+S_N5AVPAidtjYjY0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BSM601",
+          "name": "النمذجة، والمحاكاة والتحقق",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/D7VoyPG7llpCTogLb9vXVw",
+              "label": "مسار تعلم الآلة"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/B9070ZccPjMCMNPdsLcXGQ",
+              "label": "SVU.ITE.2022/2023"
+            }
+          ]
+        },
+        {
+          "code": "BSP501",
+          "name": "معالجة إشارة",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/CrSMDg0XTj16gp8YzDjjif",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/GoYMLrFdEf8B7tpWkIMncA",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+B__uZzE9W3VmMDdk",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BTS501",
+          "name": "نظم الاتصالات",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/FRyHuK9UGDXLJ0UlpVyRdG",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/LJMrj9bldEJ6wtHa7reVtm",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+o2_lJiNYhTswNWI0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BWP401",
+          "name": "برمجة الويب (1)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/DUVDSbCh9466nyE3yB4R71",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/H88m3btLWfF8WX01fxyMK4",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+L55nRhxh9EszOGM8",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "BWP501",
+          "name": "برمجة الويب (2)",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/FGE7iX0mMvpJD6RiRCsIyn",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/HKgDp8vK5RtHceK73ugMKo",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+Crx93VgPjtwzNjQ0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "GAC501",
+          "name": "المحاسبة",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/LQJ2aHuniYPD7PHrh5EBHO",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/CSwnkgjb2qJDfWFJI6wtAy",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+3NSOhID7UGBkYzg8",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "GCS301",
+          "name": "مهارات الحاسوب",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/HQKpVNSTrT94vbvjYT3Ekz",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/EmSnxsWWrazLAyDfyUoAwK",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+jOS1EQJJ93kzN2M0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "GEN301",
+          "name": "اللغة الإنكليزية ( 1 )",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/IpfzIIsOoCa63TrLFjIKZw",
+              "label": "All English SVU Exp"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/DmE35HzLx9ADsau2SOVw0t",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+0nI7Iq9LHjJlZDFk",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "GEN401",
+          "name": "اللغة الإنكليزية ( 2 )",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/KxodzRxIXW313SSfCH8bZe",
+              "label": "All English SVU Exp"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/JGV6i9A9pi7BXJnGnsMkmE",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+vEntL4pjP5A2MjU0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "GEN501",
+          "name": "اللغة الإنكليزية ( 3 )",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/LHK4sgayoKuHLcuMWPM4di",
+              "label": "All English SVU Exp"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/F1j0HDnRbcc607H99Da71R",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+QuMJslZLgcxlZDk0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "GEN502",
+          "name": "اللغة الإنكليزية ( 4 )",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/G5K6hKzXviF1PQQuxDh8zM",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+ByjOqgl1JCYxNDVk",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "GEN601",
+          "name": "اللغة الإنكليزية ( 5 )",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/ITwkKvlqUUH6CudE25iOnp",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+VPfwBcZdVdEzZDg0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "GEP601",
+          "name": "نظرية المعرفة وعلوم الحاسوب",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/JtNp0eKszux4wAi8ddlo3Z",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/IYoOlBKJTrh5rVPBvDJ3ch",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "GET601",
+          "name": "أخلاقيات المهنة والمجتمع",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/BxrmRs88U2sBK18bdSxu2O",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/EcO7Tkd6qXc2jlcXgixbjl",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "GMN401",
+          "name": "أساسيات الإدارة",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/DhxtMOHnLAjJHVSLhVZEX1",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/FkJRcNsDgiqBQIPMUb7Zd2",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+Rd5Xc0dD3x81ODc0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "GOE301",
+          "name": "مدخل إلى التعلم الإلكتروني",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/L2425SQdUFN5W03t1ARYwz",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/HwrPuIhQDAU1eYA3v1Ar6Q",
+              "label": "مجتمع SVU ITE"
+            },
+            {
+              "kind": "telegram",
+              "url": "https://t.me/+AfRNVGgsTVNjMWU0",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "GPM601",
+          "name": "إدارة المشاريع المعلوماتية",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/Gm4ygQWyFe8IPyKJIRHf9V",
+              "label": "SVU.ITE.2022/2023"
+            }
+          ]
+        },
+        {
+          "code": "GTW301",
+          "name": "مهارات التواصل والكتابة العلمية",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/I5bZTq5HQ139dCXCV9QN30",
+              "label": "SVU.ITE.2022/2023"
+            },
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/HFdtCqcD8OS370zV4V2PYo",
+              "label": "مجتمع SVU ITE"
+            }
+          ]
+        },
+        {
+          "code": "MBC601",
+          "name": "إنترنت الأشياء وسلاسل الكتل",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/JZZ4vbu4qcvBnlldtZz46s",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "MDA601",
+          "name": "تحليل البيانات الضخمة",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/GZaM2ujcp20IjBuDjXGQXF",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "MDL601",
+          "name": "التعلم العميق",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/Jg2J3mMJPy35jXs2LSRW8a",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        },
+        {
+          "code": "SIR601",
+          "name": "استرجاع المعلومات",
+          "links": [
+            {
+              "kind": "whatsapp",
+              "url": "https://chat.whatsapp.com/GGzLbhClc3e6ZQPd4rtHLd",
+              "label": "مسار تعلم الآلة"
+            }
+          ]
+        }
+      ],
+      "general": [
+        {
+          "name": "SVU.ITE.2022/2023",
+          "kind": "telegram",
+          "url": "https://t.me/SVU_ITE_2022_2023",
+          "label": "قناة"
+        },
+        {
+          "name": "SVU.ITE.2022/2023",
+          "kind": "telegram",
+          "url": "https://t.me/SVUInformationEngineering",
+          "label": "مجموعة"
+        },
+        {
+          "name": "SVU.ITE.2022/2023",
+          "kind": "facebook",
+          "url": "https://www.facebook.com/groups/617273412862189"
+        },
+        {
+          "name": "SVU ITE",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/LIk3cyn5YQRBaBfqjXFIZ9",
+          "label": "مجتمع"
+        },
+        {
+          "name": "SVU ITE",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/Gq8X5VKSUn7KpAgJAfgbz9"
+        },
+        {
+          "name": "SVU ITE",
+          "kind": "telegram",
+          "url": "https://t.me/+qtQDOv41eLs1NzA0"
+        },
+        {
+          "name": "الجامعة الافتراضية السورية SVU الهندسة المعلوماتية ITE",
+          "kind": "facebook",
+          "url": "https://www.facebook.com/groups/421643010605693"
+        },
+        {
+          "name": "روابط للمعلوماتية ITE",
+          "kind": "telegram",
+          "url": "https://t.me/SvuIteLink",
+          "label": "قناة روابط"
+        },
+        {
+          "name": "روابط للمعلوماتية ITE 2",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/HreCNTUldDwHsUkrCZdfCF"
+        },
+        {
+          "name": "كيف أدرس مواد ال ITE",
+          "kind": "telegram",
+          "url": "https://t.me/Study_ITE_With_Sedra",
+          "label": "قناة"
+        },
+        {
+          "name": "Information Technology",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/GLuSPk4Llul34pgno5BNkK"
+        },
+        {
+          "name": "IT Chat",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/KMOaN4FHwGf6COh8KRJbmB"
+        },
+        {
+          "name": "Information Technology",
+          "kind": "telegram",
+          "url": "https://t.me/information_technology79",
+          "label": "قناة"
+        },
+        {
+          "name": "Students Group 1 -ITE-",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/IGjKhcsif6oLmk0vAoQ9Cf"
+        },
+        {
+          "name": "Students Group 2- ITE -",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/E4EEoQNWZS45LEN8LsPoaR"
+        },
+        {
+          "name": "Students Group - ITE -",
+          "kind": "telegram",
+          "url": "https://t.me/+QAU9MXA4O1g3ZGY0"
+        },
+        {
+          "name": "الإجازة في الهندسة المعلوماتية ITE",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/Kh1qN7cAnOXBCXEP4lvomA"
+        },
+        {
+          "name": "Software Development",
+          "kind": "telegram",
+          "url": "https://t.me/+49nmsLa1rqE0YmY0"
+        },
+        {
+          "name": "SVU-ITE",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/I96aqIYMGA98RDA7RDtaqg"
+        },
+        {
+          "name": "SVU-ITE Chat",
+          "kind": "telegram",
+          "url": "https://t.me/svu_ite_chat"
+        },
+        {
+          "name": "Svu Ite Students F23",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/GplKfF9j9rbHz5F9kTEEA5"
+        },
+        {
+          "name": "RAFD ITE",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/BltjdTPk6vD13f6fkMeqqd"
+        },
+        {
+          "name": "RAFD \"SVU\"",
+          "kind": "telegram",
+          "url": "https://t.me/RAFD_SVU6",
+          "label": "مجتمع"
+        },
+        {
+          "name": "RAFD رفد",
+          "kind": "telegram",
+          "url": "https://t.me/RAFD_SVU",
+          "label": "قناة"
+        },
+        {
+          "name": "ITE_KERNAL",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/Ga55BqAOMBB0LcOCed3Ejr",
+          "label": "نقاش"
+        },
+        {
+          "name": "ITE_KERNAL",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/Bbx8qJxQMpQG66AAyRKgJ5",
+          "label": "مجتمع المواد"
+        },
+        {
+          "name": "CRAZY TECH ACADEMY",
+          "kind": "telegram",
+          "url": "https://t.me/CrazyTechTeam",
+          "label": "ملفات"
+        },
+        {
+          "name": "CRAZY TECH ACADEMY",
+          "kind": "telegram",
+          "url": "https://t.me/CrazyTechTeam2",
+          "label": "نقاش"
+        },
+        {
+          "name": "CRAZY TECH ACADEMY",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/DkrQcbG5olF7i9rQ97twrN",
+          "label": "نقاش"
+        },
+        {
+          "name": "CRAZY TECH ACADEMY",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/CaKfSVJ66nVDyZCMlVmA7x",
+          "label": "طلاب S25"
+        },
+        {
+          "name": "CRAZY TECH ACADEMY",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/K1yaSyRTOIu5qUvrunZ7Si",
+          "label": "مجتمع المواد"
+        },
+        {
+          "name": "كل مواد اختصاص تعلم الآلة",
+          "kind": "whatsapp",
+          "url": "https://chat.whatsapp.com/HAbcApYB5CP4fqLgAMEfnr"
+        },
+        {
+          "name": "ملفات مواد اختصاص تعلم الآلة",
+          "kind": "telegram",
+          "url": "https://t.me/airahmaml",
+          "label": "قناة"
+        },
+        {
+          "name": "ITE_KERNAL",
+          "kind": "telegram",
+          "url": "https://t.me/ITE_Kernal",
+          "label": "قناة"
+        },
+        {
+          "name": "ITE_KERNAL",
+          "kind": "telegram",
+          "url": "https://t.me/ITE_Kernal_Group",
+          "label": "ملفات وملخصات"
+        }
+      ]
     }
   },
-  "general": [],
+  "general": [
+    {
+      "name": "خدمات الجامعة الافتراضية 2",
+      "kind": "whatsapp",
+      "url": "https://chat.whatsapp.com/J0zMuumuLj6HWUa2GS7oeJ",
+      "label": "أسئلة الخدمات"
+    },
+    {
+      "name": "All English SVU Exp",
+      "kind": "whatsapp",
+      "url": "https://chat.whatsapp.com/HSGy2Dy9qzmKpA7fhPO6TS",
+      "label": "مجتمع مواد الإنكليزي"
+    },
+    {
+      "name": "تحديد المستوى SVU Exp",
+      "kind": "whatsapp",
+      "url": "https://chat.whatsapp.com/Egeo1pFu65W5cL3i59Iwjl",
+      "label": "امتحان تحديد المستوى"
+    }
+  ],
   "submitForm": {
     "url": "https://docs.google.com/forms/d/e/1FAIpQLSeifVoqosasY0tkDyXHPGajsdF1dXzTnTeR8tPLKdxUnKchUQ/viewform",
     "courseField": "entry.202991284"

@@ -1,6 +1,38 @@
 {
  "rules": 1,
  "courses": {
+  "ANN601": [
+   {
+    "file": "ANN601.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 156
+   }
+  ],
+  "BDA501": [
+   {
+    "file": "BDA501.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 224
+   }
+  ],
+  "BDB501": [
+   {
+    "file": "BDB501.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 202
+   }
+  ],
+  "BDBL501": [
+   {
+    "file": "BDBL501.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 274
+   }
+  ],
   "BIA601": [
    {
     "file": "BIA601.json",
@@ -9,12 +41,132 @@
     "count": 308
    }
   ],
+  "BID601": [
+   {
+    "file": "BID601.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 289
+   }
+  ],
+  "BIS601": [
+   {
+    "file": "BIS601.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 223
+   }
+  ],
   "BMM601": [
    {
     "file": "BMM601.json",
     "title": "مراجعة المحاضرات",
     "updated": "2026-11-27",
     "count": 301
+   }
+  ],
+  "BMP601": [
+   {
+    "file": "BMP601.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 205
+   }
+  ],
+  "BNT501": [
+   {
+    "file": "BNT501.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 282
+   }
+  ],
+  "BOS501": [
+   {
+    "file": "BOS501.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 279
+   }
+  ],
+  "BPG601": [
+   {
+    "file": "BPG601.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 185
+   }
+  ],
+  "BSE601": [
+   {
+    "file": "BSE601.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 204
+   }
+  ],
+  "BWP401": [
+   {
+    "file": "BWP401.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 241
+   }
+  ],
+  "BWP501": [
+   {
+    "file": "BWP501.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 270
+   }
+  ],
+  "GCS301": [
+   {
+    "file": "GCS301.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 214
+   }
+  ],
+  "GET601": [
+   {
+    "file": "GET601.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 312
+   }
+  ],
+  "GMN401": [
+   {
+    "file": "GMN401.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 204
+   }
+  ],
+  "GOE301": [
+   {
+    "file": "GOE301.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 142
+   }
+  ],
+  "GPM601": [
+   {
+    "file": "GPM601.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 280
+   }
+  ],
+  "MDA601": [
+   {
+    "file": "MDA601.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-13",
+    "count": 200
    }
   ],
   "PT": [
