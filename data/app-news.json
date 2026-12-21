@@ -1,5 +1,16 @@
 {
   "version": 1,
-  "items": [],
+  "items": [
+    {
+      "id": "telegram-channel",
+      "date": "2026-12-21",
+      "title": { "ar": "قناة SVU One على تيليغرام", "en": "SVU One on Telegram" },
+      "text": {
+        "ar": "تابع قناة التطبيق لتصلك الإصدارات الجديدة، وشروحات الميزات، والأسئلة التدريبية والمجموعات التي نضيفها.",
+        "en": "Follow the app's channel for new versions, feature guides, and the practice questions and groups we add."
+      },
+      "link": { "label": { "ar": "فتح القناة", "en": "Open the channel" }, "url": "https://t.me/SVUOne" }
+    }
+  ],
   "targeted": []
 }
