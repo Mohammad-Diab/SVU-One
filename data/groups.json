@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-26",
   "programs": {
     "ITE": {
       "specialties": {
@@ -1255,6 +1255,12 @@
           "kind": "telegram",
           "url": "https://t.me/ITE_Kernal_Group",
           "label": "ملفات وملخصات"
+        },
+        {
+          "name": "Sh +Gh",
+          "kind": "telegram",
+          "url": "https://t.me/+ZiAddN0XMT0zYjM8",
+          "label": "مواضيع لكل مقرر"
         }
       ]
     }
