@@ -3228,7 +3228,7 @@
   {
    "id": "bia601-229",
    "kind": "single",
-   "text": "في استراتيجية Ant-quality تكون الزيادة على الحافة:",
+   "text": "في كود المحاضرة، تكون الزيادة على الحافة في استراتيجية Ant-quality:",
    "choices": [
     "Q",
     "Q/distance",
@@ -3242,7 +3242,7 @@
   {
    "id": "bia601-230",
    "kind": "single",
-   "text": "في استراتيجية Ant-density تكون الزيادة:",
+   "text": "في كود المحاضرة، تكون الزيادة في استراتيجية Ant-density:",
    "choices": [
     "Q/distance(i,j)",
     "Q",
