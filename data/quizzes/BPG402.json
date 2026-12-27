@@ -65,7 +65,7 @@
    "choices": [
     "سطر واحد: ‎Welcome to\\nOOP‎!",
     "سطران: ‎Welcome to‎ ثم ‎{0}‎!",
-    "سطران: ‎Welcome to‎ ثم OOP!",
+    "سطران: ‎Welcome to‎ ثم ‎OOP!‎",
     "سطر واحد: ‎Welcome to OOP‎!"
    ],
    "answer": 2,
@@ -2751,7 +2751,7 @@
   {
    "id": "bpg402-166",
    "kind": "single",
-   "text": "ماذا تفعل العملية += في هذا السطر؟",
+   "text": "ماذا تفعل العملية ‎+=‎ في هذا السطر؟",
    "images": [
     {
      "image": "images/bpg402-166-1.png",

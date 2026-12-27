@@ -1,0 +1,1010 @@
+{
+ "rules": 1,
+ "course": "SIR601",
+ "title": "أسئلة من دورات سابقة",
+ "credits": [],
+ "questions": [
+  {
+   "id": "sir601-h-ch1_1",
+   "kind": "single",
+   "text": "ما الكلمة التي لا علاقة لها باسترجاع المعلومات؟",
+   "choices": [
+    "Term",
+    "Relevance",
+    "Query",
+    "Proof"
+   ],
+   "answer": 3,
+   "topic": "مقدمة إلى استرجاع المعلومات (CH1)"
+  },
+  {
+   "id": "sir601-h-ch1_2",
+   "kind": "single",
+   "text": "يقوم نظام استرجاع المعلومات IR بالبحث المطابق لكلمات استعلام المستخدم في الوثائق:",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "topic": "مقدمة إلى استرجاع المعلومات (CH1)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch1_4",
+   "kind": "single",
+   "text": "ما الكلمة المناسبة للفراغ:\nAn ___ is the topic about which the user desires to know more",
+   "choices": [
+    "effectiveness",
+    "ad hoc retrieval",
+    "information need",
+    "precision"
+   ],
+   "answer": 2,
+   "topic": "مقدمة إلى استرجاع المعلومات (CH1)"
+  },
+  {
+   "id": "sir601-h-ch1_5",
+   "kind": "single",
+   "text": "ما الكلمة المناسبة للفراغ:\nThe simplest form of document retrieval is for a computer to do this sort of linear scan\n‎through documents known as ___________‎",
+   "choices": [
+    "Terms",
+    "incidence matrix",
+    "index",
+    "Grepping"
+   ],
+   "answer": 3,
+   "topic": "مقدمة إلى استرجاع المعلومات (CH1)"
+  },
+  {
+   "id": "sir601-h-ch2_1",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch2_1-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+   ],
+   "answer": 0,
+   "why": {
+    "image": "images/sir601-h-ch2_1-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "النموذج البولياني (CH2)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch2_2",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch2_2-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+   ],
+   "answer": 2,
+   "topic": "النموذج البولياني (CH2)"
+  },
+  {
+   "id": "sir601-h-ch2_3",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch2_3-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "(0,0,1,0) → (0,1,0,0) → (0,1,1,0)→ (0,0,0,1) → (0,0,1,1) → (0,1,0,1) → (0,1,1,1) → (1,0,0,0) → (1,0,1,0) → (1,1,0,0) → (1,1,1,0)",
+    "(0,0,1,0) → (0,1,0,0) → (0,1,1,0)→ (0,0,0,1) → (0,0,1,1) → (0,1,0,1) → (0,1,0,1) → (1,0,0,0) → (1,0,1,0) → (1,0,0,0) → (1,1,1,0)",
+    "(0,0,1,0) → (0,1,0,0) → (0,1,1,0)→ (0,0,0,1) → (0,0,1,1) → (0,1,0,1) → (1,1,1,1) → (1,0,0,0) → (1,0,1,0) → (0,1,0,0) → (1,1,1,0)",
+    "(0,0,1,0) → (0,1,0,0) → (0,1,1,0)→ (0,1,0,1) → (0,0,1,1) → (0,1,0,1) → (1,1,1,1) → (1,0,0,0) → (1,0,1,0) → (1,1,0,0) → (1,1,1,0)"
+   ],
+   "answer": 0,
+   "topic": "النموذج البولياني (CH2)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch2_4",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch2_4-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14",
+    "1,2,3,5,6,7,8,10,12,14",
+    "1,2,3,4,5,6,7,8,12,14",
+    "1,2,3,4,5,7,8,10,12,14"
+   ],
+   "answer": 0,
+   "topic": "النموذج البولياني (CH2)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch2_5",
+   "kind": "single",
+   "text": "ليكن لدينا الوثائق التالية:\nDoc 1 breakthrough drug for schizophrenia\nDoc 2 new schizophrenia drug\nDoc 3 new approach for treatment of schizophrenia\nDoc 4 new hopes for schizophrenia patients\nما هو جواب الاستعلام:\nfor AND NOT (drug OR approach)",
+   "choices": [
+    "Doc4",
+    "Doc3",
+    "Doc2",
+    "Doc1"
+   ],
+   "answer": 0,
+   "topic": "النموذج البولياني (CH2)"
+  },
+  {
+   "id": "sir601-h-ch2_8",
+   "kind": "single",
+   "text": "ما هو شكل الفصل النظامي المكافئ للاستعلام التالي:\n‎(cat OR bat) AND NOT (dog or mat)‎",
+   "choices": [
+    "cat AND (NOT dog) AND (NOT mat)) OR (cat AND bat AND (NOT dog))",
+    "(cat AND (NOT dog) AND (NOT mat)) OR (bat AND (NOT mat) AND (NOT dog))",
+    "(cat AND bat AND (NOT dog)) OR (cat AND bat AND (NOT mat))",
+    "None of the choices"
+   ],
+   "answer": 1,
+   "topic": "النموذج البولياني (CH2)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch3_1",
+   "kind": "single",
+   "text": "ليكن الاستعلام:\n‎(k1 or k2 or k3) and (not k4 or k5)‎\nوالوثيقة:\nD: (0.8, 0.1, 0.0, 0.0, 1.0)\nيكون التشابه بين الاستعلام والوثيقة وفق النموذج البولياني الموسع:",
+   "choices": [
+    "0.6",
+    "0.5",
+    "0.3",
+    "غير ذلك"
+   ],
+   "answer": 0,
+   "why": {
+    "image": "images/sir601-h-ch3_1-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "النموذج البولياني الموسع (CH3)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch3_2",
+   "kind": "single",
+   "text": "ليكن الاستعلام:\n‎(k1 or k2 or not k3) and (not k4 or k5)‎\nوالوثيقة:\nD: (0.8, 0.1, 0.0, 0.0, 1.0)\nيكون التشابه بين الاستعلام والوثيقة وفق النموذج البولياني الموسع:",
+   "choices": [
+    "0.6",
+    "0.5",
+    "0.3",
+    "غير ذلك"
+   ],
+   "answer": 3,
+   "why": {
+    "image": "images/sir601-h-ch3_2-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "النموذج البولياني الموسع (CH3)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch3_3",
+   "kind": "single",
+   "text": "ليكن الاستعلام:\n‎(k1 or k2 or k3) and (not k4 or k5)‎\nوالوثيقة:\nD: (0.4, 0.6, 0.2, 0.0, 0.0)\nيكون التشابه بين الاستعلام والوثيقة وفق النموذج البولياني الموسع:",
+   "choices": [
+    "0.6",
+    "0.5",
+    "0.3",
+    "غير ذلك"
+   ],
+   "answer": 1,
+   "why": {
+    "image": "images/sir601-h-ch3_3-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "النموذج البولياني الموسع (CH3)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch3_4",
+   "kind": "single",
+   "text": "ليكن الاستعلام:\n‎(k1 or k2 or k3) and (not k4 or k5)‎\nوالوثيقة:\nD: (0, 0.1, 0.0, 0.4, 1.0)\nيكون التشابه بين الاستعلام والوثيقة وفق النموذج البولياني الموسع:",
+   "choices": [
+    "0.6",
+    "0.5",
+    "0.3",
+    "غير ذلك"
+   ],
+   "answer": 2,
+   "why": {
+    "image": "images/sir601-h-ch3_4-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "النموذج البولياني الموسع (CH3)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch3_5",
+   "kind": "single",
+   "text": "ليكن لدينا الوثائق التالية:\nD1(k1, k2, k3, k4) = (1, 0, 0, 1)\nD2(k1, k2, k3, k4) = (1, 0, 1, 0)\nD3(k1, k2, k3, k4) = (1, 1, 1, 0)\nوالوثيقة:\nQ= (k1 and k2) or (k3 and not k4)\nما ترتيب النتائج وفق النموذج البولياني الموسع:",
+   "choices": [
+    "D3, D2, D1",
+    "D2, D3, D1",
+    "D1, D2, D3",
+    "غير ذلك"
+   ],
+   "answer": 0,
+   "topic": "النموذج البولياني الموسع (CH3)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch4_1",
+   "kind": "single",
+   "text": "أجب صح أم خطأ:.\nIn a Boolean retrieval system, stemming never lowers precision.",
+   "choices": [
+    "True",
+    "Flase"
+   ],
+   "answer": 1,
+   "topic": "المعالجة المسبقة للنص (CH4)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch4_2",
+   "kind": "single",
+   "text": "أجب صح أم خطأ:.\nIn a Boolean retrieval system, stemming never lowers recall.",
+   "choices": [
+    "True",
+    "Flase"
+   ],
+   "answer": 0,
+   "topic": "المعالجة المسبقة للنص (CH4)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch4_3",
+   "kind": "single",
+   "text": "أجب صح أم خطأ:.\nStemming increases the size of the vocabulary.",
+   "choices": [
+    "True",
+    "Flase"
+   ],
+   "answer": 1,
+   "topic": "المعالجة المسبقة للنص (CH4)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch4_4",
+   "kind": "single",
+   "text": "أجب صح أم خطأ:.\nStemming should be invoked at indexing time but not while processing a query.",
+   "choices": [
+    "True",
+    "Flase"
+   ],
+   "answer": 1,
+   "topic": "المعالجة المسبقة للنص (CH4)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch4_5",
+   "kind": "single",
+   "text": "ما هي أزواج الكلمات التي لا يجب على المجذع إعطائها نفس الجذع:\na. abandon/abandonment\nb. absorbency/absorbent\nc. marketing/markets\nd. university/universe\ne. volume/volumes",
+   "choices": [
+    "c and d",
+    "d only",
+    "a and d",
+    "d and e"
+   ],
+   "answer": 0,
+   "topic": "المعالجة المسبقة للنص (CH4)"
+  },
+  {
+   "id": "sir601-h-ch4_6",
+   "kind": "single",
+   "text": "ما عدد المفردات tokens في الجملة:\nIf there is a question, there is a solution",
+   "choices": [
+    "9",
+    "4",
+    "6",
+    "10"
+   ],
+   "answer": 0,
+   "topic": "المعالجة المسبقة للنص (CH4)"
+  },
+  {
+   "id": "sir601-h-ch5_1",
+   "kind": "single",
+   "text": "لتكن الوثائق:\nISYS102 Introduction to information systems\nISYS 110 Human computer interaction\nISYS 300 Information retrieval systems\nقم ببناء الفهرس المركب، ماذا سيكون مدخل الحد information.",
+   "choices": [
+    "Information,2 ISYS102, ISYS300",
+    "Information,1 ISYS102, ISYS300",
+    "Information,1 ISYS110",
+    "غير ذلك"
+   ],
+   "answer": 0,
+   "topic": "الفهرسة ومعالجة الاستعلام (CH5)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch5_2",
+   "kind": "single",
+   "text": "لتكن الوثائق التالية:\nDoc 1 breakthrough drug for schizophrenia\nDoc 2 new schizophrenia drug\nDoc 3 new approach for treatment of schizophrenia\nDoc 4 new hopes for schizophrenia patients\nما هي المفردة ذات أطول قائمة في الفهرس؟",
+   "choices": [
+    "Drug",
+    "New",
+    "Schizophrenia",
+    "Of"
+   ],
+   "answer": 2,
+   "topic": "الفهرسة ومعالجة الاستعلام (CH5)"
+  },
+  {
+   "id": "sir601-h-ch5_4",
+   "kind": "single",
+   "text": "كم سيكون حجم مصفوفة الحدود/ الوثائق، للوثائق التالية:\nDoc1: Data analysis deals with data sets\nDoc2: Data mining in various fields\nDoc3: Data analysis techniques and algorithms\nDoc4: Data sets with temporal attributes",
+   "choices": [
+    "64",
+    "52",
+    "50",
+    "56"
+   ],
+   "answer": 3,
+   "why": {
+    "image": "images/sir601-h-ch5_4-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "الفهرسة ومعالجة الاستعلام (CH5)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch5_5",
+   "kind": "single",
+   "text": "كم سيكون حجم مصفوفة الحدود/ الوثائق إذا كان لدينا مليون وثيقة يحوي كل منها 1000 كلمة علما أنه يوجد 100000 حد مختلف:",
+   "choices": [
+    "10^11",
+    "10^12",
+    "10^10",
+    "10^13"
+   ],
+   "answer": 0,
+   "why": {
+    "image": "images/sir601-h-ch5_5-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "الفهرسة ومعالجة الاستعلام (CH5)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch5_6",
+   "kind": "single",
+   "text": "ما هو الترتيب الأمثل لمعالجة الاستعلام التالي:\n‎(Brutus OR Caesar) AND Mary‎",
+   "choices": [
+    "Brutus OR (Caesar and MARY)",
+    "(Brutus AND Mary) OR (Caesar AND Mary)",
+    "(Brutus OR Caesar) AND Mary",
+    "لا يمكن معرفة الجواب"
+   ],
+   "answer": 3,
+   "topic": "الفهرسة ومعالجة الاستعلام (CH5)"
+  },
+  {
+   "id": "sir601-h-ch5_7",
+   "kind": "single",
+   "text": "يظهر الفهرس المقلوب:\n‎(a) For each document, terms that appear in this document‎\n‎(b) For each term, documents that contain this term‎",
+   "choices": [
+    "Both (a) and (b)",
+    "Only (b)",
+    "Only (a)",
+    "Neither (a) nor (b)"
+   ],
+   "answer": 1,
+   "topic": "الفهرسة ومعالجة الاستعلام (CH5)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch5_8",
+   "kind": "single",
+   "text": "إذا كان أكبر تواتر لحد في مكنز 1,270,873 فكم تقديرك لتواتر الحد الثاني:",
+   "choices": [
+    "1,270,873/2",
+    "1,270,873/3",
+    "1,270,873/4",
+    "No good answer"
+   ],
+   "answer": 0,
+   "topic": "الفهرسة ومعالجة الاستعلام (CH5)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch5_9",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch5_9-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "T4 AND T3 AND (T1 OR T2) AND (T5 OR T6)",
+    "(T5 OR T6) AND T4 AND T3 AND (T1 OR T2)",
+    "(T2 OR T1) AND T3 AND T4 AND (T6 OR T5)",
+    "(T1 OR T2) AND T3 AND T4 AND (T5 OR T6)"
+   ],
+   "answer": 0,
+   "why": {
+    "image": "images/sir601-h-ch5_9-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "الفهرسة ومعالجة الاستعلام (CH5)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch6_1",
+   "kind": "single",
+   "text": "رتب ما يلي وفق مقياس تشابه تجيب الزاوية تنازلياً:\na. Two documents that have only frequent words (the, a, an, of) in common.\nb. Two documents that have no words in common.\nc. Two documents that have many rare words in common (wingspan, tailfin).",
+   "choices": [
+    "c, a, b",
+    "c, b, a",
+    "a, b, c",
+    "الجميع متساوي"
+   ],
+   "answer": 0,
+   "topic": "النموذج الشعاعي (CH6)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch6_2",
+   "kind": "single",
+   "text": "ليكن لدينا الاستعلام والوثائق:\nQ: gold silver truck\nD1: shipment of gold damaged in a fire\nD2: Delivery of silver arrived in a silver truck\nD3: Shipment of gold arrived in a truck\nقم بحساب مصفوفة الأوزان tf-idf بعد حذف كلمات التوقف،كم سيكون وزن الحد silver في الوثيقة D2",
+   "choices": [
+    "2",
+    "0.95",
+    "0.47",
+    "1"
+   ],
+   "answer": 1,
+   "why": {
+    "image": "images/sir601-h-ch6_2-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "النموذج الشعاعي (CH6)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch6_3",
+   "kind": "single",
+   "text": "ليكن لدينا الاستعلام والوثائق:\nQ: gold silver truck\nD1: shipment of gold damaged in a fire\nD2: Delivery of silver arrived in a silver truck\nD3: Shipment of gold arrived in a truck\nقم بحساب مصفوفة الأوزان tf-idf بعد حذف كلمات التوقف،رتب الوثائق الأقرب للاستعلام أولاً:",
+   "choices": [
+    "D1, D3, D2",
+    "D2, D3, D1",
+    "D3, D2, D1",
+    "D1, D2, D3"
+   ],
+   "answer": 1,
+   "why": {
+    "image": "images/sir601-h-ch6_3-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "النموذج الشعاعي (CH6)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch6_4",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch6_4-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "4, 2, 1, 3",
+    "2, 4, 1, 3",
+    "4, 2, 3, 1",
+    "2, 4, 3, 1"
+   ],
+   "answer": 1,
+   "topic": "النموذج الشعاعي (CH6)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch6_5",
+   "kind": "single",
+   "text": "من هما أقرب وثيقتين من بعضهما:\nD1: The sky is blue\nD2: The sun is bright\nD3: The sun in the sky is bright\nD4: We can see the shining sun, the bright sun",
+   "choices": [
+    "D1, D2",
+    "D2, D3",
+    "D2, D4",
+    "D1, D4"
+   ],
+   "answer": 1,
+   "why": {
+    "image": "images/sir601-h-ch6_5-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "النموذج الشعاعي (CH6)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch6_7",
+   "kind": "single",
+   "text": "ليكن لدينا الشعاع التالي الذي يمثل تكرار كل كلمة في وثيقة:\nd1 = (0; 0; 1; 1; 1; 1; 1; 0; 0; 0; 2; 0; 0; 0; 0; 1; 0; 1; 1; 1; 0; 1)\nوالاستعلام:\nq = (0; 0; 0; 0; 0; 0; 0; 0; 0; 1; 0; 0; 0; 0; 0; 0; 0; 0; 1; 1; 0; 0)\nيكون تجيب الزاوية بينهما:",
+   "choices": [
+    "0.44",
+    "0.66",
+    "0.33",
+    "No good answer"
+   ],
+   "answer": 3,
+   "why": {
+    "image": "images/sir601-h-ch6_7-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "النموذج الشعاعي (CH6)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch6_8",
+   "kind": "single",
+   "text": "لتكن الوثائق التالية:\nd1: new york times\nd2: new york post\nd3: los angeles times\nوالاستعلام:\nQ: new new times\nما الزاوية بين الاستعلام والوثيقة الأولى بالدرجات (استخدم التوزين tf-idf)",
+   "choices": [
+    "41",
+    "43",
+    "29",
+    "No good answer"
+   ],
+   "answer": 3,
+   "why": {
+    "image": "images/sir601-h-ch6_8-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "النموذج الشعاعي (CH6)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch6_11",
+   "kind": "single",
+   "text": "لتكن الوثائق التالية:\nd1. John gives a book to Mary\nd2. John who reads a book loves Mary\nd3.‏ ‎who does John think Mary love?‎\nd4. John thinks a book is a good gift\nاحسب وزن الحد book في الوثيقة الأولى (tf-idf).",
+   "choices": [
+    "log (4/3)",
+    "log (3/4)",
+    "log 3",
+    "log 4"
+   ],
+   "answer": 0,
+   "topic": "النموذج الشعاعي (CH6)"
+  },
+  {
+   "id": "sir601-h-ch7_1",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch7_1-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "1, 0.44, 0.5, 0.5, 0.61",
+    "0.44, 1, 0.5, 0.5, 0.61",
+    "0.61, 0.61, 0.5, 0.5, 0.61",
+    "غير ذلك"
+   ],
+   "answer": 0,
+   "why": {
+    "image": "images/sir601-h-ch7_1-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "تقويم أنظمة الاسترجاع (CH7)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch7_2",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch7_2-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "0.44, 1, 0.5, 0.5, 0.61",
+    "1, 0.44, 0.5, 0.5, 0.61",
+    "0.61, 0.61, 0.5, 0.5, 0.61",
+    "غير ذلك"
+   ],
+   "answer": 0,
+   "why": {
+    "image": "images/sir601-h-ch7_2-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "تقويم أنظمة الاسترجاع (CH7)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch7_3",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch7_3-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "0.61, 0.61, 0.5, 0.5, 0.61",
+    "1, 0.44, 0.5, 0.5, 0.61",
+    "0.44, 1, 0.5, 0.5, 0.61",
+    "غير ذلك"
+   ],
+   "answer": 0,
+   "why": {
+    "image": "images/sir601-h-ch7_3-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "تقويم أنظمة الاسترجاع (CH7)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch7_4",
+   "kind": "single",
+   "text": "قام نظام استرجاع باسترجاع 10 وثائق مناسبة و 13 غير مناسبة. كم يكون الاستذكار علماً أن العدد الكلي للوثائق المناسبة 35.",
+   "choices": [
+    "0.43",
+    "0.29",
+    "0.66",
+    "0.33"
+   ],
+   "answer": 1,
+   "topic": "تقويم أنظمة الاسترجاع (CH7)"
+  },
+  {
+   "id": "sir601-h-ch7_5",
+   "kind": "single",
+   "text": "من هو أفضل نظام استرجاع مما يلي:\n‎(A) TP=40, FP=0, FN=50, TN=10‎\n‎(B) TP=40, FP=50, FN=0, TN=10‎\n‎(C) TP=40, FP=25, FN=25, TN=10‎",
+   "choices": [
+    "A",
+    "B",
+    "C",
+    "All are equal"
+   ],
+   "answer": 3,
+   "why": {
+    "image": "images/sir601-h-ch7_5-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "تقويم أنظمة الاسترجاع (CH7)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch7_6",
+   "kind": "single",
+   "text": "احسب المقياس F لنظام استرجاع قام باسترجاع 8 وثائق مناسبة و 10 غير مناسبة علماً أن عدد الوثائق المناسبة هو 20",
+   "choices": [
+    "0.41",
+    "0.43",
+    "0.20",
+    "0.42"
+   ],
+   "answer": 3,
+   "why": {
+    "image": "images/sir601-h-ch7_6-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "تقويم أنظمة الاسترجاع (CH7)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch8_1",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch8_1-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "4.5, 4.5, 0, 0, 0",
+    "4.5, 3, 1, 0, 0",
+    "3.75, 1.75, 0, 1.25, 0",
+    "غير ذلك"
+   ],
+   "answer": 0,
+   "why": {
+    "image": "images/sir601-h-ch8_1-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "تحسين الاستعلام (CH8)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch8_2",
+   "kind": "single",
+   "text": "تؤدي عمليات توسيع الاستعلام إلى زيادة الدقة Precision:",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "topic": "تحسين الاستعلام (CH8)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch8_3",
+   "kind": "single",
+   "text": "تؤدي عمليات توسيع الاستعلام إلى زيادة الاستذكار Recall:",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "topic": "تحسين الاستعلام (CH8)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch8_4",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch8_4-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "27",
+    "39",
+    "12",
+    "16"
+   ],
+   "answer": 0,
+   "topic": "تحسين الاستعلام (CH8)"
+  },
+  {
+   "id": "sir601-h-ch8_6",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch8_6-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "T1, T2, T4, T5",
+    "T1, T4, T5",
+    "T1, T2, T4",
+    "T1, T3, T4, T5"
+   ],
+   "answer": 0,
+   "topic": "تحسين الاستعلام (CH8)"
+  },
+  {
+   "id": "sir601-h-ch8_7",
+   "kind": "single",
+   "text": "إذا بحثنا عن حد له الكثير من المرادفات. سيكون لدينا مشكلة مع الدقة أكبر من الاستذكار:",
+   "choices": [
+    "False",
+    "True"
+   ],
+   "answer": 0,
+   "topic": "تحسين الاستعلام (CH8)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch9_1",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch9_1-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "A, D, C, B, E",
+    "A, D, B, C, E",
+    "D, A, C, B, E",
+    "D, C, A, B, E"
+   ],
+   "answer": 0,
+   "topic": "تحليل الروابط (CH9)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch9_3",
+   "kind": "single",
+   "text": "ليكن لدينا أربعة وثائق والروابط التي تخرج منها كما يلي:\nOutLinks(A)= B, C, D\nOutLinks(B)= A, C, D\nOutLink(C) = D\noutLink(D) = A\nتُرتب الخوارزمية PageRank الوثائق كما يلي:",
+   "choices": [
+    "A, D, C, B",
+    "A, D, B, C",
+    "D, A, C, B",
+    "D, C, A, B"
+   ],
+   "answer": 0,
+   "why": {
+    "image": "images/sir601-h-ch9_3-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "تحليل الروابط (CH9)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch9_4",
+   "kind": "single",
+   "text": "ليكن لدينا أربعة وثائق والروابط التي تخرج منها كما يلي:\nOutLinks(A)= B, C, D\nOutLinks(B)= A, C, D\nOutLink(C) = D\nOutLink(D) = A\nتُرتب الخوارزمية HITS الوثائق كما يلي:",
+   "choices": [
+    "A, D, C, B",
+    "A, D, B, C",
+    "D, A, C, B",
+    "D, C, A, B"
+   ],
+   "answer": 3,
+   "why": {
+    "image": "images/sir601-h-ch9_4-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "تحليل الروابط (CH9)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch9_5",
+   "kind": "single",
+   "text": "ليكن لدينا أربعة وثائق والروابط التي تخرج منها كما يلي:\nPage A points to pages B, C, and D.\nPage B points to pages A and C.\nPage C points to page D.\nPage D points to page A\nتُرتب الخوارزمية HITS الوثائق كما يلي:",
+   "choices": [
+    "A, D, C, B",
+    "A, D, B, C",
+    "D, C, A, B",
+    "C, D, B, A"
+   ],
+   "answer": 3,
+   "why": {
+    "image": "images/sir601-h-ch9_5-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "تحليل الروابط (CH9)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch9_6",
+   "kind": "single",
+   "text": "ليكن لدينا أربعة وثائق والروابط التي تخرج منها كما يلي:\nPage A points to pages B, C, and D.\nPage B points to pages A and C.\nPage C points to page D.\nPage D points to page A.\nتُرتب الخوارزمية PageRank الوثائق كما يلي:",
+   "choices": [
+    "A, D, C, B",
+    "A, D, B, C",
+    "D, C, A, B",
+    "C, D, B, A"
+   ],
+   "answer": 0,
+   "why": {
+    "image": "images/sir601-h-ch9_6-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "تحليل الروابط (CH9)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch10_1",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch10_1-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "Smooth",
+    "Rough",
+    "Regular",
+    "No good answer"
+   ],
+   "answer": 0,
+   "why": {
+    "image": "images/sir601-h-ch10_1-why.png",
+    "alt": "الشرح / طريقة الحل"
+   },
+   "topic": "استرجاع الصور (CH10)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch10_2",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch10_2-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/sir601-h-ch10_2-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/sir601-h-ch10_2-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/sir601-h-ch10_2-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/sir601-h-ch10_2-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "topic": "استرجاع الصور (CH10)"
+  },
+  {
+   "id": "sir601-h-ch10_3",
+   "kind": "single",
+   "text": "تكون الكثافة التراكمية لــ:\nH(k) 0 0 2 0 2 2 0 0 3 3 2 2 0 0 0 0 is:",
+   "choices": [
+    "0 0 2 2 4 6 6 6 9 12 14 16 16 16 16 16",
+    "0 0 2 4 6 0 0 0 9 12 14 16 0 0 0 0",
+    "0 0 2 2 6 6 6 6 9 12 14 16 16 16 16 16",
+    "0 0 2 2 4 6 6 6 9 12 14 14 14 14 14 14"
+   ],
+   "answer": 0,
+   "why": "ملاحظة:طريقة الحل: كل خانة = قيمتها + مجموع كل ما قبلها",
+   "topic": "استرجاع الصور (CH10)"
+  },
+  {
+   "id": "sir601-h-ch10_5",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch10_5-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "0 0 3 3 3 3 3 3 2 3 2 2 1 2 1 1 1 0 1 1 0 1",
+    "0 0 3 3 3 3 3 1 2 3 1 2 2 1 1 1 1 0 1 1 0 1",
+    "0 0 1 1 2 3 1 1 1 0 0 0 2 2 1 1 1 0 1 1 0 1",
+    "0 0 3 3 3 3 3 3 2 3 1 2 1 2 1 1 1 0 1 1 0 1"
+   ],
+   "answer": 0,
+   "topic": "استرجاع الصور (CH10)"
+  },
+  {
+   "id": "sir601-h-ch10_6",
+   "kind": "single",
+   "text": {
+    "image": "images/sir601-h-ch10_6-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/sir601-h-ch10_6-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/sir601-h-ch10_6-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/sir601-h-ch10_6-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/sir601-h-ch10_6-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "topic": "استرجاع الصور (CH10)"
+  },
+  {
+   "id": "sir601-h-ch10_7",
+   "kind": "single",
+   "text": "كلما كان Entropy أكبر كلما كان تجانس الصورة أكبر:",
+   "choices": [
+    "False",
+    "True"
+   ],
+   "answer": 0,
+   "topic": "استرجاع الصور (CH10)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch10_8",
+   "kind": "single",
+   "text": "لا تتأثر نتائج سلسلة الأكواد الأولية بعملية الدوران:",
+   "choices": [
+    "False",
+    "True"
+   ],
+   "answer": 0,
+   "topic": "استرجاع الصور (CH10)",
+   "fixedOrder": true
+  },
+  {
+   "id": "sir601-h-ch10_9",
+   "kind": "single",
+   "text": "من سيئات CBIR:",
+   "choices": [
+    "Semantic gap",
+    "Manual annotations are subjective",
+    "Index is objective",
+    "Search results corresponds to image semantics"
+   ],
+   "answer": 0,
+   "topic": "استرجاع الصور (CH10)"
+  }
+ ]
+}

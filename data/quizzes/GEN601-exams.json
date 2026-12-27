@@ -1,0 +1,779 @@
+{
+ "rules": 1,
+ "course": "GEN601",
+ "title": "أسئلة من دورات سابقة",
+ "credits": [],
+ "questions": [
+  {
+   "id": "gen601-ex-001",
+   "kind": "single",
+   "text": "The consultants suggested ——— our cross-cultural communication skills.",
+   "choices": [
+    "improving",
+    "to improve",
+    "improve",
+    "to improving"
+   ],
+   "answer": 0,
+   "why": "بعد الفعل suggest يأتي الفعل بصيغة ing مباشرة: suggested improving. صيغة to improve تصلح بعد أفعال مثل want وdecide.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-002",
+   "kind": "single",
+   "text": "We don't employ people ——— they are flexible and keen to work hard.",
+   "choices": [
+    "if",
+    "as long as",
+    "whether",
+    "unless"
+   ],
+   "answer": 3,
+   "why": "المعنى: لا نوظف أحداً إلا إذا كان مرناً ومجتهداً، وهذا معنى unless. أما as long as وif فتقلبان المعنى مع النفي في أول الجملة.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-003",
+   "kind": "single",
+   "text": "I need neither your help ——— your compassion. I can perfectly handle my problems all alone.",
+   "choices": [
+    "nor",
+    "or",
+    "either",
+    "no"
+   ],
+   "answer": 0,
+   "why": "التركيب الثابت هو neither … nor. أما or فتأتي مع either.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-004",
+   "kind": "single",
+   "text": "When Sarah goes on vacation next month, she ——— German for over two years. She should be able to communicate fairly well while she is in Austria.",
+   "choices": [
+    "will have studied",
+    "will studied",
+    "will study",
+    "will have study"
+   ],
+   "answer": 0,
+   "why": "المستقبل التام will have studied يعبر عن مدة تكتمل عند نقطة في المستقبل، والدليل عبارة for over two years. ويأتي بعد will have التصريف الثالث لا المصدر.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-005",
+   "kind": "single",
+   "text": "Choose the INCORRECT sentence.",
+   "choices": [
+    "This is a new method in business. It is based on a well-known theory.",
+    "This is a new method in business which is based on a well-known theory.",
+    "This is a new method in business based on a well-known theory.",
+    "This is a new method in business basing on a well-known theory."
+   ],
+   "answer": 3,
+   "why": "الطريقة مبنية على نظرية، فالمعنى مبني للمجهول ويلزم التصريف الثالث based on. اختصار which is based يترك based كما هي ولا يحولها إلى basing.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-006",
+   "kind": "single",
+   "text": "Choose the correct sentence.",
+   "choices": [
+    "When I suggested hire more part-time staff, nobody listened to me.",
+    "When I suggested to hire more part-time staff, nobody listened to me.",
+    "When I suggested hired more part-time staff, nobody listened to me.",
+    "When I suggested hiring more part-time staff, nobody listened to me."
+   ],
+   "answer": 3,
+   "why": "الفعل suggest يأخذ بعده صيغة ing. أكثر الأخطاء شيوعاً هو suggested to hire قياساً على decided to hire.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-007",
+   "kind": "single",
+   "text": "Choose the CORRECT sentence.",
+   "choices": [
+    "The London Stock Exchange is very older than the Singapore Exchange.",
+    "With the Euro, the monetary unit in France will be the same as all the others in the European Union.",
+    "The London Underground is worst than the Tokyo Underground system.",
+    "The prices are very high in compared to other stores."
+   ],
+   "answer": 1,
+   "why": "التركيب the same as صحيح. في الجمل الأخرى: المقارنة تقوّى بـ much لا very، ويقال compared to دون in، ومع than تأتي worse لا worst.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-008",
+   "kind": "single",
+   "text": "Choose the INCORRECT sentence.",
+   "choices": [
+    "We can reach agreement on a joint venture unless that our firm has a representative on your board.",
+    "We can reach agreement on a joint venture provided that our firm has a representative on your board.",
+    "We can reach agreement on a joint venture if our firm has a representative on your board.",
+    "We can reach agreement on a joint venture so long as our firm has a representative on your board."
+   ],
+   "answer": 0,
+   "why": "لا تأتي that بعد unless أبداً. وهي تأتي بعد provided، ومن هنا يأتي الخلط.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-009",
+   "kind": "single",
+   "text": "Choose the INCORRECT sentence.",
+   "choices": [
+    "Karen was meant to be chairing the meeting, but she was ill.",
+    "You were supposed to be here at 6. Why are you so late?",
+    "They supposed to spend the weekend in Paris, but couldn't afford to.",
+    "They had planned to spend the day walking, but it was too cold."
+   ],
+   "answer": 2,
+   "why": "التركيب be supposed to يحتاج إلى فعل الكون: They were supposed to spend. أما جملة They had planned فصحيحة، فالماضي التام مناسب لخطة لم تتحقق.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-010",
+   "kind": "single",
+   "text": "Choose the INCORRECT sentence.",
+   "choices": [
+    "How have you changed in the last five years?",
+    "Could you tell me how you have changed in the last five years?",
+    "I'd like to know how you have changed in the last five years.",
+    "Could you tell me how have you changed in the last five years?"
+   ],
+   "answer": 3,
+   "why": "في السؤال غير المباشر بعد Could you tell me يعود ترتيب الجملة الخبرية: how you have changed. التقديم have you يصح في السؤال المباشر وحده.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-011",
+   "kind": "single",
+   "text": "Choose the correct sentence.",
+   "choices": [
+    "The first safety razor, invented by company founder King C. Gillette, is very useful.",
+    "The first safety razor, was invented by company founder King C. Gillette, is very useful.",
+    "The first safety razor, inventing by company founder King C. Gillette, is very useful.",
+    "The first safety razor, invent by company founder King C. Gillette, is very useful."
+   ],
+   "answer": 0,
+   "why": "العبارة المعترضة اختصار لـ which was invented by، فيبقى التصريف الثالث وحده. إبقاء was دون which يضع فعلين رئيسيين في جملة واحدة.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-012",
+   "kind": "single",
+   "text": "Choose the correct sentence.",
+   "choices": [
+    "By the end of this year we will have been extended our network to South America.",
+    "By the end of this year we will have extended our network to South America.",
+    "By the end of this year we will have extend our network to South America.",
+    "By the end of this year we will extended our network to South America."
+   ],
+   "answer": 1,
+   "why": "عبارة By the end of this year تدل على المستقبل التام: will have ثم التصريف الثالث. إضافة been تجعل الفعل مبنياً للمجهول، والجملة هنا لها فاعل ومفعول.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-013",
+   "kind": "single",
+   "text": "Don't forget this is a commercial ———. We are here to make money.",
+   "choices": [
+    "sector",
+    "logo",
+    "image",
+    "enterprise"
+   ],
+   "answer": 3,
+   "why": "المقصود مشروع تجاري هدفه الربح: commercial enterprise. أما sector فتعني قطاعاً كاملاً من الاقتصاد لا مؤسسة واحدة.",
+   "topic": "المفردات"
+  },
+  {
+   "id": "gen601-ex-014",
+   "kind": "single",
+   "text": "I bought a magazine at the ——— at the station.",
+   "choices": [
+    "era",
+    "kiosk",
+    "slot",
+    "department"
+   ],
+   "answer": 1,
+   "why": "الكشك الصغير الذي يبيع الصحف والمجلات هو kiosk. أما era فتعني حقبة، وslot تعني فتحة أو فترة زمنية محددة.",
+   "topic": "المفردات"
+  },
+  {
+   "id": "gen601-ex-015",
+   "kind": "single",
+   "text": "Choose the best definition of \"decentralized\": We decentralized our operations last year and opened several regional offices.",
+   "choices": [
+    "to move responsibility, services or jobs away from a central place to several smaller places",
+    "to reduce the number of employees and levels of management that a company has",
+    "to think about something again carefully in order to decide whether to change your opinion",
+    "to learn new skills or to teach someone the skills needed to do a different job"
+   ],
+   "answer": 0,
+   "why": "فتح مكاتب إقليمية هو نقل للعمل من المركز إلى أماكن متعددة. تقليل الموظفين ومستويات الإدارة معنى كلمة أخرى هي downsize.",
+   "topic": "المفردات"
+  },
+  {
+   "id": "gen601-ex-016",
+   "kind": "single",
+   "text": "In some countries, international companies ——— and strongly influence governments' actions.",
+   "choices": [
+    "rule the roost",
+    "take out of the hands",
+    "gather pace",
+    "deal with"
+   ],
+   "answer": 0,
+   "why": "التعبير rule the roost معناه أن يكون صاحب السيطرة، ويناسب التأثير القوي في الحكومات. أما gather pace فمعناه أن يتسارع الأمر.",
+   "topic": "المفردات"
+  },
+  {
+   "id": "gen601-ex-017",
+   "kind": "single",
+   "text": "Some passengers are very ———. They use cruel words or physical violence when they get angry.",
+   "choices": [
+    "upgraded",
+    "delayed",
+    "abusive",
+    "cramped"
+   ],
+   "answer": 2,
+   "why": "الصفة abusive تصف من يستعمل الكلام الجارح أو العنف. أما cramped فتصف المكان الضيق.",
+   "topic": "المفردات"
+  },
+  {
+   "id": "gen601-ex-019",
+   "kind": "single",
+   "text": "You are negotiating a deal with your competitor.\n A: How would you feel about a bigger discount?\n B: ———",
+   "choices": [
+    "Is this ok?",
+    "How about that?",
+    "I think we can agree to that.",
+    "I feel tired."
+   ],
+   "answer": 2,
+   "why": "العبارة How would you feel about تسأل عن الرأي في اقتراح، فالجواب قبول أو رفض. ولا علاقة لها بالشعور الجسدي كما في I feel tired.",
+   "topic": "لغة المحادثة والأعمال"
+  },
+  {
+   "id": "gen601-ex-020",
+   "kind": "single",
+   "text": "Choose the best answer that completes the conversation.\n A: Hello, Marketing Department, Johan Uvin.\n B: Hi Johan, this is Anne Randall from Finance. Do you have time to review the project right now, and can you give me some background information?\n A: ———, where would you like to begin?",
+   "choices": [
+    "No, that is all",
+    "That sounds good",
+    "Can I have your name please",
+    "Would you like to leave a message?"
+   ],
+   "answer": 1,
+   "why": "يسأل A بعد الفراغ من أين تريد أن تبدأ، فهو موافق على الطلب. وقد ذكرت المتصلة اسمها، فلا معنى لطلبه منها.",
+   "topic": "لغة المحادثة والأعمال"
+  },
+  {
+   "id": "gen601-ex-021",
+   "kind": "single",
+   "text": "Choose the best answer that completes the conversation.\n Bonetti: Hello. Maria Bonetti speaking.\n Knight: Hello Maria. It's Philippa Knight from the Fashion Group in New York. I'd like to make an appointment to see you.\n Bonetti: ——— Could you make it then?",
+   "choices": [
+    "Why are you calling so late?",
+    "Do you think I am free for this appointment?",
+    "What appointment are you talking about?",
+    "How about Wednesday?"
+   ],
+   "answer": 3,
+   "why": "عبارة Could you make it then تشير إلى موعد ذُكر قبلها مباشرة، فلا بد أن يحوي الفراغ يوماً مقترحاً.",
+   "topic": "لغة المحادثة والأعمال"
+  },
+  {
+   "id": "gen601-ex-022",
+   "kind": "single",
+   "text": "Choose the best answer that completes the conversation.\n Katie: Hello, I am Katie from Online Books.\n Sarah: Hi Katie. I am pleased to meet you.\n Katie: I am pleased to meet you too. I would like to know about your recent project.\n Sarah: ———",
+   "choices": [
+    "I know that you know our company.",
+    "Can I introduce you to my partner Diane?",
+    "I think you know it very well.",
+    "Great, I would be interested to tell you about it this afternoon."
+   ],
+   "answer": 3,
+   "why": "تطلب Katie معلومات عن المشروع، والجواب المناسب هو الموافقة وتحديد وقت للحديث عنه. بقية الخيارات تتجاهل الطلب.",
+   "topic": "لغة المحادثة والأعمال"
+  },
+  {
+   "id": "gen601-ex-023",
+   "kind": "single",
+   "text": "Choose the INCORRECT sentence.",
+   "choices": [
+    "Heathrow is one of Europe's most modern airports. On the other hand, it is severely congested.",
+    "Heathrow is one of Europe's most modern airports. Consequently, it is severely congested.",
+    "Heathrow is one of Europe's most modern airports. Nevertheless, it is severely congested.",
+    "Heathrow is one of Europe's most modern airports. However, it is severely congested."
+   ],
+   "answer": 1,
+   "why": "الجملتان متعاكستان في المعنى: مطار حديث لكنه مزدحم، فنحتاج إلى رابط تضاد مثل however وnevertheless. الرابط consequently يعني «نتيجة لذلك»، والازدحام ليس نتيجة لحداثة المطار.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-024",
+   "kind": "single",
+   "text": "Choose the correct statement.",
+   "choices": [
+    "Do you know how many are there students in your class?",
+    "Do you know how many students in your class are there?",
+    "Do you know how many students are there in your class?",
+    "Do you know how many students there are in your class?"
+   ],
+   "answer": 3,
+   "why": "بعد Do you know يصبح السؤال غير مباشر، فيعود ترتيب الجملة الخبرية: there are لا are there. الخيار are there يصح في السؤال المباشر وحده.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-025",
+   "kind": "single",
+   "text": "My motorbike broke down in the middle of nowhere, but luckily I ——— fix it.",
+   "choices": [
+    "must",
+    "couldn't",
+    "had to",
+    "was able to"
+   ],
+   "answer": 3,
+   "why": "الكلام عن نجاح في مرة واحدة في الماضي، فنستعمل was able to. كلمة luckily تستبعد couldn't لأنها خبر سيئ، وتستبعد had to لأنها تعني الاضطرار لا القدرة.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-026",
+   "kind": "single",
+   "text": "I ——— as a salesman for three years when I was in Spain.",
+   "choices": [
+    "had worked",
+    "have been working",
+    "worked",
+    "have worked"
+   ],
+   "answer": 2,
+   "why": "العبارة when I was in Spain تحدد فترة انتهت في الماضي، فنستعمل الماضي البسيط. المضارع التام have worked لا يأتي مع زمن منته محدد.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-027",
+   "kind": "single",
+   "text": "Complete the dialogue with the correct response.\nA: Excuse me, do you know where the restrooms are?\nB: ———",
+   "choices": [
+    "The weather will be slightly cloudy this afternoon.",
+    "Just next to the barber's shop.",
+    "No wonder they were late.",
+    "They will finish in no time."
+   ],
+   "answer": 1,
+   "why": "السؤال عن مكان، فالرد المناسب يحدد مكاناً: بجانب محل الحلاق. بقية الردود عن الطقس أو التأخر أو الوقت فلا تجيب عن where.",
+   "topic": "لغة المحادثة والأعمال"
+  },
+  {
+   "id": "gen601-ex-028",
+   "kind": "single",
+   "text": "A ——— boy has been injured badly in the accident.",
+   "choices": [
+    "two-years-old",
+    "two-year-old",
+    "two-years-olds",
+    "two-year-olds"
+   ],
+   "answer": 1,
+   "why": "عندما يوصف الاسم بعدد ومقياس قبله تبقى الكلمة مفردة: a two-year-old boy. الجمع years يأتي حين تقع الصفة بعد الفعل: he is two years old.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-029",
+   "kind": "single",
+   "text": "Complete the dialogue with the correct response.\nA: How do you want your haircut?\nB: ———",
+   "choices": [
+    "Life is too short to act aggressively.",
+    "I will make sure to watch the game.",
+    "I want to have a pony tail style.",
+    "They asked me to be there very early."
+   ],
+   "answer": 2,
+   "why": "السؤال عن شكل قصة الشعر، وpony tail (ذيل الفرس) تسريحة شعر. بقية الجمل لا علاقة لها بالحلاقة.",
+   "topic": "لغة المحادثة والأعمال"
+  },
+  {
+   "id": "gen601-ex-030",
+   "kind": "single",
+   "text": "Choose the WRONG sentence.",
+   "choices": [
+    "I usually write down things that I should do during the day so as not to forget them.",
+    "I usually write down things that I should do during the day to forget them.",
+    "I usually write down things that I should do during the day in order that I won't forget them.",
+    "I usually write down things that I should do during the day in order not to forget them."
+   ],
+   "answer": 1,
+   "why": "الصيغة to forget them تعني أن الهدف من الكتابة هو النسيان، وهذا عكس المقصود. لنفي الغرض نقول so as not to أو in order not to.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-031",
+   "kind": "single",
+   "text": "Let's see if we can ——— our competitors by offering bigger discounts.",
+   "choices": [
+    "niche",
+    "prioritize",
+    "impact",
+    "compete"
+   ],
+   "answer": 2,
+   "why": "الفعل impact يأخذ مفعولاً مباشراً ومعناه يؤثر في، فيستقيم impact our competitors. الفعل compete يحتاج إلى with أو against قبل المفعول، وniche اسم لا فعل.",
+   "topic": "المفردات"
+  },
+  {
+   "id": "gen601-ex-032",
+   "kind": "single",
+   "text": "Complete the conversation with the best answer.\nMay: Stanley, there's Mr. Miller on the phone who wants to talk to you.\nStanley: I'm busy at the moment. ———? Tell him I'll talk with him in a few seconds.\nMay: Sure. He's on Line 2.",
+   "choices": [
+    "Would you like to hold",
+    "Can you call me back later",
+    "Can I take a message",
+    "Can you ask him to hold"
+   ],
+   "answer": 3,
+   "why": "يخاطب Stanley زميلته May، ويريد منها أن تطلب من المتصل الانتظار على الخط. الخيار Would you like to hold يقال للمتصل نفسه لا للزميلة.",
+   "topic": "لغة المحادثة والأعمال"
+  },
+  {
+   "id": "gen601-ex-033",
+   "kind": "single",
+   "text": "Choose the correct sentence.",
+   "choices": [
+    "You should take your car to the mechanic has the brakes repaired.",
+    "You should take your car to the mechanic to have the brakes repaired.",
+    "You should take your car to the mechanic to having the brakes repaired.",
+    "You should take your car to the mechanic having the brakes repaired."
+   ],
+   "answer": 1,
+   "why": "يعبر المصدر to have عن الغرض من أخذ السيارة، وبعده صيغة have something done أي أن يقوم غيرنا بالإصلاح. لا يأتي بعد to الدالة على الغرض فعل بصيغة ing.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-034",
+   "kind": "single",
+   "text": "Choose the correct sentence.",
+   "choices": [
+    "When I got to the airport I realized that I left my passport at home.",
+    "When I got to the airport I had realized that I left my passport at home.",
+    "When I got to the airport I realized that I have left my passport at home.",
+    "When I got to the airport I realized that I had left my passport at home."
+   ],
+   "answer": 3,
+   "why": "نسيان الجواز حدث قبل الوصول والإدراك، فيأخذ الماضي التام had left، ويبقى realized في الماضي البسيط. الصيغة have left لا تأتي بعد فعل رئيسي في الماضي.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-035",
+   "kind": "single",
+   "text": "This sentence contains one mistake. Which part is wrong?\nIf I slept earlier yesterday, I would not have missed the train.",
+   "choices": [
+    "slept",
+    "earlier",
+    "not",
+    "have missed"
+   ],
+   "answer": 0,
+   "why": "الجملة شرط غير متحقق في الماضي، فيأتي بعد if الماضي التام: If I had slept earlier yesterday. القسم الثاني would not have missed صحيح في هذا النوع من الشرط.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-036",
+   "kind": "single",
+   "text": "Choose the correct response.\nA: How is the house coming along?\nB: ———",
+   "choices": [
+    "Yes, it's supposed to clear up tomorrow.",
+    "I am just having the in-laws over, probably.",
+    "Yeah. They should lock them up.",
+    "Slowly. We should have hired professionals."
+   ],
+   "answer": 3,
+   "why": "التعبير How is ... coming along يسأل عن تقدم العمل، فالرد «ببطء، كان علينا أن نستعين بمحترفين» مناسب. العبارة clear up tomorrow تقال عن الطقس.",
+   "topic": "لغة المحادثة والأعمال"
+  },
+  {
+   "id": "gen601-ex-037",
+   "kind": "single",
+   "text": "I hadn't ——— the figures were so low until I saw the lists.",
+   "choices": [
+    "been realized",
+    "realized",
+    "be realizing",
+    "been realizing"
+   ],
+   "answer": 1,
+   "why": "الصيغة hadn't تحتاج إلى التصريف الثالث لتكوين الماضي التام: hadn't realized. الفعل realize يدل على حالة إدراك فلا يستعمل بصيغة الاستمرار، ولا معنى للمبني للمجهول هنا لأن الفاعل هو I.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-038",
+   "kind": "single",
+   "text": "Choose the correct sentence.",
+   "choices": [
+    "Students are advised to study from the book.",
+    "Students are suggested to study from the book.",
+    "Students are recommended study from the book.",
+    "Students are advised study from the book."
+   ],
+   "answer": 0,
+   "why": "الفعل advise يأخذ شخصاً ثم to مع المصدر، فيصح في المجهول are advised to study. الفعل suggest لا يأخذ هذا التركيب، والخياران اللذان فيهما study بعد الفعل مباشرة تنقصهما to.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-039",
+   "kind": "single",
+   "text": "You will never know if you are good at business unless you ———.",
+   "choices": [
+    "spin",
+    "impressed",
+    "do-gooder",
+    "give it a go"
+   ],
+   "answer": 3,
+   "why": "التعبير give it a go معناه أن تجرب الشيء بنفسك، وهو فعل يناسب ما بعد you. الكلمة do-gooder اسم لشخص يحاول فعل الخير، فلا تكمل الجملة.",
+   "topic": "المفردات"
+  },
+  {
+   "id": "gen601-ex-040",
+   "kind": "single",
+   "text": "Choose the correct sentence.",
+   "choices": [
+    "There will be nothing to discuss if we will stop the meeting now.",
+    "We will stop the meeting now if there is nothing else to discuss.",
+    "We will stop the meeting now if there will be nothing to discuss.",
+    "There is nothing to discuss if we stopped the meeting now."
+   ],
+   "answer": 1,
+   "why": "في الشرط الأول يأتي بعد if المضارع البسيط، وwill في القسم الآخر وحده. الخياران اللذان فيهما will بعد if خاطئان لهذا السبب.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-041",
+   "kind": "single",
+   "text": "Our distributor called while I ——— to Jim. (I'm no longer talking to Jim.)",
+   "choices": [
+    "have been talking",
+    "was talking",
+    "is talking",
+    "would be talking"
+   ],
+   "answer": 1,
+   "why": "الاتصال قطع حدثاً مستمراً في الماضي، فنستعمل الماضي المستمر was talking بعد while. الصيغة have been talking تربط الفعل بالحاضر، والملاحظة تقول إن الحديث انتهى.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-042",
+   "kind": "single",
+   "text": "A: How is it going? I heard your company was ——— to Conway Street.\nB: That's right. The rents are cheaper there.",
+   "choices": [
+    "hanging on",
+    "considering",
+    "making",
+    "relocating"
+   ],
+   "answer": 3,
+   "why": "الفعل relocate معناه أن ينتقل العمل إلى مكان جديد، ويأتي بعده to، والرد عن الإيجار الأرخص يؤكده. الفعل consider لا يأتي بعده to مع اسم مكان.",
+   "topic": "المفردات"
+  },
+  {
+   "id": "gen601-ex-043",
+   "kind": "single",
+   "text": "'Best practice' is an irritating ——— that managers use all the time.",
+   "choices": [
+    "agenda",
+    "give it a go",
+    "buzz word",
+    "grey area"
+   ],
+   "answer": 2,
+   "why": "الكلمة buzz word هي كلمة رائجة تتكرر كثيراً في مجال ما حتى تصبح مزعجة، ويناسبها use. أما grey area فهي مسألة غير واضحة الحدود.",
+   "topic": "المفردات"
+  },
+  {
+   "id": "gen601-ex-044",
+   "kind": "single",
+   "text": "A lot of precious items ——— in auctions every year.",
+   "choices": [
+    "have been sold",
+    "are selling",
+    "sell",
+    "are sold"
+   ],
+   "answer": 3,
+   "why": "الأشياء تباع ولا تبيع، فنحتاج إلى المبني للمجهول، والعبارة every year تدل على عادة متكررة فيأتي المضارع البسيط are sold. الصيغة have been sold لا تناسب عادة سنوية.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-045",
+   "kind": "single",
+   "text": "Choose the correct response.\nA: I have a question about your computer skills. What software are you familiar with?\nB: ———",
+   "choices": [
+    "Well, my sales and marketing experience should be useful to you.",
+    "I thought you might ask that. I have good knowledge of Excel and Word.",
+    "Well, I am not an expert, but I think the most difficult to use is Access and database software.",
+    "Computer work could be very stressful and tiring at times."
+   ],
+   "answer": 1,
+   "why": "السؤال عن البرامج التي يعرفها المتقدم، فالرد الذي يسمي برامج يتقنها هو المناسب. الخيار الذي يذكر Access يتكلم عن أصعب البرامج لا عما يجيده المتكلم.",
+   "topic": "لغة المحادثة والأعمال"
+  },
+  {
+   "id": "gen601-ex-046",
+   "kind": "single",
+   "text": "Choose the correct sentence.",
+   "choices": [
+    "I bought a small round red British leather purse.",
+    "I bought a small round British red leather purse.",
+    "I bought a round small red British leather purse.",
+    "I bought a British small round red leather purse."
+   ],
+   "answer": 0,
+   "why": "ترتيب الصفات في الإنكليزية: الحجم ثم الشكل ثم اللون ثم المنشأ ثم المادة. لذلك تأتي red قبل British، وتأتي small قبل round.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-047",
+   "kind": "single",
+   "text": "China is trying to ——— the global market so there is no place for any other products.",
+   "choices": [
+    "beef up",
+    "launch",
+    "saturate",
+    "rip off"
+   ],
+   "answer": 2,
+   "why": "الفعل saturate معناه أن يغرق السوق بالبضائع حتى لا يتسع لغيرها، وهذا ما تقوله بقية الجملة. الفعل launch يستعمل لطرح منتج لا لوصف السوق.",
+   "topic": "المفردات"
+  },
+  {
+   "id": "gen601-ex-048",
+   "kind": "single",
+   "text": "The castle had ——— towers.",
+   "choices": [
+    "four enormous cylindrical stone",
+    "stone four cylindrical enormous",
+    "enormous four cylindrical stone",
+    "cylindrical four enormous stone"
+   ],
+   "answer": 0,
+   "why": "يأتي العدد أولاً، ثم الحجم، ثم الشكل، ثم المادة ملاصقة للاسم: four enormous cylindrical stone towers. وضع العدد بعد صفة الحجم خطأ.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-049",
+   "kind": "single",
+   "text": "I have read ——— of his novels.",
+   "choices": [
+    "no",
+    "none",
+    "not",
+    "any"
+   ],
+   "answer": 1,
+   "why": "الضمير none يأتي قبل of مع فعل مثبت ويعطي معنى النفي. الكلمة no تأتي قبل اسم مباشرة دون of، وany تحتاج إلى فعل منفي: I haven't read any.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-050",
+   "kind": "single",
+   "text": "He left early ——— catch the train.",
+   "choices": [
+    "not to",
+    "in order that",
+    "so that",
+    "in order to"
+   ],
+   "answer": 3,
+   "why": "بعد الفراغ مصدر catch دون فاعل، فيناسبه in order to للتعبير عن الغرض. أما so that فيحتاج إلى فاعل وفعل مساعد: so that he could catch the train.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-051",
+   "kind": "single",
+   "text": "——— apple a day keeps the doctor away.",
+   "choices": [
+    "The",
+    "An",
+    "A",
+    "(no article)"
+   ],
+   "answer": 1,
+   "fixedOrder": true,
+   "why": "الاسم مفرد معدود وغير محدد فيحتاج إلى أداة نكرة، ويبدأ apple بصوت علة فتكون an. لا يصح ترك الأداة قبل اسم مفرد معدود.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-052",
+   "kind": "single",
+   "text": "What does the word \"vineyard\" mean?",
+   "choices": [
+    "A fruit orchard",
+    "An employee of a winery",
+    "A glass of wine",
+    "Cultivated land where grapes are grown"
+   ],
+   "answer": 3,
+   "why": "الكلمة vineyard أرض تزرع بالكرمة أي العنب، وكثيراً ما يصنع منه النبيذ. أما بستان الأشجار المثمرة عموماً فهو orchard.",
+   "topic": "المفردات"
+  },
+  {
+   "id": "gen601-ex-053",
+   "kind": "single",
+   "text": "What does the word \"seedlings\" mean?",
+   "choices": [
+    "Small trees",
+    "Machines used to plant seeds",
+    "Outer coverings of seeds",
+    "Young plants that grow from seeds"
+   ],
+   "answer": 3,
+   "why": "اللاحقة ling تدل على الصغير، فكلمة seedling نبتة فتية خرجت من بذرة. الشجرة الصغيرة هي sapling، وغلاف البذرة شيء آخر.",
+   "topic": "المفردات"
+  },
+  {
+   "id": "gen601-ex-054",
+   "kind": "single",
+   "text": "Identify the ONE phrase that must be changed in order for the sentence to be correct.\nHave you talked to Sarah? She is appears to have been crying bitterly.",
+   "choices": [
+    "have been",
+    "Have you talked",
+    "is appears",
+    "bitterly"
+   ],
+   "answer": 2,
+   "why": "لا يجتمع is مع الفعل appears، فالصحيح She appears to have been crying. أما have been فصحيحة لأنها جزء من المصدر التام المستمر بعد to.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-055",
+   "kind": "single",
+   "text": "Identify the ONE phrase that must be changed in order for the sentence to be correct.\nHe is looking as though he had been drinking heavily, doesn't he?",
+   "choices": [
+    "doesn't he",
+    "had been drinking",
+    "as though",
+    "is looking"
+   ],
+   "answer": 3,
+   "why": "السؤال الذيلي doesn't he يدل على أن الفعل الرئيسي مضارع بسيط، فالصحيح He looks as though. الفعل look بمعنى يبدو يستعمل عادة بالمضارع البسيط لا المستمر.",
+   "topic": "القواعد"
+  },
+  {
+   "id": "gen601-ex-056",
+   "kind": "single",
+   "text": "Scarcely ——— he get on with his parents when he lived with them. Things are better now.",
+   "choices": [
+    "has",
+    "had",
+    "did",
+    "does"
+   ],
+   "answer": 2,
+   "why": "حين تبدأ الجملة بظرف نفي مثل scarcely يأتي الفعل المساعد قبل الفاعل. الفعل get مصدر والزمن ماض (when he lived) فالمساعد did. الصيغة had تحتاج إلى التصريف الثالث got.",
+   "topic": "القواعد"
+  }
+ ]
+}

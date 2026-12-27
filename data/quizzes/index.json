@@ -1,6 +1,36 @@
 {
  "rules": 1,
  "courses": {
+  "AIP601": [
+   {
+    "file": "AIP601.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-27.3",
+    "count": 324
+   },
+   {
+    "file": "AIP601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 8
+   }
+  ],
+  "AML601": [
+   {
+    "file": "AML601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 24
+   }
+  ],
+  "ANL601": [
+   {
+    "file": "ANL601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 111
+   }
+  ],
   "ANN601": [
    {
     "file": "ANN601.json",
@@ -11,7 +41,7 @@
    {
     "file": "ANN601-exams.json",
     "title": "أسئلة من دورات سابقة",
-    "updated": "2026-12-27.2",
+    "updated": "2026-12-27.3",
     "count": 34
    }
   ],
@@ -19,8 +49,28 @@
    {
     "file": "BAI501.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 203
+    "updated": "2026-12-27.3",
+    "count": 257
+   },
+   {
+    "file": "BAI501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 50
+   }
+  ],
+  "BAS401": [
+   {
+    "file": "BAS401.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-27.3",
+    "count": 31
+   },
+   {
+    "file": "BAS401-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 75
    }
   ],
   "BAU501": [
@@ -29,198 +79,564 @@
     "title": "مراجعة المحاضرات",
     "updated": "2026-12-24",
     "count": 163
+   },
+   {
+    "file": "BAU501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 96
    }
   ],
   "BCA501": [
    {
     "file": "BCA501.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 169
+    "updated": "2026-12-27.3",
+    "count": 173
+   },
+   {
+    "file": "BCA501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 47
+   }
+  ],
+  "BCG601": [
+   {
+    "file": "BCG601.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-27.3",
+    "count": 8
+   },
+   {
+    "file": "BCG601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 205
    }
   ],
   "BCM601": [
    {
     "file": "BCM601.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 178
+    "updated": "2026-12-27.3",
+    "count": 180
+   },
+   {
+    "file": "BCM601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 101
    }
   ],
   "BDA501": [
    {
     "file": "BDA501.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 224
+    "updated": "2026-12-27.3",
+    "count": 331
+   },
+   {
+    "file": "BDA501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 3
    }
   ],
   "BDB501": [
    {
     "file": "BDB501.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 202
+    "updated": "2026-12-27.3",
+    "count": 338
+   },
+   {
+    "file": "BDB501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 81
    }
   ],
   "BDBL501": [
    {
     "file": "BDBL501.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-26",
-    "count": 272
+    "updated": "2026-12-27.3",
+    "count": 283
+   },
+   {
+    "file": "BDBL501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 185
+   }
+  ],
+  "BDM501": [
+   {
+    "file": "BDM501.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-27.3",
+    "count": 52
+   },
+   {
+    "file": "BDM501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 197
+   }
+  ],
+  "BEC401": [
+   {
+    "file": "BEC401.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-27.3",
+    "count": 15
+   },
+   {
+    "file": "BEC401-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 115
    }
   ],
   "BIA601": [
    {
     "file": "BIA601.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-26",
-    "count": 308
+    "updated": "2026-12-27.3",
+    "count": 316
+   },
+   {
+    "file": "BIA601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 130
    }
   ],
   "BID601": [
    {
     "file": "BID601.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 289
+    "updated": "2026-12-27.3",
+    "count": 369
+   },
+   {
+    "file": "BID601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 128
    }
   ],
   "BIS601": [
    {
     "file": "BIS601.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27.3",
     "count": 223
+   },
+   {
+    "file": "BIS601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 26
+   }
+  ],
+  "BLA401": [
+   {
+    "file": "BLA401.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-27.3",
+    "count": 36
+   },
+   {
+    "file": "BLA401-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 94
+   }
+  ],
+  "BLC401": [
+   {
+    "file": "BLC401.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-27.3",
+    "count": 81
+   },
+   {
+    "file": "BLC401-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 31
+   }
+  ],
+  "BMA401": [
+   {
+    "file": "BMA401-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 55
+   }
+  ],
+  "BMA402": [
+   {
+    "file": "BMA402-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 45
    }
   ],
   "BMM601": [
    {
     "file": "BMM601.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-11-27",
+    "updated": "2026-12-27.3",
     "count": 301
+   },
+   {
+    "file": "BMM601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 233
    }
   ],
   "BMP601": [
    {
     "file": "BMP601.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 205
+    "updated": "2026-12-27.3",
+    "count": 375
+   },
+   {
+    "file": "BMP601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 163
+   }
+  ],
+  "BNA401": [
+   {
+    "file": "BNA401.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-27.3",
+    "count": 40
+   },
+   {
+    "file": "BNA401-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 125
    }
   ],
   "BNT501": [
    {
     "file": "BNT501.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-13",
-    "count": 282
+    "updated": "2026-12-27.3",
+    "count": 343
+   },
+   {
+    "file": "BNT501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 95
    }
   ],
   "BOS501": [
    {
     "file": "BOS501.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-13",
-    "count": 279
+    "updated": "2026-12-27.3",
+    "count": 300
+   },
+   {
+    "file": "BOS501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 236
+   }
+  ],
+  "BOSL501": [
+   {
+    "file": "BOSL501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 403
+   }
+  ],
+  "BPG401": [
+   {
+    "file": "BPG401-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 58
    }
   ],
   "BPG402": [
    {
     "file": "BPG402.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27.3",
     "count": 172
+   },
+   {
+    "file": "BPG402-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 49
    }
   ],
   "BPG601": [
    {
     "file": "BPG601.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27.3",
     "count": 185
+   },
+   {
+    "file": "BPG601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 126
+   }
+  ],
+  "BPH401": [
+   {
+    "file": "BPH401.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-27.3",
+    "count": 115
+   },
+   {
+    "file": "BPH401-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 300
+   }
+  ],
+  "BPS601": [
+   {
+    "file": "BPS601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 204
    }
   ],
   "BSE601": [
    {
     "file": "BSE601.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 204
+    "updated": "2026-12-27.3",
+    "count": 406
+   },
+   {
+    "file": "BSE601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 30
+   }
+  ],
+  "BSM601": [
+   {
+    "file": "BSM601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 58
+   }
+  ],
+  "BSP501": [
+   {
+    "file": "BSP501.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-27.3",
+    "count": 5
+   },
+   {
+    "file": "BSP501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 143
+   }
+  ],
+  "BTS501": [
+   {
+    "file": "BTS501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 209
    }
   ],
   "BWP401": [
    {
     "file": "BWP401.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 241
+    "updated": "2026-12-27.3",
+    "count": 264
+   },
+   {
+    "file": "BWP401-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 98
    }
   ],
   "BWP501": [
    {
     "file": "BWP501.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 270
+    "updated": "2026-12-27.3",
+    "count": 344
+   },
+   {
+    "file": "BWP501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 22
+   }
+  ],
+  "GAC501": [
+   {
+    "file": "GAC501.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-27.3",
+    "count": 70
+   },
+   {
+    "file": "GAC501-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 80
    }
   ],
   "GCS301": [
    {
     "file": "GCS301.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 214
+    "updated": "2026-12-27.3",
+    "count": 356
+   }
+  ],
+  "GEN601": [
+   {
+    "file": "GEN601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 55
+   }
+  ],
+  "GEP601": [
+   {
+    "file": "GEP601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 47
    }
   ],
   "GET601": [
    {
     "file": "GET601.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 312
+    "updated": "2026-12-27.3",
+    "count": 352
+   },
+   {
+    "file": "GET601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 96
    }
   ],
   "GMN401": [
    {
     "file": "GMN401.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 204
+    "updated": "2026-12-27.3",
+    "count": 207
+   },
+   {
+    "file": "GMN401-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 279
    }
   ],
   "GOE301": [
    {
     "file": "GOE301.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-13",
-    "count": 142
+    "updated": "2026-12-27.3",
+    "count": 172
+   },
+   {
+    "file": "GOE301-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 36
    }
   ],
   "GPM601": [
    {
     "file": "GPM601.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-13",
-    "count": 280
+    "updated": "2026-12-27.3",
+    "count": 303
+   },
+   {
+    "file": "GPM601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 135
+   }
+  ],
+  "GTW301": [
+   {
+    "file": "GTW301.json",
+    "title": "مراجعة المحاضرات",
+    "updated": "2026-12-27.3",
+    "count": 85
+   },
+   {
+    "file": "GTW301-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 92
+   }
+  ],
+  "MBC601": [
+   {
+    "file": "MBC601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 58
    }
   ],
   "MDA601": [
    {
     "file": "MDA601.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27.3",
     "count": 200
+   },
+   {
+    "file": "MDA601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 20
    }
   ],
   "PT": [
    {
     "file": "PT.json",
     "title": "أسئلة تحديد المستوى",
-    "updated": "2026-11-27",
+    "updated": "2026-12-27.3",
     "count": 584
+   }
+  ],
+  "SIR601": [
+   {
+    "file": "SIR601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27.3",
+    "count": 62
    }
   ]
  },

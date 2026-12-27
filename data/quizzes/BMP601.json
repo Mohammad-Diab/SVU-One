@@ -138,7 +138,7 @@
     "لغتا Swift وObjective-C",
     "لغتا PHP وJavaScript",
     "لغتا Java وKotlin",
-    "لغتا C# وVisual Basic"
+    "لغتا ‎C#‎ وVisual Basic"
    ],
    "answer": 2,
    "why": "يذكر الفصل أن المكتبات الأساسية تتيح تطوير التطبيقات بلغتي Java وKotlin. لغة Swift خاصة بأنظمة Apple.",
@@ -193,7 +193,7 @@
    "choices": [
     "بيئة Visual Studio مع إضافة Xamarin",
     "أندرويد ستوديو Android Studio",
-    "محرر Notepad++ مع مترجم Java",
+    "محرر ‎Notepad++‎ مع مترجم Java",
     "بيئة Xcode من شركة Apple"
    ],
    "answer": 1,
@@ -239,7 +239,7 @@
     "32 GB"
    ],
    "answer": 0,
-   "why": "يذكر الفصل 8 GB حدا أدنى للذاكرة، إضافة إلى 8 GB من مساحة القرص للمحاكي والبيئة والأدوات. القيمة 4 GB كانت حدا أقدم ولا تكفي اليوم بحسب الفصل.",
+   "why": "يذكر الفصل ‎8 GB‎ حدا أدنى للذاكرة، إضافة إلى ‎8 GB‎ من مساحة القرص للمحاكي والبيئة والأدوات. القيمة ‎4 GB‎ كانت حدا أقدم ولا تكفي اليوم بحسب الفصل.",
    "topic": "إعداد أندرويد ستوديو"
   },
   {
@@ -324,7 +324,8 @@
    ],
    "answer": 0,
    "why": "تتولى Gradle بناء المشروع وتنزيل المكتبات المعتمدة وإنتاج APK. تصميم الواجهة يتم في محرر النسق.",
-   "topic": "إعداد أندرويد ستوديو"
+   "topic": "إعداد أندرويد ستوديو",
+   "source": "دورة F24"
   },
   {
    "id": "bmp601-024",
@@ -561,7 +562,7 @@
     "الملف strings.xml في res/layout"
    ],
    "answer": 1,
-   "why": "تعرف الألوان مرة في colors.xml ويشار إليها بـ @color/name. ملف البيان لا يحتوي تعريف الألوان.",
+   "why": "تعرف الألوان مرة في colors.xml ويشار إليها بـ ‎@color/name‎. ملف البيان لا يحتوي تعريف الألوان.",
    "topic": "بيئة أندرويد ستوديو"
   },
   {
@@ -595,11 +596,11 @@
   {
    "id": "bmp601-043",
    "kind": "single",
-   "text": "لماذا يفضل الإشارة إلى نص بـ @string/title بدل كتابته مباشرة في النسق؟",
+   "text": "لماذا يفضل الإشارة إلى نص بـ ‎@string/title‎ بدل كتابته مباشرة في النسق؟",
    "choices": [
     "لأن النصوص المباشرة لا تظهر على المحاكي",
     "لتسهيل الترجمة وتوحيد النصوص في مكان واحد",
-    "لأن @string يجعل النص قابلا للتحرير من المستخدم",
+    "لأن ‎@string‎ يجعل النص قابلا للتحرير من المستخدم",
     "لأن كتابة النص مباشرة تمنع تشغيل التطبيق"
    ],
    "answer": 1,
@@ -637,7 +638,7 @@
   {
    "id": "bmp601-046",
    "kind": "single",
-   "text": "ما الذي تفعله السمة android:orientation=\"vertical\" في LinearLayout؟",
+   "text": "ما الذي تفعله السمة ‎android:orientation=\"vertical\"‎ في LinearLayout؟",
    "choices": [
     "تكدس العناصر فوق بعضها",
     "ترتب العناصر بعضها تحت بعض",
@@ -651,7 +652,7 @@
   {
    "id": "bmp601-047",
    "kind": "single",
-   "text": "في LinearLayout أفقي فيه زران، الأول layout_weight=\"1\" والثاني layout_weight=\"2\" وعرضهما 0dp. ما نصيب الأول من العرض؟",
+   "text": "في LinearLayout أفقي فيه زران، الأول ‎layout_weight=\"1\"‎ والثاني ‎layout_weight=\"2\"‎ وعرضهما 0dp. ما نصيب الأول من العرض؟",
    "choices": [
     "النصف",
     "الربع",
@@ -721,7 +722,7 @@
   {
    "id": "bmp601-052",
    "kind": "single",
-   "text": "ماذا يعني القيد app:layout_constraintStart_toStartOf=\"parent\"؟",
+   "text": "ماذا يعني القيد ‎app:layout_constraintStart_toStartOf=\"parent\"‎؟",
    "choices": [
     "بداية العنصر مثبتة ببداية الأب",
     "نهاية العنصر مثبتة ببداية الأب",
@@ -1565,7 +1566,7 @@
    "choices": [
     "بعد مرات الضغط على الشاشة",
     "بقراءة نص الزر الذي ضغطه المستخدم",
-    "بمقارنة item.getItemId() بالمعرفات",
+    "بمقارنة ‎item.getItemId()‎ بالمعرفات",
     "بالنظر إلى ترتيب العنصر في القائمة عند الضغط"
    ],
    "answer": 2,
@@ -1729,7 +1730,7 @@
   {
    "id": "bmp601-124",
    "kind": "single",
-   "text": "ما الذي تفعله السمة android:configChanges=\"orientation|screenSize\" في ملف البيان؟",
+   "text": "ما الذي تفعله السمة ‎android:configChanges=\"orientation|screenSize\"‎ في ملف البيان؟",
    "choices": [
     "تمنع إعادة الإنشاء عند تغيير الاتجاه",
     "تمنع المستخدم من تدوير الجهاز",
@@ -1771,7 +1772,7 @@
   {
    "id": "bmp601-127",
    "kind": "single",
-   "text": "ماذا يفعل استدعاء finish() داخل نشاط؟",
+   "text": "ماذا يفعل استدعاء ‎finish()‎ داخل نشاط؟",
    "choices": [
     "يعيد تشغيل النشاط من البداية بحالة جديدة",
     "ينهي النشاط ويزيله من المكدس",
@@ -2182,7 +2183,7 @@
     "فتح اتصال بقاعدة البيانات",
     "طلب صلاحية التخزين الخارجي من المستخدم",
     "إنشاء ملف XML يدويا في res",
-    "الحصول على محرر بالطريقة edit()"
+    "الحصول على محرر بالطريقة ‎edit()‎"
    ],
    "answer": 3,
    "why": "تعدل التفضيلات عبر SharedPreferences.Editor الذي يعيده edit، ثم تكتب القيم بطرائق putX. لا تحتاج إلى صلاحية.",
@@ -2191,7 +2192,7 @@
   {
    "id": "bmp601-157",
    "kind": "single",
-   "text": "ما الفرق بين apply() وcommit() في حفظ التفضيلات؟",
+   "text": "ما الفرق بين ‎apply()‎ و‎commit()‎ في حفظ التفضيلات؟",
    "choices": [
     "الأول يحذف القيم القديمة، والثاني يضيف القيم الجديدة",
     "الأول متزامن ويعيد نجاحه، والثاني غير متزامن",
@@ -2557,10 +2558,10 @@
    "kind": "single",
    "text": "كيف تصل التجزئة إلى النشاط الذي يحتضنها؟",
    "choices": [
-    "بالطريقة getParentLayout()",
-    "بالطريقة getActivity()",
-    "بالطريقة getIntent()",
-    "بالطريقة findFragmentById()"
+    "بالطريقة ‎getParentLayout()‎",
+    "بالطريقة ‎getActivity()‎",
+    "بالطريقة ‎getIntent()‎",
+    "بالطريقة ‎findFragmentById()‎"
    ],
    "answer": 1,
    "why": "تعيد getActivity النشاط المضيف، فيمكن عبره استدعاء طرائقه. findFragmentById يستعمله النشاط للعثور على التجزئة لا العكس.",
@@ -2731,7 +2732,7 @@
     "file://"
    ],
    "answer": 2,
-   "why": "تبدأ عناوين المزودات بالمخطط content:// يليه اسم السلطة authority ثم المسار. file:// يشير إلى ملف مباشرة.",
+   "why": "تبدأ عناوين المزودات بالمخطط ‎content://‎ يليه اسم السلطة authority ثم المسار. ‎file://‎ يشير إلى ملف مباشرة.",
    "topic": "مزود المحتوى"
   },
   {
@@ -2873,6 +2874,2399 @@
    "answer": 1,
    "why": "الغرض الأساسي من المزود مشاركة البيانات بين التطبيقات، فإن لم توجد مشاركة يكفي SQLiteOpenHelper. ليس شرطا لإنشاء القاعدة.",
    "topic": "مزود المحتوى"
+  },
+  {
+   "id": "bmp601-c001",
+   "kind": "single",
+   "text": "أي طريقة من طرائق عرض ملف النسق تظهر رماز XML ومعاينة الشاشة جنبا إلى جنب؟",
+   "choices": [
+    "طريقة التصميم Design",
+    "طريقة المخطط Blueprint",
+    "طريقة الدمج Split",
+    "طريقة الرماز Code"
+   ],
+   "answer": 2,
+   "why": "تقسم Split النافذة بين الرماز والتصميم، فترى أثر كل تعديل فورا. أما Blueprint فتعرض مخطط الحدود والقيود، ولا تعرض رماز XML.",
+   "topic": "بيئة أندرويد ستوديو"
+  },
+  {
+   "id": "bmp601-c002",
+   "kind": "single",
+   "text": "أي جزء من محرر النسق يعرض التسلسل الهرمي للعناصر، أي ما يقع داخل ماذا؟",
+   "choices": [
+    "لوحة العناصر Palette",
+    "شجرة العناصر Component Tree",
+    "نافذة السمات Attributes",
+    "شريط الأدوات Toolbar"
+   ],
+   "answer": 1,
+   "why": "تظهر الشجرة كل عنصر تحت الحاوية التي تضمه. أما Palette فمخزن العناصر التي تسحب إلى الشاشة، ونافذة السمات تخص العنصر المحدد وحده.",
+   "topic": "بيئة أندرويد ستوديو"
+  },
+  {
+   "id": "bmp601-c003",
+   "kind": "single",
+   "text": "تريد تغيير الألوان الأساسية التي تشترك فيها كل شاشات التطبيق مرة واحدة. أي ملف يحوي النمط الأساسي الذي تعدله؟",
+   "choices": [
+    "الملف strings.xml",
+    "الملف activity_main.xml",
+    "الملف build.gradle",
+    "الملف themes.xml"
+   ],
+   "answer": 3,
+   "why": "يعرف themes.xml النمط الأساسي الذي يطبقه ملف البيان على التطبيق كله. أما activity_main.xml فيصف شاشة واحدة، وتغييره لا يصل إلى غيرها.",
+   "topic": "بيئة أندرويد ستوديو"
+  },
+  {
+   "id": "bmp601-c004",
+   "kind": "single",
+   "text": "كيف تكتب في strings.xml مصفوفة نصوص اسمها days؟",
+   "choices": [
+    "<string-array name=\"days\">\n  <item>Sunday</item>\n</string-array>",
+    "<array-string name=\"days\">\n  <item>Sunday</item>\n</array-string>",
+    "<string name=\"days\">\n  <item>Sunday</item>\n</string>",
+    "<string-array id=\"days\">\n  <string>Sunday</string>\n</string-array>"
+   ],
+   "answer": 0,
+   "why": "وسم المصفوفة string-array، واسمها في السمة name، وكل عنصر في وسم item. أما الوسم string وحده فيعرف نصا واحدا لا قائمة.",
+   "topic": "بيئة أندرويد ستوديو"
+  },
+  {
+   "id": "bmp601-c005",
+   "kind": "single",
+   "text": "ما أقل ارتفاع يقترحه أندرويد ستوديو لحقل إدخال أو زر كي يسهل لمسه؟",
+   "choices": [
+    "24dp",
+    "16sp",
+    "48dp",
+    "48px"
+   ],
+   "answer": 2,
+   "why": "يظهر المحرر تنبيها إذا قل ارتفاع العنصر عن 48dp. ولا تصلح px بدلا منها، لأن 48 بكسل مساحة صغيرة جدا على الشاشات العالية الكثافة.",
+   "topic": "بيئة أندرويد ستوديو"
+  },
+  {
+   "id": "bmp601-c006",
+   "kind": "single",
+   "text": "ما أقل ما يحتاجه عنصر في نسق القيد ليصبح موضعه محددا؟",
+   "choices": [
+    "أربعة قيود من جهاته كلها",
+    "قيد أفقي وقيد رأسي",
+    "قيدان أفقيان من جانبيه",
+    "قيد واحد في أي اتجاه"
+   ],
+   "answer": 1,
+   "why": "يحدد القيد الأفقي موضعه يمينا ويسارا، والرأسي موضعه أعلى وأسفل. قيدان أفقيان معا لا يكفيان، لأن الموضع الرأسي يبقى مجهولا.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c007",
+   "kind": "single",
+   "text": "زر عرضه wrap_content مقيد من يساره ويمينه بحدي الشاشة، وقيمة layout_constraintHorizontal_bias له 0.25. أين يظهر أفقيا؟",
+   "choices": [
+    "أقرب إلى الحد الأيمن من الأيسر",
+    "في منتصف المسافة بين الحدين",
+    "ملتصقا بالحد الأيسر تماما",
+    "أقرب إلى الحد الأيسر من الأيمن"
+   ],
+   "answer": 3,
+   "why": "يوزع bias الفراغ حول العنصر: ربعه قبل الزر وثلاثة أرباعه بعده. يقع في المنتصف عند 0.5، ويلتصق بالحد الأيسر عند 0.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c008",
+   "kind": "single",
+   "text": "وضعت عدة عناصر في نسق القيد دون أي قيد، وتريد أن يقترح أندرويد ستوديو قيودها كلها بنقرة واحدة. أي أداة تستعمل؟",
+   "choices": [
+    "استنتاج القيود Infer Constraints",
+    "حذف القيود Clear Constraints",
+    "الدليل التوجيهي Guideline",
+    "الاتصال التلقائي Autoconnect"
+   ],
+   "answer": 0,
+   "why": "تستنتج الأداة قيود جميع العناصر الموجودة على الشاشة. أما Autoconnect فيربط العنصر الذي تفلته بعد تشغيله، ولا يعود إلى ما وضعته قبله.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c009",
+   "kind": "single",
+   "text": "أي مساعد في نسق القيد يخفي عدة عناصر معا بتغيير سمة الرؤية visibility مرة واحدة؟",
+   "choices": [
+    "الدليل Guideline",
+    "المجموعة Group",
+    "الحاجز Barrier"
+   ],
+   "answer": 1,
+   "why": "تسرد المجموعة معرفات العناصر في constraint_referenced_ids وتطبق الرؤية عليها كلها. ويذكر الحاجز معرفات بالسمة نفسها، لكنه يستعملها ليمنع التداخل لا للإخفاء.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c010",
+   "kind": "single",
+   "text": "نصان فوق بعضهما يتغير طولهما بحسب اللغة، وتريد زرا يبقى دائما بعد أطولهما. بماذا تقيد الزر؟",
+   "choices": [
+    "بنهاية النص الأول وحده",
+    "بمجموعة Group تضم النصين",
+    "بدليل Guideline في منتصف الشاشة",
+    "بحاجز Barrier يشير إلى النصين"
+   ],
+   "answer": 3,
+   "why": "يتحرك الحاجز مع أبعد حد للعناصر التي يشير إليها، فيتبعه الزر. أما الدليل فموضعه ثابت لا يتأثر بطول النص، فقد يغطيه نص طويل.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c011",
+   "kind": "single",
+   "text": "أي سمة تكتبها للزر B ليقع على يمين الزر A مباشرة؟",
+   "choices": [
+    "app:layout_constraintLeft_toRightOf=\"@+id/A\"",
+    "app:layout_constraintRight_toLeftOf=\"@+id/A\"",
+    "app:layout_constraintRight_toRightOf=\"@+id/A\"",
+    "app:layout_constraintLeft_toLeftOf=\"@+id/A\""
+   ],
+   "answer": 0,
+   "why": "الجزء الأول من الاسم حد العنصر نفسه، والثاني حد العنصر الآخر: يسار B عند يمين A. أما Right_toLeftOf فتضع B على يسار A.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c012",
+   "kind": "single",
+   "text": "نسق خطي أفقي فيه السمة ‎weightSum=\"4\"‎ وزر واحد عرضه 0dp ووزنه 1. كم يأخذ الزر من العرض؟",
+   "choices": [
+    "العرض كله",
+    "لا يظهر أبدا",
+    "ربع العرض",
+    "نصف العرض"
+   ],
+   "answer": 2,
+   "why": "يقسم العرض على مجموع الأوزان المكتوب وهو 4، فينال الزر 1 من 4. لو حذفت weightSum لصار المجموع 1 وأخذ الزر العرض كله.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c013",
+   "kind": "single",
+   "text": "أربعة أزرار في نسق خطي عمودي، ارتفاع كل منها 0dp ووزنه 2. كم يأخذ كل زر من الارتفاع؟",
+   "choices": [
+    "مثلي ارتفاع نصه",
+    "ثمن الارتفاع",
+    "نصف الارتفاع",
+    "ربع الارتفاع"
+   ],
+   "answer": 3,
+   "why": "مجموع الأوزان 8 ولكل زر 2، أي الربع. المهم نسبة الوزن إلى المجموع لا قيمته، فالنتيجة نفسها لو كان وزن كل زر 1.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c014",
+   "kind": "single",
+   "text": "أي قيمة للسمة android:stretchColumns تعطي الجدول المرسوم، وفيه صف من عمودين؟",
+   "images": [
+    {
+     "image": "images/bmp601-c014.png",
+     "alt": "شاشة عرضها كامل وفيها صف جدول من خليتين: الأولى Text 1 عريضة جدا، والثانية Text 2 بقدر نصها."
+    }
+   ],
+   "choices": [
+    "\"0\"",
+    "\"*\"",
+    "\"1\""
+   ],
+   "answer": 0,
+   "why": "ترقم الأعمدة بدءا من الصفر، فالقيمة 0 تمد العمود الأول إلى المساحة الفارغة. القيمة 1 تمد الثاني، والنجمة تمد العمودين معا.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c015",
+   "kind": "single",
+   "text": "في الجدول المرسوم صف من أربعة أزرار. ما قيمة layout_span لكل من الخانة First number وخانة الناتج 110، بهذا الترتيب؟",
+   "images": [
+    {
+     "image": "images/bmp601-c015.png",
+     "alt": "جدول عرضه أربعة أعمدة: في الصف الأول خانتان First number وSecond number، وفي الثاني خانتا إدخال 78 و32، وفي الثالث أربعة أزرار + و− و× و÷، وفي الأخير خانة واحدة بعرض الجدول فيها ‎78 + 32 = 110‎.‏"
+    }
+   ],
+   "choices": [
+    "2 ثم 2",
+    "2 ثم 4",
+    "1 ثم 1",
+    "1 ثم 4"
+   ],
+   "answer": 1,
+   "why": "يحدد صف الأزرار أربعة أعمدة. في الصف الأول خانتان تتقاسمانها، فلكل منهما عمودان، وخانة الناتج وحدها في صفها فتمتد على الأربعة.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c016",
+   "kind": "single",
+   "text": "ما أثر السمة ‎android:shrinkColumns=\"0\"‎ في نسق الجدول؟",
+   "choices": [
+    "لا يتقلص أي عمود في الجدول",
+    "يصبح عرض كل الأعمدة صفرا",
+    "يلتف نص العمود الأول ليضيق عرضه",
+    "يختفي العمود الأول من الجدول"
+   ],
+   "answer": 2,
+   "why": "القيمة رقم عمود لا عدد أعمدة، والعمود 0 هو الأول. تظن القيمة 0 تعطيلا للتقليص، وإخفاء العمود عمل السمة collapseColumns.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c017",
+   "kind": "single",
+   "text": "جدول عمودان: في الأول النص A وفي الثاني النص B، وضبطت له ‎android:collapseColumns=\"0\"‎. ماذا يظهر على الشاشة؟",
+   "choices": [
+    "لا يظهر أي نص",
+    "النصان A وB",
+    "النص B وحده",
+    "النص A وحده"
+   ],
+   "answer": 2,
+   "why": "تطوي السمة العمود ذا الرقم المذكور فلا يرى، والرقم 0 للعمود الأول. يظهر النصان معا لو حذفت السمة.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c018",
+   "kind": "single",
+   "text": "نسق إطار أبعاده wrap_content وفيه صورة وحيدة رؤيتها gone، والسمة measureAllChildren فيه قيمتها true. ما أبعاد النسق؟",
+   "choices": [
+    "نصف أبعاد الصورة",
+    "أبعاد الصورة مع أنها مخفية",
+    "صفر لأن الصورة مخفية",
+    "أبعاد الشاشة كلها"
+   ],
+   "answer": 1,
+   "why": "تجعل true النسق يقيس كل أبنائه، ومنهم المخفي. القيمة الافتراضية false تحسب الظاهر وحده، فيصبح العرض والارتفاع صفرا هنا.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c019",
+   "kind": "single",
+   "text": "كيف تضع زرا في الزاوية العلوية اليسرى من نسق الإطار؟",
+   "choices": [
+    "android:layout_gravity=\"top|left\"",
+    "android:layout_gravity=\"top,left\"",
+    "android:gravity=\"top|left\"",
+    "android:layout_weight=\"top|left\""
+   ],
+   "answer": 0,
+   "why": "تجمع القيمتان بالرمز | لا بالفاصلة. أما gravity دون layout فتحرك نص الزر داخله، ولا تنقل الزر نفسه في الإطار.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c020",
+   "kind": "single",
+   "text": "ما النسق الذي يستعمله أندرويد ستوديو افتراضيا في ملف واجهة التجزئة Fragment؟",
+   "choices": [
+    "النسق الخطي",
+    "نسق القيد",
+    "نسق الجدول",
+    "نسق الإطار"
+   ],
+   "answer": 3,
+   "why": "يكون الجذر في ملف التجزئة الجديدة FrameLayout، لأنها كثيرا ما تعرض محتوى واحدا يستبدل. أما نسق القيد فهو الافتراضي في النشاط الجديد.",
+   "topic": "النسق"
+  },
+  {
+   "id": "bmp601-c021",
+   "kind": "single",
+   "text": "أي عنصر يستجيب للنقر كالزر ويعرض صورة؟",
+   "choices": [
+    "ToggleButton",
+    "ImageButton",
+    "CardView",
+    "RadioButton"
+   ],
+   "answer": 1,
+   "why": "يجمع ImageButton سلوك الزر وعرض صورة تحددها السمة src. أما ToggleButton فزر ذو حالتين، ونصه يتبدل بينهما.",
+   "topic": "واجهة المستخدم والعناصر الأساسية"
+  },
+  {
+   "id": "bmp601-c022",
+   "kind": "single",
+   "text": "زر «إرسال» يجب أن يبقى ظاهرا دون أن يستجيب للنقر إلى أن يكتمل النموذج. ماذا تكتب؟",
+   "choices": [
+    "btnSend.setVisibility(View.GONE);",
+    "btnSend.setChecked(false);",
+    "btnSend.setEnabled(false);",
+    "btnSend.isEnabled(false);"
+   ],
+   "answer": 2,
+   "why": "تعطل setEnabled(false) العنصر وتبقيه في مكانه. أما isEnabled فتسأل عن الحالة ولا تأخذ معاملا، والقيمة GONE تخفي الزر كله.",
+   "topic": "واجهة المستخدم والعناصر الأساسية"
+  },
+  {
+   "id": "bmp601-c023",
+   "kind": "single",
+   "text": "كيف تجعل عنصر TimePicker يعرض الوقت بنظام 24 ساعة؟",
+   "choices": [
+    "tp_Time.setIs24HourView(24);",
+    "tp_Time.setHour(24);",
+    "tp_Time.is24HourView(true);",
+    "tp_Time.setIs24HourView(true);"
+   ],
+   "answer": 3,
+   "why": "تأخذ setIs24HourView قيمة منطقية، true لنظام 24 وfalse لنظام AM/PM. أما is24HourView فتعيد الوضع الحالي ولا تغيره.",
+   "topic": "واجهة المستخدم والعناصر الأساسية"
+  },
+  {
+   "id": "bmp601-c024",
+   "kind": "single",
+   "text": "ما الذي يخزنه المتغير hour بعد تنفيذ التعليمتين؟",
+   "images": [
+    {
+     "image": "images/bmp601-c024.png",
+     "alt": "Calendar calendar = Calendar.getInstance();\nint hour = calendar.get(Calendar.HOUR_OF_DAY);"
+    }
+   ],
+   "choices": [
+    "الساعة الحالية في الجهاز بنظام 24",
+    "الساعة التي اختارها المستخدم",
+    "الساعة الحالية في الجهاز بنظام 12",
+    "عدد الساعات منذ فتح التطبيق"
+   ],
+   "answer": 0,
+   "why": "يعطي getInstance وقت الجهاز الآن، وHOUR_OF_DAY الساعة من 0 إلى 23. أما الوقت المختار فتعيده getHour من العنصر TimePicker.",
+   "topic": "واجهة المستخدم والعناصر الأساسية"
+  },
+  {
+   "id": "bmp601-c025",
+   "kind": "single",
+   "text": "اختار المستخدم شهر شباط في عنصر DatePicker. ما القيمة التي تعيدها الطريقة ‎getMonth()‎؟",
+   "choices": [
+    "1",
+    "\"February\"",
+    "0",
+    "2"
+   ],
+   "answer": 0,
+   "why": "ترقم الأشهر من الصفر: كانون الثاني 0 وشباط 1. لذلك تجمع 1 مع النتيجة قبل عرضها، ومن ينسى ذلك يعرض الشهر السابق.",
+   "topic": "واجهة المستخدم والعناصر الأساسية"
+  },
+  {
+   "id": "bmp601-c026",
+   "kind": "single",
+   "text": "ماذا تخبر عنصر RecyclerView عندما تستدعي setHasFixedSize(true)؟",
+   "choices": [
+    "أن حجمه يتبع عدد البنود فيه",
+    "أن التمرير فيه غير مسموح",
+    "أن حجمه لا يتغير بمحتوى الموائم",
+    "أن عدد بنوده لن يتغير أبدا"
+   ],
+   "answer": 2,
+   "why": "يستغني العنصر بذلك عن إعادة حساب حجمه كلما تغيرت البيانات. لا تمنع القيمة إضافة بنود أو حذفها، فالثابت حجم العنصر لا عدد بنوده.",
+   "topic": "واجهة المستخدم والعناصر الأساسية"
+  },
+  {
+   "id": "bmp601-c027",
+   "kind": "single",
+   "text": "أي نسق يعد عنصر البطاقة CardView إصدارا موسعا منه؟",
+   "choices": [
+    "النسق الخطي",
+    "نسق القيد",
+    "نسق الجدول",
+    "نسق الإطار"
+   ],
+   "answer": 3,
+   "why": "يرث CardView من FrameLayout ويضيف إليه الزوايا المستديرة والظل. لذلك تتراكب العناصر داخله إن لم تضع فيه نسقا آخر يرتبها.",
+   "topic": "واجهة المستخدم والعناصر الأساسية"
+  },
+  {
+   "id": "bmp601-c028",
+   "kind": "single",
+   "text": "أي سمة تجعل زوايا البطاقة CardView مستديرة؟",
+   "choices": [
+    "app:cardElevation",
+    "app:cardCornerRadius",
+    "app:cardRadius",
+    "app:cardUseCompatPadding"
+   ],
+   "answer": 1,
+   "why": "تحدد cardCornerRadius نصف قطر الزاوية، مثل 5dp. أما cardElevation فتحدد حجم الظل تحت البطاقة، ولا وجود لسمة باسم cardRadius.",
+   "topic": "واجهة المستخدم والعناصر الأساسية"
+  },
+  {
+   "id": "bmp601-c029",
+   "kind": "single",
+   "text": "ما الذي تعيده الطريقة onCreateViewHolder في الموائم؟",
+   "choices": [
+    "رقم موضع الصف في القائمة",
+    "غرض ViewHolder لصف جديد",
+    "غرض View من ملف النسق",
+    "غرض Adapter جاهزا للربط"
+   ],
+   "answer": 1,
+   "why": "تحول الطريقة ملف نسق الصف إلى View ثم تلفه في غرض ViewHolder وتعيده. الطريقة نفسها لا تملأ البيانات، فهذا عمل onBindViewHolder.",
+   "topic": "واجهة المستخدم والعناصر الأساسية"
+  },
+  {
+   "id": "bmp601-c030",
+   "kind": "single",
+   "text": "داخل onItemSelected، كيف تعرف رقم موضع البند المختار في Spinner ممثلا بالمعامل arg0؟",
+   "choices": [
+    "arg0.getSelectedItemIndex()",
+    "arg0.getSelectedItem()",
+    "arg0.getItemCount()",
+    "arg0.getSelectedItemPosition()"
+   ],
+   "answer": 3,
+   "why": "تعيد getSelectedItemPosition رقما يبدأ من الصفر. أما getSelectedItem فتعيد البند نفسه لا موضعه، ولا توجد طريقة باسم getSelectedItemIndex.",
+   "topic": "واجهة المستخدم والعناصر الأساسية"
+  },
+  {
+   "id": "bmp601-c031",
+   "kind": "single",
+   "text": "المصفوفة days معرفة في strings.xml. أي تعليمة تنشئ منها موائما لعنصر Spinner؟",
+   "choices": [
+    "ArrayAdapter.createFromResource(this, android.R.layout.simple_spinner_item, R.array.days);",
+    "ArrayAdapter.createFromResource(this, R.string.days, android.R.layout.simple_spinner_item);",
+    "ArrayAdapter.createFromResource(this, R.array.days, android.R.layout.simple_spinner_item);",
+    "ArrayAdapter.createFromResource(R.array.days, this, android.R.layout.simple_spinner_item);"
+   ],
+   "answer": 2,
+   "why": "الترتيب: السياق ثم المصفوفة ثم نسق البند، والمصفوفات في الصف ‎R.array‎. أما ‎R.string‎ فتجمع النصوص المفردة لا المصفوفات.",
+   "topic": "واجهة المستخدم والعناصر الأساسية"
+  },
+  {
+   "id": "bmp601-c032",
+   "kind": "single",
+   "text": "ما الخطأ في التعليمة التالية؟",
+   "images": [
+    {
+     "image": "images/bmp601-c032.png",
+     "alt": "Toast toast = Toast.makeText(\n    getApplicationContext(),\n    \"Hello\", Toast.LENGTH_LONG).show();"
+    }
+   ],
+   "choices": [
+    "لا تعيد show قيمة تسند إلى toast",
+    "لا تستدعى show إلا بعد setGravity",
+    "يجب أن يكون النص هو المعامل الأول",
+    "لا يصح السياق getApplicationContext"
+   ],
+   "answer": 0,
+   "why": "تنتهي السلسلة بالطريقة show ونوعها void، فيرفض المترجم الإسناد. الصحيح أن تنشئ toast أولا ثم تستدعي ‎toast.show()‎ في تعليمة ثانية، أو أن تحذف الإسناد.",
+   "topic": "الرسائل"
+  },
+  {
+   "id": "bmp601-c033",
+   "kind": "single",
+   "text": "أين تظهر الرسالة الموجزة بعد toast.setGravity(Gravity.TOP | Gravity.LEFT, 0, 0)؟",
+   "choices": [
+    "في أسفل الشاشة وهو مكانها المعتاد",
+    "في وسط الشاشة لأن الإحداثيين صفر",
+    "في منتصف الحافة العلوية للشاشة",
+    "في الزاوية العلوية اليسرى دون إزاحة"
+   ],
+   "answer": 3,
+   "why": "الثابتان يحددان الزاوية، والصفران إزاحة أفقية ورأسية عنها لا إحداثيات على الشاشة. لو كتبت 0 و100 لنزلت الرسالة قليلا عن الزاوية.",
+   "topic": "الرسائل"
+  },
+  {
+   "id": "bmp601-c034",
+   "kind": "single",
+   "text": "لديك ملف نسق لرسالة موجزة مخصصة. ما الترتيب الصحيح لعرضها؟",
+   "choices": [
+    "استدعاء setText ثم setView ثم inflate",
+    "تحويل النسق بالطريقة inflate ثم setView ثم show",
+    "تحويل النسق بالطريقة inflate ثم show ثم setView",
+    "استدعاء setView ثم inflate ثم show"
+   ],
+   "answer": 1,
+   "why": "تحول inflate ملف XML إلى غرض View، وتجعله setView واجهة الرسالة، ثم تظهرها show. لا يمكن تمرير النسق إلى setView قبل تحويله.",
+   "topic": "الرسائل"
+  },
+  {
+   "id": "bmp601-c035",
+   "kind": "single",
+   "text": "في صندوق تأكيد الخروج، وضعت ‎finish()‎ داخل onClick للزر الذي يضيفه setPositiveButton. ماذا يحدث عند نقره؟",
+   "choices": [
+    "ينتهي كل تطبيق مفتوح في الجهاز",
+    "يغلق الصندوق ويبقى النشاط ظاهرا",
+    "ينتهي النشاط الذي عرض الصندوق",
+    "يعاد عرض الصندوق مرة ثانية"
+   ],
+   "answer": 2,
+   "why": "الطريقة finish من طرائق النشاط لا الصندوق، فتنهيه. ولو ترك onClick فارغا لأغلق الصندوق وحده، وهذا ما يفعله زر الرفض عادة.",
+   "topic": "الرسائل"
+  },
+  {
+   "id": "bmp601-c036",
+   "kind": "single",
+   "text": "لديك غرض dialog من الصف Dialog وملف نسق custom.xml. كيف تجعل النسق محتوى الصندوق؟",
+   "choices": [
+    "dialog.setContentView(R.layout.custom);",
+    "dialog.setTitle(R.layout.custom);",
+    "dialog.show(R.layout.custom);",
+    "dialog.setMessage(R.layout.custom);"
+   ],
+   "answer": 0,
+   "why": "تعمل setContentView هنا كما تعمل في النشاط: تربط الصندوق بملف نسقه. بعدها تستدعى show دون معاملات لإظهاره.",
+   "topic": "الرسائل"
+  },
+  {
+   "id": "bmp601-c037",
+   "kind": "single",
+   "text": "ما الذي تفعله الطريقة ‎dismiss()‎ في صندوق حوار مخصص؟",
+   "choices": [
+    "تنهي النشاط",
+    "تعرض الصندوق",
+    "تعطل أزراره",
+    "تغلق الصندوق"
+   ],
+   "answer": 3,
+   "why": "تستدعى dismiss عادة داخل onClick لزر في الصندوق لإزالته عن الشاشة. إظهاره عمل show، وإنهاء النشاط كله عمل finish.",
+   "topic": "الرسائل"
+  },
+  {
+   "id": "bmp601-c038",
+   "kind": "single",
+   "text": "استدعى التطبيق show لثلاث رسائل Snackbar متتابعة. كم رسالة منها تظهر معا؟",
+   "choices": [
+    "ثلاث",
+    "اثنتان",
+    "واحدة"
+   ],
+   "answer": 2,
+   "why": "لا تعرض الشاشة إلا شريطا منبثقا واحدا في الوقت نفسه، فإذا طلب غيره أخفي الظاهر وحل الجديد مكانه.",
+   "topic": "الرسائل"
+  },
+  {
+   "id": "bmp601-c039",
+   "kind": "single",
+   "text": "أي رسالة يستطيع المستخدم إزاحتها بالسحب يمينا أو يسارا قبل انتهاء وقتها؟",
+   "choices": [
+    "رسالة الشريط المنبثق",
+    "الرسالة الموجزة",
+    "رسالة صندوق الحوار"
+   ],
+   "answer": 0,
+   "why": "يعد السحب من مزايا Snackbar، ويحتاج أن يكون النسق CoordinatorLayout. أما Toast فلا تستجيب للمس، وتبقى حتى ينتهي وقتها.",
+   "topic": "الرسائل"
+  },
+  {
+   "id": "bmp601-c040",
+   "kind": "single",
+   "text": "لماذا تضع عدة بنود داخل العنصر group في ملف القائمة؟",
+   "choices": [
+    "لتظهر كلها في شريط التطبيق",
+    "لتتحكم برؤيتها وتمكينها معا",
+    "لتظهر داخل قائمة فرعية",
+    "لتأخذ البنود معرفا واحدا"
+   ],
+   "answer": 1,
+   "why": "العنصر group غير مرئي، وفائدته تطبيق خصائص مشتركة على بنوده. أما القائمة الفرعية فتنشأ بوضع menu داخل item.",
+   "topic": "القوائم"
+  },
+  {
+   "id": "bmp601-c041",
+   "kind": "single",
+   "text": "كيف تعرف قائمة فرعية في ملف القائمة XML؟",
+   "choices": [
+    "بعنصر menu بعد نهاية الملف",
+    "بعنصر group داخل عنصر menu",
+    "بعنصر menu داخل عنصر item",
+    "بعنصر item داخل عنصر item"
+   ],
+   "answer": 2,
+   "why": "يفتح نقر البند item القائمة menu المتداخلة فيه. أما group فيجمع بنودا في القائمة نفسها دون أن يفتح قائمة أخرى.",
+   "topic": "القوائم"
+  },
+  {
+   "id": "bmp601-c042",
+   "kind": "single",
+   "text": "في التعليمة menu.add(0, 2, 1, \"Edit\")، ما معنى القيمة 1؟",
+   "choices": [
+    "ترتيب ظهور البند",
+    "معرف البند",
+    "معرف المجموعة",
+    "عدد البنود المضافة"
+   ],
+   "answer": 0,
+   "why": "ترتيب المعاملات: المجموعة 0 ثم معرف البند 2 ثم ترتيبه 1 ثم عنوانه. يحتاج onOptionsItemSelected إلى المعرف 2 لا إلى الترتيب.",
+   "topic": "القوائم"
+  },
+  {
+   "id": "bmp601-c043",
+   "kind": "single",
+   "text": "أي قيمة للسمة showAsAction تبقي البند في قائمة الفائض حتى لو اتسع له الشريط؟",
+   "choices": [
+    "withText",
+    "never",
+    "always",
+    "ifRoom"
+   ],
+   "answer": 1,
+   "why": "تمنع never ظهور البند في الشريط مهما اتسع. أما ifRoom فتظهره كلما وجد له مكان، ولا يهبط إلى الفائض إلا عند الضيق.",
+   "topic": "القوائم"
+  },
+  {
+   "id": "bmp601-c044",
+   "kind": "single",
+   "text": "في التعليمة new PopupMenu(this, v)، ما الذي يمثله v؟",
+   "choices": [
+    "المستمع لنقر بنود القائمة",
+    "ملف القائمة في المجلد menu",
+    "النشاط الذي يملك القائمة",
+    "العنصر الذي تظهر القائمة عنده"
+   ],
+   "answer": 3,
+   "why": "يحتاج الباني إلى سياق وعنصر عرض تثبت القائمة عنده. ملف القائمة يحمل بعد ذلك بالطريقة inflate، والمستمع يسجل بطريقة خاصة به.",
+   "topic": "القوائم"
+  },
+  {
+   "id": "bmp601-c045",
+   "kind": "single",
+   "text": "بين أي طريقتين يقع العمر المرئي للنشاط؟",
+   "choices": [
+    "من onStart إلى onStop",
+    "من onRestart إلى onPause",
+    "من onCreate إلى onDestroy",
+    "من onResume إلى onPause"
+   ],
+   "answer": 0,
+   "why": "يرى المستخدم النشاط من onStart حتى onStop. أما ما بين onResume وonPause فهو العمر الأمامي، وفيه يكون النشاط مرئيا ومتفاعلا معا.",
+   "topic": "دورة حياة النشاط"
+  },
+  {
+   "id": "bmp601-c046",
+   "kind": "single",
+   "text": "ضغط المستخدم زر الرجوع فانتهى النشاط، ثم فتح التطبيق من جديد. ما تسلسل الطرائق؟",
+   "choices": [
+    "onPause, onStop, onCreate, onStart, onResume",
+    "onPause, onDestroy, onCreate, onStart, onResume",
+    "onPause, onStop, onRestart, onStart, onResume",
+    "onPause, onStop, onDestroy, onCreate, onStart, onResume"
+   ],
+   "answer": 3,
+   "why": "انتهى النشاط فدمر، والفتح الجديد ينشئ مثيلا آخر يبدأ من onCreate. تستدعى onRestart لو توقف النشاط فقط، كما يحدث مع زر الشاشة الرئيسة.",
+   "topic": "دورة حياة النشاط"
+  },
+  {
+   "id": "bmp601-c047",
+   "kind": "single",
+   "text": "فتح النشاط A نشاطا جديدا B يغطيه كله. ما ترتيب الطرائق؟",
+   "choices": [
+    "A: onPause, A: onStop, A: onDestroy, B: onCreate, B: onResume",
+    "A: onPause, B: onCreate, B: onStart, B: onResume, A: onStop",
+    "A: onPause, A: onStop, B: onCreate, B: onStart, B: onResume",
+    "B: onCreate, B: onStart, B: onResume, A: onPause, A: onStop"
+   ],
+   "answer": 1,
+   "why": "يتوقف A مؤقتا أولا، ثم يظهر B كاملا، ثم يستدعى onStop لأن A لم يعد مرئيا. لذلك ينبغي أن تكون onPause سريعة، فظهور B ينتظرها.",
+   "topic": "دورة حياة النشاط"
+  },
+  {
+   "id": "bmp601-c048",
+   "kind": "single",
+   "text": "فتح A النشاط B، ثم ضغط المستخدم زر الرجوع في B. ما ترتيب الطرائق؟",
+   "choices": [
+    "B: onPause, A: onCreate, A: onStart, A: onResume, B: onStop, B: onDestroy",
+    "B: onPause, B: onStop, B: onDestroy, A: onRestart, A: onStart, A: onResume",
+    "B: onPause, A: onRestart, A: onStart, A: onResume, B: onStop, B: onDestroy",
+    "B: onPause, A: onRestart, A: onStart, A: onResume, B: onStop"
+   ],
+   "answer": 2,
+   "why": "كان A متوقفا لا مدمرا، فيعود بالطريقة onRestart، ثم ينتهي B بعد أن يظهر A. لا تستدعى onCreate للنشاط A لأن مثيله ما زال في الذاكرة.",
+   "topic": "دورة حياة النشاط"
+  },
+  {
+   "id": "bmp601-c049",
+   "kind": "single",
+   "text": "ما الطريقتان اللتان يمكن أن تستدعى إحداهما مباشرة بعد onPause؟",
+   "choices": [
+    "الطريقة onStart أو onDestroy",
+    "الطريقة onResume أو onStop",
+    "الطريقة onRestart أو onStop",
+    "الطريقة onCreate أو onResume"
+   ],
+   "answer": 1,
+   "why": "إن عاد التركيز إلى النشاط استدعيت onResume، وإن اختفى كله استدعيت onStop. أما onRestart فلا تأتي إلا بعد onStop.",
+   "topic": "دورة حياة النشاط"
+  },
+  {
+   "id": "bmp601-c050",
+   "kind": "single",
+   "text": "ما الطريقتان اللتان يمكن أن تستدعى إحداهما مباشرة بعد onStop؟",
+   "choices": [
+    "الطريقة onResume أو onDestroy",
+    "الطريقة onRestart أو onPause",
+    "الطريقة onRestart أو onDestroy",
+    "الطريقة onStart أو onPause"
+   ],
+   "answer": 2,
+   "why": "إن عاد المستخدم إلى النشاط استدعيت onRestart ثم onStart، وإن انتهى استدعيت onDestroy. لا يقفز النشاط من onStop إلى onResume مباشرة.",
+   "topic": "دورة حياة النشاط"
+  },
+  {
+   "id": "bmp601-c051",
+   "kind": "single",
+   "text": "أزال النظام نشاطا متوقفا من الذاكرة لحاجته إليها، ثم عاد إليه المستخدم. أي طريقة تستدعى أولا؟",
+   "choices": [
+    "onCreate",
+    "onResume",
+    "onStart",
+    "onRestart"
+   ],
+   "answer": 0,
+   "why": "ضاع المثيل القديم، فينشأ مثيل جديد من البداية. تستدعى onRestart إذا بقي النشاط المتوقف في الذاكرة ولم يحذفه النظام.",
+   "topic": "دورة حياة النشاط"
+  },
+  {
+   "id": "bmp601-c052",
+   "kind": "single",
+   "text": "أي تعليمة تسجل في LogCat رسالة من نوع خطأ؟",
+   "choices": [
+    "Log.i(\"app\", \"failed\")",
+    "Log.d(\"app\", \"failed\")",
+    "Log.w(\"app\", \"failed\")",
+    "Log.e(\"app\", \"failed\")"
+   ],
+   "answer": 3,
+   "why": "الحرف أول كلمة النوع بالإنكليزية: e للخطأ error. أما w فتحذير لا يوقف العمل، وi معلومات، وd رسالة تتبع أثناء التطوير.",
+   "topic": "دورة حياة النشاط"
+  },
+  {
+   "id": "bmp601-c053",
+   "kind": "single",
+   "text": "حقل EditText فيه ‎android:saveEnabled=\"false\"‎ كتب فيه المستخدم اسمه ثم دور الجهاز. ماذا يحدث للنص؟",
+   "choices": [
+    "يضيع ويعود الحقل فارغا",
+    "يبقى ولا يقبل التعديل",
+    "يمنع الجهاز من الدوران",
+    "يبقى كما كتبه المستخدم"
+   ],
+   "answer": 0,
+   "why": "يدمر النشاط ويعاد إنشاؤه، والقيمة false تمنع الحقل من حفظ حالته. القيمة الافتراضية true تعيد النص تلقائيا إذا كان للحقل معرف.",
+   "topic": "دورة حياة النشاط"
+  },
+  {
+   "id": "bmp601-c054",
+   "kind": "single",
+   "text": "كيف تثبت نشاطا على الوضع الرأسي فلا يدور مع الجهاز؟",
+   "choices": [
+    "السمة ‎android:orientation=\"portrait\"‎ في ملف البيان",
+    "السمة ‎android:screenOrientation=\"vertical\"‎ في ملف النسق",
+    "السمة ‎android:orientation=\"vertical\"‎ في ملف النسق",
+    "السمة ‎android:screenOrientation=\"portrait\"‎ في ملف البيان"
+   ],
+   "answer": 3,
+   "why": "تكتب screenOrientation داخل وسم activity في ملف البيان. أما orientation فترتب عناصر النسق الخطي في عمود أو صف، ولا صلة لها بدوران الجهاز.",
+   "topic": "دورة حياة النشاط"
+  },
+  {
+   "id": "bmp601-c055",
+   "kind": "single",
+   "text": "نشاط لا يفتح إلا بجسر صريح من داخل التطبيق نفسه. هل يحتاج إلى مرشح جسر intent filter؟",
+   "choices": [
+    "نعم، بالإجراء MAIN والفئة LAUNCHER",
+    "لا، إلا إذا حمل الجسر بيانات إضافية",
+    "لا، فالجسر الصريح يسمي صف النشاط",
+    "نعم، وإلا لم يجده نظام أندرويد"
+   ],
+   "answer": 2,
+   "why": "المرشح يعلن الجسور الضمنية التي يقبلها المكون، والجسر الصريح لا يبحث في المرشحات. أما MAIN وLAUNCHER فلنشاط البدء وحده.",
+   "topic": "التعامل مع الجسور Intent"
+  },
+  {
+   "id": "bmp601-c056",
+   "kind": "single",
+   "text": "أي إجراء تعطيه للجسر ليفتح برنامج الكاميرا ويلتقط صورة؟",
+   "choices": [
+    "Intent.ACTION_VIEW",
+    "MediaStore.ACTION_IMAGE_CAPTURE",
+    "MediaStore.ACTION_VIEW",
+    "Intent.ACTION_IMAGE_CAPTURE"
+   ],
+   "answer": 1,
+   "why": "ثابت التقاط الصور معرف في الصف MediaStore لا في Intent. أما ‎Intent.ACTION_VIEW‎ فيعرض بيانات موجودة، مثل صفحة أو صورة محفوظة.",
+   "topic": "التعامل مع الجسور Intent"
+  },
+  {
+   "id": "bmp601-c057",
+   "kind": "single",
+   "text": "أنشأت جسرا فارغا بالباني ‎new Intent()‎، وتريد أن يفتح صفحة ويب. أي طريقتين تحددان الإجراء والعنوان؟",
+   "choices": [
+    "الطريقة setData ثم addCategory",
+    "الطريقة setAction ثم putExtra",
+    "الطريقة setClass ثم setData",
+    "الطريقة setAction ثم setData"
+   ],
+   "answer": 3,
+   "why": "تأخذ setAction الإجراء ACTION_VIEW، وتأخذ setData العنوان غرضا من الصف Uri. أما putExtra فتضيف معلومات مرافقة، ولا تحدد ما يفتحه الجسر.",
+   "topic": "التعامل مع الجسور Intent"
+  },
+  {
+   "id": "bmp601-c058",
+   "kind": "single",
+   "text": "يحتاج النشاط الأول إلى نتيجة يعيدها النشاط الثاني. كيف يفتحه بحسب المحاضرة؟",
+   "choices": [
+    "activityResultLauncher.launch(intent);",
+    "sendBroadcast(intent);",
+    "startActivity(intent);",
+    "setResult(RESULT_OK, intent);"
+   ],
+   "answer": 0,
+   "why": "يسجل النشاط مستقبل النتيجة بالطريقة registerForActivityResult ثم يستدعي launch. أما startActivity فتفتح الثاني ولا تعيد شيئا، وsetResult يستدعيها الثاني لا الأول.",
+   "topic": "التعامل مع الجسور Intent"
+  },
+  {
+   "id": "bmp601-c059",
+   "kind": "single",
+   "text": "أي طريقة ترسل الجسر إلى كل التطبيقات المهتمة بحدث معين، لا إلى نشاط واحد؟",
+   "choices": [
+    "activityResultLauncher.launch(intent)",
+    "sendBroadcast(intent)",
+    "setResult(RESULT_OK, intent)",
+    "startActivity(intent)"
+   ],
+   "answer": 1,
+   "why": "يستقبل البث كل مكون سجل نفسه مستقبلا له Broadcast Receiver. أما startActivity فتنتهي إلى فتح نشاط واحد ولو طابق الجسر عدة تطبيقات.",
+   "topic": "التعامل مع الجسور Intent"
+  },
+  {
+   "id": "bmp601-c060",
+   "kind": "single",
+   "text": "القاعدة studentDB موجودة وفيها سجلات. ما أثر استدعاء openOrCreateDatabase بالاسم نفسه؟",
+   "choices": [
+    "تنشأ نسخة ثانية منها",
+    "تنشأ قاعدة فارغة مكانها",
+    "تفتح القاعدة وتبقى سجلاتها",
+    "يرمى استثناء لتكرار الاسم"
+   ],
+   "answer": 2,
+   "why": "تفتح الطريقة القاعدة إن وجدت، ولا تنشئها إلا إذا كانت غائبة. لذلك يصح استدعاؤها في كل تشغيل دون خوف على البيانات.",
+   "topic": "مزود المحتوى"
+  },
+  {
+   "id": "bmp601-c061",
+   "kind": "single",
+   "text": "أي تعليمة تسترجع كل سجلات الجدول student؟",
+   "choices": [
+    "Cursor c = db.rawQuery(\"SELECT * FROM student\", null);",
+    "Cursor c = db.execSQL(\"SELECT * FROM student\", null);",
+    "String c = db.rawQuery(\"SELECT * FROM student\", null);",
+    "db.execSQL(\"SELECT * FROM student\");"
+   ],
+   "answer": 0,
+   "why": "تنفذ rawQuery الاستعلام وتعيد مؤشرا Cursor على السجلات. أما execSQL فلأوامر مثل CREATE وINSERT التي لا تعيد سجلات، ولا قيمة ترجع منها.",
+   "topic": "مزود المحتوى"
+  },
+  {
+   "id": "bmp601-c062",
+   "kind": "single",
+   "text": "ما الذي تعيده الطريقة ‎c.moveToFirst()‎ حيث c مؤشر Cursor؟",
+   "choices": [
+    "عدد السجلات في النتيجة",
+    "محتوى السجل الأول",
+    "قيمة منطقية: هل وجد سجل",
+    "رقم السجل الأول في الجدول"
+   ],
+   "answer": 2,
+   "why": "تنقل المؤشر إلى أول سجل وتعيد true، أو false إن كانت النتيجة فارغة، ولذلك توضع داخل if. قراءة المحتوى تتم بعدها بطرائق مثل getString.",
+   "topic": "مزود المحتوى"
+  },
+  {
+   "id": "bmp601-c063",
+   "kind": "single",
+   "text": "استعلام أعاد مؤشرا فيه 7 سجلات و3 أعمدة. ما الذي تعيده ‎c.getCount()‎؟",
+   "choices": [
+    "3",
+    "6",
+    "21",
+    "7"
+   ],
+   "answer": 3,
+   "why": "تعيد getCount عدد السجلات، ولهذا تقارن بالصفر لمعرفة أن الجدول فارغ. أما عدد الأعمدة فتعيده getColumnCount.",
+   "topic": "مزود المحتوى"
+  },
+  {
+   "id": "bmp601-c064",
+   "kind": "single",
+   "text": "أعمدة النتيجة بالترتيب: name وid وclass وavg وyear. ما الذي تعيده c.getColumnName(3)؟",
+   "choices": [
+    "id",
+    "avg",
+    "class",
+    "year"
+   ],
+   "answer": 1,
+   "why": "ترقم الأعمدة من الصفر: name رقمه 0 وid رقمه 1 وclass رقمه 2 وavg رقمه 3. اختيار class ناتج عن العد من الواحد.",
+   "topic": "مزود المحتوى"
+  },
+  {
+   "id": "bmp601-c065",
+   "kind": "single",
+   "text": "ما الترتيب الصحيح لأقسام عنوان الاستعلام عن مزود محتوى؟",
+   "choices": [
+    "content://authority/optionalID/optionalPath",
+    "content://optionalPath/authority/optionalID",
+    "content://authority/optionalPath/optionalID",
+    "content://optionalID/authority/optionalPath"
+   ],
+   "answer": 2,
+   "why": "يأتي اسم المزود authority أولا، ثم المسار الذي يحدد نوع البيانات، ثم رقم السجل. المسار والرقم اختياريان، أما اسم المزود فلازم.",
+   "topic": "مزود المحتوى"
+  },
+  {
+   "id": "bmp601-c066",
+   "kind": "single",
+   "text": "ما الذي يعيده الاستعلام عن العنوان content://media/external/images؟",
+   "choices": [
+    "صور تحمل من الإنترنت عند الطلب",
+    "صور موارد التطبيق في المجلد drawable",
+    "صور ملتقطة بالكاميرا الأمامية وحدها",
+    "صور محفوظة على ذاكرة خارجية في الجهاز"
+   ],
+   "answer": 3,
+   "why": "تشير external إلى التخزين الخارجي، كبطاقة ‎SD‎، لا إلى الشبكة. أما الصور المخزنة داخل الجهاز فعنوانها يحوي internal بدل external.",
+   "topic": "مزود المحتوى"
+  },
+  {
+   "id": "bmp601-c067",
+   "kind": "single",
+   "text": "ما الصف الذي ترثه لتبني مزود محتوى خاصا بتطبيقك؟",
+   "choices": [
+    "ContentValues",
+    "ContentProvider",
+    "ContentResolver",
+    "SQLiteOpenHelper"
+   ],
+   "answer": 1,
+   "why": "ترث ContentProvider وتنجز طرائقه مثل query وinsert. أما ContentResolver فيستعمله الطرف الآخر ليطلب البيانات من المزود، وSQLiteOpenHelper يدير القاعدة خلفه.",
+   "topic": "مزود المحتوى"
+  },
+  {
+   "id": "bmp601-c068",
+   "kind": "single",
+   "text": "أين يحفظ أندرويد ملف قاعدة SQLite للتطبيق ما لم يحدد المطور مكانا آخر؟",
+   "choices": [
+    "في التخزين الداخلي الخاص بالتطبيق",
+    "في حساب المستخدم على السحابة",
+    "في الذاكرة العشوائية RAM",
+    "في التخزين الخارجي المشترك"
+   ],
+   "answer": 0,
+   "why": "يحفظ الملف في مجلد التطبيق داخل الجهاز، فلا تقرؤه التطبيقات الأخرى ويحذف مع حذف التطبيق. الذاكرة RAM مؤقتة ولا تصلح لبيانات دائمة.",
+   "topic": "مزود المحتوى"
+  },
+  {
+   "id": "bmp601-h-ite1_1",
+   "kind": "single",
+   "text": "نظام أندرويد مرخص من قبل _________ :",
+   "choices": [
+    "OSS",
+    "Sourceforge",
+    "Apache/MIT",
+    "Google"
+   ],
+   "answer": 2,
+   "topic": "مقدمة إلى نظام أندرويد (CH1)"
+  },
+  {
+   "id": "bmp601-h-ite1_2",
+   "kind": "single",
+   "text": "أندرويد هو _________ :",
+   "choices": [
+    "نظام تشغيل",
+    "متصفح الويب",
+    "خادم الويب",
+    "تطبيق برمجي"
+   ],
+   "answer": 0,
+   "topic": "مقدمة إلى نظام أندرويد (CH1)"
+  },
+  {
+   "id": "bmp601-h-ite1_3",
+   "kind": "single",
+   "text": "مصطلح API في أندرويد هو اختصار لـ _________ :",
+   "choices": [
+    "Accelerated Programming Interface .",
+    "Algorithmic Protocol Interface .",
+    "Application Programming Interface .",
+    "لا شيء مما سبق"
+   ],
+   "answer": 2,
+   "topic": "مقدمة إلى نظام أندرويد (CH1)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite1_4",
+   "kind": "single",
+   "text": "بدأ تطوير أندرويد من قبل _______",
+   "choices": [
+    "Apple",
+    "Microsoft",
+    "Google",
+    "Android Inc"
+   ],
+   "answer": 3,
+   "topic": "مقدمة إلى نظام أندرويد (CH1)"
+  },
+  {
+   "id": "bmp601-h-ite1_5",
+   "kind": "single",
+   "text": "مصطلح JAR في أندرويد هو اختصار لـ ________",
+   "choices": [
+    "Java Application rar .",
+    "Java Archive .",
+    "Joined Application Root",
+    "لا شيء مما سبق"
+   ],
+   "answer": 1,
+   "topic": "مقدمة إلى نظام أندرويد (CH1)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite1_7",
+   "kind": "single",
+   "text": "يعتمد أندرويد استوديو على ______",
+   "choices": [
+    "مبدأ البرمجة المرئية",
+    "مبدأ البرمجة المقادة بالأحداث",
+    "(a & b)",
+    "مبدأ البرمجة الإجرائية"
+   ],
+   "answer": 2,
+   "topic": "مقدمة إلى نظام أندرويد (CH1)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite1_9",
+   "kind": "single",
+   "text": "ما هي لغة البرمجة المستخدمة لتطوير تطبيقات أندرويد ؟",
+   "choices": [
+    "NodeJs",
+    "Java",
+    "PHP",
+    "JSX"
+   ],
+   "answer": 1,
+   "topic": "مقدمة إلى نظام أندرويد (CH1)"
+  },
+  {
+   "id": "bmp601-h-ite1_10",
+   "kind": "single",
+   "text": "مصطلح APK في أندرويد هو اختصار لـ _______",
+   "choices": [
+    "Application Programming Kit",
+    "Android Packages Toolkit",
+    "Android Package Kit",
+    "لا شيء مما سبق"
+   ],
+   "answer": 2,
+   "topic": "مقدمة إلى نظام أندرويد (CH1)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite2_1",
+   "kind": "single",
+   "text": "اختر الخيار الصحيح فيما يتعلق بالنشاط Activity في أندرويد استوديو :",
+   "choices": [
+    "النشاط عبارة عن نافذة تحتوي على واجهة مستخدم لتطبيقك",
+    "يمكن أن يحتوي التطبيق على صفر أو أكثر من الأنشطة",
+    "يمكن ان يحتوي التطبيق على نشاط واحد فقط",
+    "الخياران A و B صحيحان"
+   ],
+   "answer": 3,
+   "topic": "إعداد أندرويد استوديو (CH2)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite2_2",
+   "kind": "single",
+   "text": "أي مما يلي يعتبر صحيح بخصوص جهاز أندرويد افتراضي (AVD) ؟",
+   "choices": [
+    "جهاز أندرويد الافتراضي هو مثيل لمحاكي يشابه جهاز حقيقي",
+    "يمكنك إنشاء أكثر من جهاز أندرويد افتراضي من أجل اختبار تطبيقاتك باستخدام عدة تكوينات مختلفة",
+    "الخياران A و B صحيحان",
+    "جهاز أندرويد الافتراضي هو مجرد صورة تشابه الموبايل الحقيقي ولكن لا يمكن التفاعل معها كجهاز حقيقي"
+   ],
+   "answer": 2,
+   "topic": "إعداد أندرويد استوديو (CH2)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite2_3",
+   "kind": "single",
+   "text": "جهاز أندرويد الافتراضي مطابق لتشغيل هاتف حقيقي ما عدا عند محاكاة _______",
+   "choices": [
+    "الاتصالات الهاتفية",
+    "التطبيقات",
+    "حساسات Sensors",
+    "يمكن لجهاز أندرويد الافتراضي محاكاة جميع جوانب الهاتف الذكي"
+   ],
+   "answer": 2,
+   "topic": "إعداد أندرويد استوديو (CH2)"
+  },
+  {
+   "id": "bmp601-h-ite2_4",
+   "kind": "single",
+   "text": "أثناء تطوير تطبيقات أندرويد ، يمكن للمطورين اختبار تطبيقاتهم على _______",
+   "choices": [
+    "المحاكي المضمن في أدوات التطوير البرمجية لأندرويد Android SDK",
+    "هاتف أندرويد الحقيقي",
+    "محاكيات الطرف الثالث (الشركات الأخرى)",
+    "كل ما سبق"
+   ],
+   "answer": 3,
+   "topic": "إعداد أندرويد استوديو (CH2)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite2_5",
+   "kind": "single",
+   "text": "ما الذي يتم تشغيله في الخلفية ولا يحتوي على أي من مكونات واجهة المستخدم ؟",
+   "choices": [
+    "الجسور Intents",
+    "مزود المحتوى Content Provider",
+    "الخدمات Services",
+    "التطبيقات Applications"
+   ],
+   "answer": 2,
+   "topic": "إعداد أندرويد استوديو (CH2)"
+  },
+  {
+   "id": "bmp601-h-ite2_6",
+   "kind": "single",
+   "text": "يأتي أدوات التطوير البرمجية لأندرويد مع محاكي :",
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "topic": "إعداد أندرويد استوديو (CH2)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite2_7",
+   "kind": "single",
+   "text": "أي نوع من أنواع التطبيقات التالية غير مدعومة في أندرويد استوديو ؟",
+   "choices": [
+    "تطبيقات للساعات الذكية",
+    "تطبيقات للشاشات الذكية",
+    "تطبيقات للسيارات",
+    "تطبيقات للحواسيب المحمولة"
+   ],
+   "answer": 3,
+   "topic": "إعداد أندرويد استوديو (CH2)"
+  },
+  {
+   "id": "bmp601-h-ite2_8",
+   "kind": "single",
+   "text": "يعتمد أندرويد استوديو على أي لغة من اللغات التالية في برمجة التطبيقات ؟",
+   "choices": [
+    "JAVA",
+    "DART",
+    "Kotlin",
+    "(A & C)"
+   ],
+   "answer": 3,
+   "topic": "إعداد أندرويد استوديو (CH2)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite2_9",
+   "kind": "single",
+   "text": "ما هو المكون الرئيسي في تطبيقات الأندرويد ؟",
+   "choices": [
+    "النشاط Activity",
+    "الخدمات Services",
+    "جهاز استقبال البث Broadcast Reciever",
+    "مزود المحتوى Content Provider"
+   ],
+   "answer": 0,
+   "topic": "إعداد أندرويد استوديو (CH2)"
+  },
+  {
+   "id": "bmp601-h-ite2_10",
+   "kind": "single",
+   "text": "ما هو النشاط في أندرويد ؟",
+   "choices": [
+    "يقوم النشاط بتنفيذ الإجراءات على الشاشة",
+    "إدارة محتوى التطبيق",
+    "مزود محتوى للتطبيق",
+    "لا شيء مما سبق"
+   ],
+   "answer": 0,
+   "topic": "إعداد أندرويد استوديو (CH2)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite3_2",
+   "kind": "single",
+   "text": "أي من التالي موجود بمجلد src ؟",
+   "choices": [
+    "XML",
+    "java source code",
+    "Manifest",
+    "لا شيء مما سبق"
+   ],
+   "answer": 1,
+   "topic": "بيئة أندرويد استوديو (CH3)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite3_4",
+   "kind": "single",
+   "text": "ما هو ملف Manifest.xml في أندرويد ؟",
+   "choices": [
+    "يحتوي على معلومات حول نسق في أحد التطبيقات",
+    "يحتوي على معلومات حول الأنشطة في التطبيق",
+    "يحتوي على جميع المعلومات حول التطبيق",
+    "لا شيء مما سبق"
+   ],
+   "answer": 2,
+   "topic": "بيئة أندرويد استوديو (CH3)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite3_5",
+   "kind": "single",
+   "text": "ما هي بيئة تطوير Android الرسمية ؟",
+   "choices": [
+    "Android IDE",
+    "Xcode",
+    "Visual Basic",
+    "تطبيق مصدر XML"
+   ],
+   "answer": 0,
+   "topic": "بيئة أندرويد استوديو (CH3)"
+  },
+  {
+   "id": "bmp601-h-ite3_6",
+   "kind": "single",
+   "text": "تطلب إنشاء واجهة مستخدم في أندرويد استخدام ______ بعناية",
+   "choices": [
+    "Java & SQL",
+    "XML & Java",
+    "C++ & XML",
+    "Dream weaver"
+   ],
+   "answer": 1,
+   "topic": "بيئة أندرويد استوديو (CH3)"
+  },
+  {
+   "id": "bmp601-h-ite3_7",
+   "kind": "single",
+   "text": "ما هو موجود في ملف AndroidManifest.xml ؟",
+   "choices": [
+    "الأذونات التي يتطلبها التطبيق",
+    "قائمة السلاسل المستخدمة في التطبيق",
+    "الرماز المصدري",
+    "كل ما سبق"
+   ],
+   "answer": 0,
+   "topic": "بيئة أندرويد استوديو (CH3)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite3_8",
+   "kind": "single",
+   "text": "ملف ______ يحدد تخطيط شاشتك ؟",
+   "choices": [
+    "ملف النسق layout",
+    "ملف البيان Manifest",
+    "سلاسل XML",
+    "ملف R"
+   ],
+   "answer": 0,
+   "topic": "بيئة أندرويد استوديو (CH3)"
+  },
+  {
+   "id": "bmp601-h-ite3_10",
+   "kind": "single",
+   "text": "ملف R هو ملف تم إنشاؤه ________",
+   "choices": [
+    "تلقائياً",
+    "يدوياً",
+    "تمت مضاهاته",
+    "لا شيء مما سبق"
+   ],
+   "answer": 0,
+   "topic": "بيئة أندرويد استوديو (CH3)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite4_1",
+   "kind": "single",
+   "text": "جميع فئات النسق هي فئات فرعية لـ ________",
+   "choices": [
+    "android.view.View",
+    "android.view.ViewGroup",
+    "android.widget",
+    "لا شيء مما بالأعلى"
+   ],
+   "answer": 1,
+   "topic": "النسق (CH4)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite4_2",
+   "kind": "single",
+   "text": "أي من النسق التالية في أندرويد ترتب عناصرها في صفوف وأعمدة ؟",
+   "choices": [
+    "النسق نسبي",
+    "نسق الجدول",
+    "نسق الإطار",
+    "لا شيء مما سبق"
+   ],
+   "answer": 1,
+   "topic": "النسق (CH4)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite4_3",
+   "kind": "single",
+   "text": "ما هي القيمة الافتراضية لسمة الاتجاه في النسق الخطي؟",
+   "choices": [
+    "أفقي",
+    "عمودي",
+    "لا توجد قيمة افتراضية لسمة الاتجاه في النسق الخطي",
+    "لا شيء مما في الأعلى"
+   ],
+   "answer": 0,
+   "topic": "النسق (CH4)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite4_4",
+   "kind": "single",
+   "text": "نسق القيد هو النسق الذي يحدد موضع كل عنصر بناء على قيود العناصر الأشقاء والنسق الأصلي",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "topic": "النسق (CH4)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite4_5",
+   "kind": "single",
+   "text": "ما هي النسق المتوفرة في أندرويد ؟ (ممكن الخيارات تكون بالإنجليزي)",
+   "choices": [
+    "النسق الخطي Linear Layout",
+    "نسق الإطار Frame Layout",
+    "نسق الجدول Table Layout",
+    "النسق النسبي Relative Layout",
+    "كل ما سبق"
+   ],
+   "answer": 4,
+   "topic": "النسق (CH4)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite4_7",
+   "kind": "single",
+   "text": "ما هو النسق الافتراضي لنشاط التجزئة fragment ؟",
+   "choices": [
+    "نسق القيد",
+    "نسق الإطار",
+    "النسق النسبي",
+    "نسق الخطي"
+   ],
+   "answer": 1,
+   "topic": "النسق (CH4)"
+  },
+  {
+   "id": "bmp601-h-ite4_8",
+   "kind": "single",
+   "text": "ما الذي يحتويه ملف Layout xml ؟",
+   "choices": [
+    "الاتجاهات والنسق التي تحدد شكل الشاشة",
+    "الأذونات التي يتطلبها التطبيق",
+    "السلاسل المستخدمة في التطبيق",
+    "الرماز الذي تم تجميعه لتشغيل التطبيق"
+   ],
+   "answer": 0,
+   "topic": "النسق (CH4)"
+  },
+  {
+   "id": "bmp601-h-ite4_9",
+   "kind": "single",
+   "text": "يخصص الملف _______ تنسيق شاشتك .",
+   "choices": [
+    "Layout",
+    "Manifest",
+    "String XML",
+    "R.java"
+   ],
+   "answer": 0,
+   "topic": "النسق (CH4)"
+  },
+  {
+   "id": "bmp601-h-ite4_10",
+   "kind": "single",
+   "text": "أي من السمات التالية تسعى لتمدد العناصر داخل نسق الجدول ؟",
+   "choices": [
+    "stretchColumns",
+    "Layout_Span",
+    "Layout_weight",
+    "كل ما سبق"
+   ],
+   "answer": 3,
+   "topic": "النسق (CH4)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite5_1",
+   "kind": "single",
+   "text": "ما هي الشيفرة التي ستكتبها لإنشاء مصفوفة في ملف String s.xml ؟",
+   "choices": [
+    {
+     "image": "images/bmp601-h-ite5_1-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bmp601-h-ite5_1-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bmp601-h-ite5_1-C.png",
+     "alt": "الخيار C"
+    },
+    "لا شيء مما سبق"
+   ],
+   "answer": 0,
+   "topic": "واجهة المستخدم والعناصر الأساسية (CH5)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite5_2",
+   "kind": "single",
+   "text": "كيف ستصل إلى المصفوفة التي تم إنشاؤها في ملف String s.xml افترض أن اسم المصفوفة عبارة عن days وأنه يتم استخدام عنصر العرض Spinner .",
+   "choices": [
+    "findViewByID(days);",
+    "String arr[]=(array)findViewByID(days);",
+    "ArrayAdapter adapter= ArrayAdapter.createFromResource(this, R.array.days, android.R.layout.simple_spinner_item);",
+    "لا شيء مما سبق"
+   ],
+   "answer": 2,
+   "topic": "واجهة المستخدم والعناصر الأساسية (CH5)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite5_3",
+   "kind": "single",
+   "text": "أي من عناصر العرض التالية تعمل كقائمة منسدلة في أندرويد ؟",
+   "choices": [
+    "ComboView",
+    "TextList",
+    "ReceyclerView",
+    "SpinnerView"
+   ],
+   "answer": 3,
+   "topic": "واجهة المستخدم والعناصر الأساسية (CH5)"
+  },
+  {
+   "id": "bmp601-h-ite5_4",
+   "kind": "single",
+   "text": "كيف يتم الوصول إلى المصفوفة التي تم إنشاؤها في ملف ‎.java‎ ؟ افترض أن اسم المصفوفة Day .",
+   "choices": [
+    "ArrayAdapter<String > adapter = new ArrayAdapter<String > (days);",
+    "ArrayAdapter<String > adapter = new ArrayAdapter<String > (this, android.R.layout.simple_dropdown_item_1line, days);",
+    "ArrayAdapter<String> adapter = new ArrayAdapter<String> (android.R.layout.simple_dropdown_item_1line, days);",
+    "لا شيء مما سبق"
+   ],
+   "answer": 1,
+   "topic": "واجهة المستخدم والعناصر الأساسية (CH5)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite5_6",
+   "kind": "single",
+   "text": "عناصر البطاقة CardView هو إصدار موسع من :",
+   "choices": [
+    "نسق القيد",
+    "نسق الجدول",
+    "نسق الخطي",
+    "نسق الإطار"
+   ],
+   "answer": 3,
+   "topic": "واجهة المستخدم والعناصر الأساسية (CH5)"
+  },
+  {
+   "id": "bmp601-h-ite5_7",
+   "kind": "single",
+   "text": "ما هو عنصر RecyclerView ؟",
+   "choices": [
+    "عنصر عرض يُظهر بنود المعطيات في شبكة ثنائية الأبعاد ذات شريط تمرير",
+    "عنصر يجمع عدة عناصر",
+    "نسخة مرنة ومتقدمة من عنصر Listview و Gridview",
+    "لا شيء مما سبق"
+   ],
+   "answer": 2,
+   "topic": "واجهة المستخدم والعناصر الأساسية (CH5)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite5_8",
+   "kind": "single",
+   "text": "مع أي عنصر تحكم يمكنك استخدام OnCheckedChangeListener ؟",
+   "choices": [
+    "RadioButton",
+    "RecyclerView",
+    "CheckBox",
+    "خيار A و C"
+   ],
+   "answer": 3,
+   "why": "ملاحظة: الاختيار بالشابتر A ولكن حسب نص المنهج الإجابة الصحيحة D",
+   "topic": "واجهة المستخدم والعناصر الأساسية (CH5)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite5_10",
+   "kind": "single",
+   "text": "أي من العناصر التالية ليست عناصر عرض بأندرويد ؟",
+   "choices": [
+    "TextView",
+    "EditText",
+    "Combobox",
+    "Spinner"
+   ],
+   "answer": 2,
+   "topic": "واجهة المستخدم والعناصر الأساسية (CH5)"
+  },
+  {
+   "id": "bmp601-h-ite6_1",
+   "kind": "single",
+   "text": "أي مما يلي عبارة عن صف Dialog في نظام أندرويد ؟",
+   "choices": [
+    "AlterDialog",
+    "Toast",
+    "Snackbar",
+    "كل ما سبق"
+   ],
+   "answer": 0,
+   "topic": "الرسائل (CH6)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite6_2",
+   "kind": "single",
+   "text": "أي من الطرق التالية تستدعي Snackbar ؟",
+   "choices": [
+    "Make();",
+    "Show();",
+    "Create();",
+    "View();"
+   ],
+   "answer": 1,
+   "topic": "الرسائل (CH6)"
+  },
+  {
+   "id": "bmp601-h-ite6_3",
+   "kind": "single",
+   "text": "يشبه عنصر الزر إلا أنه يقبل أن يُظهر صورة",
+   "choices": [
+    "ImageView",
+    "ImageButton",
+    "RadioButton",
+    "ToggleButton"
+   ],
+   "answer": 1,
+   "topic": "الرسائل (CH6)"
+  },
+  {
+   "id": "bmp601-h-ite6_5",
+   "kind": "single",
+   "text": "كيف يتم عرض الرسالة الموجزة Toast ؟",
+   "choices": [
+    "باستدعاء طريقة ‎show()‎",
+    "باستدعاء الأسلوب ‎getText()‎",
+    "باستدعاء طريقة عرض ‎display()‎",
+    "لا شيء مما ورد أعلاه"
+   ],
+   "answer": 0,
+   "topic": "الرسائل (CH6)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite6_6",
+   "kind": "single",
+   "text": "ما اسم الصف الذي يظهر رسالة تشبه الرسائل الموجزة (Toast) ؟",
+   "choices": [
+    "MakeText Class",
+    "Toast Class",
+    "Display Class",
+    "Show Class"
+   ],
+   "answer": 1,
+   "topic": "الرسائل (CH6)"
+  },
+  {
+   "id": "bmp601-h-ite6_7",
+   "kind": "single",
+   "text": "كم عدد رسائل الأشرطة المنبثقة التي يمكن عرضها في المرة الواحدة ؟",
+   "choices": [
+    "واحدة",
+    "اثنتان",
+    "يعتمد على عنصر العرض View",
+    "بقدر ما يريد المطور"
+   ],
+   "answer": 0,
+   "topic": "الرسائل (CH6)"
+  },
+  {
+   "id": "bmp601-h-ite6_8",
+   "kind": "single",
+   "text": "ما هي لغة الطريقة الت تسمح بتعيير الإجراء على رسائل الأشرطة المنبثقة ؟",
+   "choices": [
+    "setCallback(view)",
+    "setAction(CharSequence,View)",
+    "setOnClickListener()",
+    "غير مسموح بذلك"
+   ],
+   "answer": 1,
+   "topic": "الرسائل (CH6)"
+  },
+  {
+   "id": "bmp601-h-ite6_9",
+   "kind": "single",
+   "text": "أي مما يلي ينطبق على فئة Dialog ؟",
+   "choices": [
+    "يمكنك إضافة نسق مخصص إلى صندوق حوار باستخدام ‎setContentView()‎",
+    "لصندوق الحوار دورة حياة مستقلة عن النشاط",
+    "ليس لديه طريقة للوصول إلى النشاط الذي يمتلكها",
+    "يتم عرض صندوق الحوار على الشاشة باستخدام طريقة ‎show()‎",
+    "A & D"
+   ],
+   "answer": 4,
+   "topic": "الرسائل (CH6)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite6_10",
+   "kind": "single",
+   "text": "ماذا تفعل الكتلة التالي من التعليمات البرمجية ؟",
+   "images": [
+    {
+     "image": "images/bmp601-h-ite6_10-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "سوف تحتوي الرسالة الموجزة على مكونات واجهة المستخدم في الزاوية العلوية اليمنى",
+    "ستظهر الرسالة الموجزة في الزاوية العلوية اليمنى",
+    "ستظهر الرسالة الموجزة رسالة نصية في الزاوية العلوية اليمنى من صندوق الرسالة الموجزة toast box",
+    "ستظهر الرسالة الموجزة في وسط الشاشة في الموضع (0,0) ، لكن يتم محاذاتها إلى الزاوية العلوية اليمنى"
+   ],
+   "answer": 1,
+   "topic": "الرسائل (CH6)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite7_2",
+   "kind": "single",
+   "text": "لاستخدام قائمة الخيارات ، ما الطريقة التي يجب تنفيذ Override عليها ؟",
+   "choices": [
+    "onOptionsItemSelected()",
+    "onCreateOptionsMenu()",
+    "كلا A & B",
+    "onMenuCreated()",
+    "onCreateContextMenu()",
+    "لا شيء مما سبق"
+   ],
+   "answer": 2,
+   "topic": "القوائم (CH7)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite7_3",
+   "kind": "single",
+   "text": "ما أنواع القوائم التي يدعمها أندرويد ؟",
+   "choices": [
+    "قائمة السياق",
+    "قائمة الاختيار",
+    "القائمة المنبثقة",
+    "كل ما سبق"
+   ],
+   "answer": 3,
+   "topic": "القوائم (CH7)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite7_4",
+   "kind": "single",
+   "text": "أي من الطرق التالية تستخدم لإضافة بنود إلى قائمة :",
+   "choices": [
+    "OnCreateOptionsMenu()",
+    "onOptionsItemSelected()",
+    "onContextItemSelected()",
+    "onPrepareOptionsMenu()"
+   ],
+   "answer": 0,
+   "topic": "القوائم (CH7)"
+  },
+  {
+   "id": "bmp601-h-ite7_5",
+   "kind": "single",
+   "text": "يحتاج باني القائمة المنبثقة إلى :",
+   "choices": [
+    "سياق context",
+    "عنصر عرض لتثبيت لقائمة",
+    "إحداثيات القائمة",
+    "A & B"
+   ],
+   "answer": 3,
+   "topic": "القوائم (CH7)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite7_6",
+   "kind": "single",
+   "text": "أي من القوائم التالية تستخدم طريقة ‎show()‎ لإظهارها :",
+   "choices": [
+    "قائمة الخيارات",
+    "قائمة السياق",
+    "القائمة المنبثقة",
+    "كل القوائم السابقة"
+   ],
+   "answer": 2,
+   "topic": "القوائم (CH7)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite7_7",
+   "kind": "single",
+   "text": "ما الطريقة التي يجب تنفيذ Override لها لإنشاء قائمة السياق ؟",
+   "choices": [
+    "onCreateOptionsMenu()",
+    "onCreateMenu()",
+    "onMenuCreated()",
+    "onCreateContextMenu()"
+   ],
+   "answer": 3,
+   "topic": "القوائم (CH7)"
+  },
+  {
+   "id": "bmp601-h-ite7_8",
+   "kind": "single",
+   "text": "أي من الطرق التالية تعيد قيمة منطقية ؟",
+   "choices": [
+    "onOptionsItemSelected",
+    "onCreateOptionsMenu()",
+    "onContextItemSelected",
+    "كل ما سبق"
+   ],
+   "answer": 3,
+   "topic": "القوائم (CH7)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite7_9",
+   "kind": "single",
+   "text": "يتم التمييز بين عناصر القائمة ضمن الشيفرة المصدرية عن طريق :",
+   "choices": [
+    "معرف عنصر القائمة",
+    "عنوان عنصر القائمة",
+    "أيقونة القائمة",
+    "A & B"
+   ],
+   "answer": 3,
+   "topic": "القوائم (CH7)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite7_10",
+   "kind": "single",
+   "text": "أي من الطرق التالية تستقبل القائمة كوسيط ؟",
+   "choices": [
+    "onCreateOptionsMenu()",
+    "onOptionsItemSelected()",
+    "onCreateContextMenu()",
+    "A & C"
+   ],
+   "answer": 3,
+   "topic": "القوائم (CH7)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite8_2",
+   "kind": "single",
+   "text": "ما هي طرق methods دورة حياة النشاط التي يتم تشغيلها عندما ينقر المستخدم على زر الرجوع Back ؟",
+   "choices": [
+    "onPause()",
+    "onStop()",
+    "onDestroy",
+    "كل ما سبق"
+   ],
+   "answer": 3,
+   "topic": "دورة حياة النشاط (CH8)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite8_3",
+   "kind": "single",
+   "text": "ما هي طرق methods دورة حياة النشاط التي يتم تشغيلها عند استدعاء طريقة ‎finish()‎ للنشاط ؟",
+   "choices": [
+    "onPause()",
+    "onStop()",
+    "onDestroy",
+    "كل ما سبق"
+   ],
+   "answer": 3,
+   "topic": "دورة حياة النشاط (CH8)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite8_4",
+   "kind": "single",
+   "text": "ما هي سلسلة طرق methods دورة حياة النشاط التي يتم تشغيلها عندما ينقر المستخدم على زر الرجوع ثم يعيد التطبيق مرة أخرى إلى المقدمة ؟",
+   "choices": [
+    "onPause(), onStop(), onDestroy(), onCreate(), onStart(), onResume()",
+    "onPause(), onStop(), onRestart(), onStart(), onResume()",
+    "onPause(), onStop(), onCreate(), onStart(), onResume()",
+    "onPause(), onStop(), onRestart(),onResume()"
+   ],
+   "answer": 0,
+   "topic": "دورة حياة النشاط (CH8)"
+  },
+  {
+   "id": "bmp601-h-ite8_5",
+   "kind": "single",
+   "text": "ما هي سلسلة طرق methods دورة حياة النشاط التي يتم تشغيلها عند انتقال المستخدم من النشاط ‎( A)‎ إلى النشاط (B) ؟",
+   "choices": [
+    "onPause for A, onCreate for B, onStop for A, onStart for B, onDestroy for A, onResume for B",
+    "onPause for A, onCreate for B, onStart for B, onResume for B, onStop for A",
+    "onPause for A, onStop for A, onDestroy for A, onCreate for B onStart for B, onResume for B",
+    "onPause for A, onRestart for B, onStart for B, onResume for B, onStop for A"
+   ],
+   "answer": 1,
+   "topic": "دورة حياة النشاط (CH8)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite8_6",
+   "kind": "single",
+   "text": "بفرض أن المستخدم انتقل من النشاط (A) إلى النشاط (B) ، فما سلسلة طرق methods دورة حياة النشاط التي يتم تشغيلها عندما يتم النقر على زر الرجوع للنشاط B بعد ذلك ؟",
+   "choices": [
+    "onPause for B, onRestart for A, onStart for A, onResume for A, onStop for B, onDestroy for B",
+    "onPause for B, onCreate for A, onStart for A, onResume for A, onStop for B, onDestroy for B",
+    "onPause for B, onRestart for A, onStop for B, onStart for A, onResume for A",
+    "onPause for B, onCreate for A, onStop for B, onStart for A, onResume for A"
+   ],
+   "answer": 0,
+   "topic": "دورة حياة النشاط (CH8)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite8_7",
+   "kind": "single",
+   "text": "أي من الطرق التالية يمكن أن يتم استدعائها بعد طريقة ‎onStop()‎ ؟",
+   "choices": [
+    "onRestart()",
+    "onDestroy()",
+    "onPause()",
+    "كل ما سبق",
+    "A & B"
+   ],
+   "answer": 4,
+   "topic": "دورة حياة النشاط (CH8)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite8_8",
+   "kind": "single",
+   "text": "أي من الطرق التالية يمكن استدعائها بعد طريقة ‎onPause()‎ ؟",
+   "choices": [
+    "onRestart()",
+    "onDestroy()",
+    "onStop()",
+    "كل ما سبق",
+    "A & C"
+   ],
+   "answer": 2,
+   "topic": "دورة حياة النشاط (CH8)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite8_9",
+   "kind": "single",
+   "text": "أي من الطرق التالية يمكن أن يتم استرجاع حالة المثيل Instance State فيها ؟",
+   "choices": [
+    "OnStart()",
+    "onCreate()",
+    "onRestoreInstanceState()",
+    "B & C"
+   ],
+   "answer": 3,
+   "topic": "دورة حياة النشاط (CH8)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite8_10",
+   "kind": "single",
+   "text": "يمكن التعامل مع تغييرات الاتجاه في أندرويد من خلال _______",
+   "choices": [
+    "قفل اتجاه الشاشة",
+    "منع النشاط لإعادة إنشائه",
+    "حفظ الحالة الأساسية عن طريق استدعاء في دورة حياة النشاط",
+    "كل ما سبق"
+   ],
+   "answer": 3,
+   "topic": "دورة حياة النشاط (CH8)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite9_1",
+   "kind": "single",
+   "text": "افترض أن هناك نشاطين في تطبيق يسميان ActivityOne و ActivityTwo . تريد استدعاء ActivityTwo من ActivityOne . ما هو الرمز الذي ستكتبه ؟",
+   "choices": [
+    "Intent intent=new Intent (this, ActivityTwo.class);",
+    "startActivity(intent);",
+    "startActivity(new Intent(this, ActivityTwo.class));",
+    "الخياران (A) و ‎( B)‎ صحيحان",
+    "لا شيء مما سبق"
+   ],
+   "answer": 2,
+   "topic": "التعامل مع الجسور (CH9)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite9_2",
+   "kind": "single",
+   "text": "إذا كنت ترغب في التنقل من نشاط إلى آخر ، فإن نظام أندرويد يوفر لك أي صف؟",
+   "choices": [
+    "الكائن",
+    "startActivity",
+    "الجسر",
+    "لا شيء مما سبق"
+   ],
+   "answer": 2,
+   "topic": "التعامل مع الجسور (CH9)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite9_3",
+   "kind": "single",
+   "text": "_______ في أندرويد هو وصف تجريدي للعملية المطلوب إجراؤها. يمكن استخدامه مع ‎startActivity()‎ لإطلاق نشاط؟",
+   "choices": [
+    "المرشحات Filters",
+    "الجسر Intent",
+    "خدمة Service",
+    "مستقبل البث Broadcast Receiver"
+   ],
+   "answer": 1,
+   "topic": "التعامل مع الجسور (CH9)"
+  },
+  {
+   "id": "bmp601-h-ite9_4",
+   "kind": "single",
+   "text": "يمكن تعيين الإجراء action في كائن الجسر بواسطة الطريقة التالية :",
+   "choices": [
+    "setAction()",
+    "set()",
+    "setData()",
+    "setsAction()"
+   ],
+   "answer": 0,
+   "topic": "التعامل مع الجسور (CH9)"
+  },
+  {
+   "id": "bmp601-h-ite9_5",
+   "kind": "single",
+   "text": "يمكن ضبط الإضافات Extras وقراءتها باستخدام :",
+   "choices": [
+    "طريقتي ‎setExtras()‎ و ‎getExtras()‎",
+    "طريقتي ‎putsExtras()‎ و ‎getsExtras()‎",
+    "طريقتي ‎setExtras()‎ و ‎getsExtras()‎",
+    "طريقتي ‎putExtras()‎ و ‎getExtras()‎"
+   ],
+   "answer": 3,
+   "topic": "التعامل مع الجسور (CH9)"
+  },
+  {
+   "id": "bmp601-h-ite9_6",
+   "kind": "single",
+   "text": "أي من الإجراءات التالية سيعرض برنامج الكاميرا ؟",
+   "choices": [
+    "MediaStore.ACTION_IMAGE_CAPTURE",
+    "Intent.ACTION_IMAGE_CAPTURE",
+    "MediaStore.ACTION_VIEW",
+    "Intent.ACTION_VIEW"
+   ],
+   "answer": 0,
+   "topic": "التعامل مع الجسور (CH9)"
+  },
+  {
+   "id": "bmp601-h-ite9_8",
+   "kind": "single",
+   "text": "أي من التالي هي أنواع الجسر ؟",
+   "choices": [
+    "جسر البدء والإيقاف",
+    "جسر الأول وجسر الأخير",
+    "جسور صريحة وضمنية",
+    "جسور إظهار وإخفاء"
+   ],
+   "answer": 2,
+   "topic": "التعامل مع الجسور (CH9)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite9_9",
+   "kind": "single",
+   "text": "افترض أن هناك نشاطين في تطبيق يسمى FirstActivity و SecondActivity . تريد أرسال اسم موقع الويب من ActivityOne إلى ActivityTwo . ما هي الشيفرة المصدرية التي ستكتبها ؟ لنفترض أن اسم موقع الويب هو ‎\"SVUOnline.org \"‎",
+   "choices": [
+    "Intent intent=new Intent (this, SecondActivity.class); intent.putExtra(“name”, “SVUOnline.org”); startActivity(intent);",
+    "Intent intent=new Intent (this, SecondActivity.class); intent.putExtra( “SVUOnline.org”); startActivity(intent);",
+    "Intent intent=new Intent ();intent.putExtra(“name”, “SVUOnline.org”); startActivity(intent);",
+    "لا شيء مما سبق"
+   ],
+   "answer": 0,
+   "topic": "التعامل مع الجسور (CH9)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite9_10",
+   "kind": "single",
+   "text": "افترض أنك تريد استقبال معطيات تحت اسم \"name\" مرسلة باستخدام جسر intent من نشاط آخر . ما هي الشيفرة المصدرية التي ستكتبها ؟",
+   "choices": [
+    "Intent intent=new Intent();String str= intent.getStringExtra(“name”);Toast.makeText(this, str , Toast.LENGTH_LONG).show();",
+    "Intent intent=getIntent();String str= intent.getStringExtra(“name”);Toast.makeText(this, str , Toast.LENGTH_LONG).show();",
+    "Intent intent=getIntent();String str= intent.getText(“name”);Toast.makeText(this, str , Toast.LENGTH_LONG).show();",
+    "لا شيء مما سبق"
+   ],
+   "answer": 1,
+   "topic": "التعامل مع الجسور (CH9)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite10_1",
+   "kind": "single",
+   "text": "بأي تنسيق يتم تخزين البيانات في التفضيلات المشتركة SharedPrefrences ؟",
+   "choices": [
+    "TXT",
+    "XML",
+    "DOC",
+    "لا شيء مما سبق"
+   ],
+   "answer": 1,
+   "topic": "حفظ المعطيات بشكل دائم (CH10)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite10_2",
+   "kind": "single",
+   "text": "ما هو الحد الأقصى لعدد التفضيلات المشتركة التي يمكنك إنشاؤها ؟",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "لا شيء مما سبق"
+   ],
+   "answer": 3,
+   "topic": "حفظ المعطيات بشكل دائم (CH10)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite10_3",
+   "kind": "single",
+   "text": "ما هي الكائنات التي تخزن البيانات فقط في زوج من المفاتيح والقيمة ؟",
+   "choices": [
+    "التفضيلات المشتركة SharedPrefrences",
+    "قاعدة بيانات SQLite",
+    "مزود المحتوى contentProvider",
+    "لا شيء مما سبق"
+   ],
+   "answer": 0,
+   "topic": "حفظ المعطيات بشكل دائم (CH10)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite10_4",
+   "kind": "single",
+   "text": "ما هي الكائنات التي تخزن نوع البيانات الأولية فقط؟",
+   "choices": [
+    "التفضيلات المشتركة SharedPrefrences",
+    "قاعدة بيانات SQLite",
+    "مزود المحتوى ContentProvider",
+    "لا شيء مما سبق"
+   ],
+   "answer": 0,
+   "topic": "حفظ المعطيات بشكل دائم (CH10)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite10_7",
+   "kind": "single",
+   "text": "تريد تخزين اسم موقع الويب باستخدام SharedPrefrences . اختر الخيار الصحيح للقيام بذلك :",
+   "choices": [
+    {
+     "image": "images/bmp601-h-ite10_7-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bmp601-h-ite10_7-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bmp601-h-ite10_7-C.png",
+     "alt": "الخيار C"
+    },
+    "لا شيء مما سبق"
+   ],
+   "answer": 2,
+   "topic": "حفظ المعطيات بشكل دائم (CH10)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite10_8",
+   "kind": "single",
+   "text": "تريد قراءة اسم موقع الويب باستخدام SharedPrefrences . اختر الخيار الصحيح للقيام بذلك :",
+   "choices": [
+    {
+     "image": "images/bmp601-h-ite10_8-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bmp601-h-ite10_8-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bmp601-h-ite10_8-C.png",
+     "alt": "الخيار C"
+    },
+    "لا شيء مما سبق"
+   ],
+   "answer": 0,
+   "topic": "حفظ المعطيات بشكل دائم (CH10)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite10_9",
+   "kind": "single",
+   "text": "قم بتسمية الطريقة التي تمكنك من الحصول على مسار التخزين الخارجي لجهاز Android .",
+   "choices": [
+    "getExternalStoragePublicDirectory()",
+    "getPathExternalStorageDirectory()",
+    "getExternalStorageFile()",
+    "getExternalStoragePath()"
+   ],
+   "answer": 0,
+   "topic": "حفظ المعطيات بشكل دائم (CH10)"
+  },
+  {
+   "id": "bmp601-h-ite10_10",
+   "kind": "single",
+   "text": "أي من العبارتين التاليتين صحيح :\nأ. باستخدام التفضيلات المشتركة ، يمكنك تخزين البيانات الأولية الخاصة فقط .\nب. باستخدام خيار التخزين الخارجي ، يمكنك تخزين البيانات العامة على وحدة التخزين الخارجية المشتركة .",
+   "choices": [
+    "العبارة \"أ\" خطأ والعبارة \"ب\" خطأ",
+    "العبارة \"أ\" صحيحة والعبارة \"ب\" صحيحة",
+    "العبارة \"أ\" صحيحة والعبارة \"ب\" خطأ",
+    "العبارة \"أ\" خطأ والعبارة \"ب\" صحيحة"
+   ],
+   "answer": 1,
+   "topic": "حفظ المعطيات بشكل دائم (CH10)"
+  },
+  {
+   "id": "bmp601-h-ite11_1",
+   "kind": "single",
+   "text": "______ هو تجزئة من نشاط يتيح تصميم النشاط المعياري .",
+   "choices": [
+    "Fragment",
+    "sub-activity",
+    "Intents",
+    "Filters"
+   ],
+   "answer": 0,
+   "topic": "التجزئة (CH11)"
+  },
+  {
+   "id": "bmp601-h-ite11_2",
+   "kind": "single",
+   "text": "ما هو صحيح عن التجزئة ؟",
+   "choices": [
+    "للتجزئة نسق خاص وسلوك محدد مع طرق استدعاء لدورة الحيا الخاصة به",
+    "يمكنك إضافة تجزئة أو إزالتها في نشاط ما أثناء تشغيل النشاط",
+    "يمكنك دمج تجزئة متعددة في نشاط واحد لإنشاء واجهة مستخدم متعددة الأجزاء",
+    "كل ما ورد أعلاه صحيح"
+   ],
+   "answer": 3,
+   "topic": "التجزئة (CH11)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite11_3",
+   "kind": "single",
+   "text": "ما الطريقة التي يتم استدعاؤها بمجرد ظهور التجزئة ؟",
+   "choices": [
+    "onStart",
+    "onPause",
+    "onResume",
+    "onStop"
+   ],
+   "answer": 0,
+   "topic": "التجزئة (CH11)"
+  },
+  {
+   "id": "bmp601-h-ite11_4",
+   "kind": "single",
+   "text": "ما هي الطريقة التي يتم استدعائها للتجزئة عندما يتم إيقافها ؟",
+   "choices": [
+    "onDestroyView",
+    "onPause",
+    "onResume",
+    "onStop"
+   ],
+   "answer": 3,
+   "topic": "التجزئة (CH11)"
+  },
+  {
+   "id": "bmp601-h-ite11_5",
+   "kind": "single",
+   "text": "ما الطريقة التي تصبح بها التجزئة نشطة ؟",
+   "choices": [
+    "onPause",
+    "onResume",
+    "onStart",
+    "onCreate"
+   ],
+   "answer": 1,
+   "topic": "التجزئة (CH11)"
+  },
+  {
+   "id": "bmp601-h-ite11_6",
+   "kind": "single",
+   "text": "ما هي الطريقة التي يتم استدعاؤها لإجراء التنظيف النهائي لحالة التجزئة ولكن ليس مضمونا أن يتم استدعاؤها بواسطة نظام أندرويد الأساسي ؟",
+   "choices": [
+    "onDestroyView",
+    "onPause",
+    "onDestroy",
+    "onCreateView"
+   ],
+   "answer": 2,
+   "topic": "التجزئة (CH11)"
+  },
+  {
+   "id": "bmp601-h-ite11_7",
+   "kind": "single",
+   "text": "تم إنشاء انتقالات النشاط والتجزئة فوق ميزة جديدة نسبيا في أندرويد تسمى _________",
+   "choices": [
+    "scenes",
+    "Activity",
+    "fragment stack",
+    "transitions"
+   ],
+   "answer": 3,
+   "topic": "التجزئة (CH11)"
+  },
+  {
+   "id": "bmp601-h-ite11_8",
+   "kind": "single",
+   "text": "لإنشاء صف جافا للتجزئة يحب التوسع لأي صف أساسي مما يلي ؟",
+   "choices": [
+    "MainActivity",
+    "MiniActivity",
+    "Fragments",
+    "PartActivity"
+   ],
+   "answer": 2,
+   "topic": "التجزئة (CH11)"
+  },
+  {
+   "id": "bmp601-h-ite11_9",
+   "kind": "single",
+   "text": "أي من الصفوف الأساسية التالية غير متعلق بالتجزئة ؟",
+   "choices": [
+    "FragmentActivity",
+    "FragmentManager",
+    "CursorFragment",
+    "FragmentTransaction"
+   ],
+   "answer": 2,
+   "topic": "التجزئة (CH11)"
+  },
+  {
+   "id": "bmp601-h-ite11_10",
+   "kind": "single",
+   "text": "ما هي الأنشطة المصغرة mini-Activities في أندرويد ؟",
+   "choices": [
+    "Methods",
+    "APIs",
+    "Fragments",
+    "adapte"
+   ],
+   "answer": 2,
+   "topic": "التجزئة (CH11)"
+  },
+  {
+   "id": "bmp601-h-ite12_3",
+   "kind": "single",
+   "text": "في بنية مزود محتوى ، أي من المكونات التالية غير موجود في طبقة البيانات ؟",
+   "choices": [
+    "Internet",
+    "SQLite",
+    "Files",
+    "Content Provider"
+   ],
+   "answer": 3,
+   "topic": "مزود المحتوى (CH12)"
+  },
+  {
+   "id": "bmp601-h-ite12_4",
+   "kind": "single",
+   "text": "أي مما يلي لا يعد مزود المحتوى مقدما أصلا بواسطة أندرويد ؟",
+   "choices": [
+    "قائمة جهات الاتصال The contacts list",
+    "سجل الهاتف The telephone log",
+    "الإشارات The bookmarks",
+    "قائمة التطبيقات The application list"
+   ],
+   "answer": 3,
+   "topic": "مزود المحتوى (CH12)"
+  },
+  {
+   "id": "bmp601-h-ite12_5",
+   "kind": "single",
+   "text": "كيف تخزن البيانات المنظمة الثقيلة في أندرويد ؟",
+   "choices": [
+    "استخدام التفضيلات المشتركة",
+    "استخدام المؤشر Cursor",
+    "استخدام قاعدة بيانات SQLite",
+    "غير ممكن"
+   ],
+   "answer": 2,
+   "topic": "مزود المحتوى (CH12)"
+  },
+  {
+   "id": "bmp601-h-ite12_7",
+   "kind": "single",
+   "text": "اختر الخيار الصحيح وفقاً للخيار المحدد .\nالعبارة 1 : يتصرف مزود المحتوى إلى حد كبير مثل قاعدة البيانات : يمكنك الاستعلام عنها ، تحرير محتواها ، وكذلك إضافة أو حذف المحتوى .\nالعبارة 2 : يتيح لك مزود المحتوى جعل المحتوى مركزياً في مكان واحد ويسمح لكثير من التطبيقات المختلفة الوصول إليه حسب الحاجة .\nالعبارة 3 : لا يوفر مزود المحتوى التسهيلات لمركزية المحتوى .",
+   "choices": [
+    "الخيار 1 فقط هو الصحيح",
+    "الخيار 2 فقط هو الصحيح",
+    "الخيارات 1 و 2 صحيحان",
+    "الخياران 1 و 3 صحيحان"
+   ],
+   "answer": 2,
+   "topic": "مزود المحتوى (CH12)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite12_8",
+   "kind": "single",
+   "text": "لإنشاء مزود المحتوى الخاص بك ، ما هو الصف الذي سترثه ؟",
+   "choices": [
+    "Content",
+    "ContentProvider",
+    "Object",
+    "لا شيء مما سبق"
+   ],
+   "answer": 1,
+   "topic": "مزود المحتوى (CH12)",
+   "fixedOrder": true
+  },
+  {
+   "id": "bmp601-h-ite12_10",
+   "kind": "single",
+   "text": "تحتفظ قاعدة بيانات SQLite البيانات افتراضيا في ______",
+   "choices": [
+    "الذاكرة",
+    "التخزين الخارجي",
+    "التخزين الداخلي",
+    "على السحابة"
+   ],
+   "answer": 2,
+   "topic": "مزود المحتوى (CH12)"
   }
  ]
 }

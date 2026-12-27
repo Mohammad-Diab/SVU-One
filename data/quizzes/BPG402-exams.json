@@ -1,0 +1,1046 @@
+{
+ "rules": 1,
+ "course": "BPG402",
+ "title": "أسئلة من دورات سابقة",
+ "credits": [],
+ "questions": [
+  {
+   "id": "bpg402-exam-001",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-001-1.png",
+     "alt": "static void Swap(int a, int b)\n{\n  int z = a;\n  a = b;\n  b = z;\n}\nstatic void Main(string[] args)\n{\n  int x = 2;\n  int y = 3;\n  Swap(x, y);\n  Console.WriteLine(x + \" \" + y);\n}"
+    }
+   ],
+   "choices": [
+    "2 2",
+    "3 2",
+    "3 3",
+    "2 3"
+   ],
+   "answer": 3,
+   "why": "تعمل Swap على نسختين من القيمتين لأن الأعداد تمرر بالقيمة، فلا يتغير x ولا y. ليحدث التبديل يجب أن تكتب الكلمة ref في التعريف والاستدعاء.",
+   "topic": "الصفوف والأغراض والطرق",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-002",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-002-1.png",
+     "alt": "static void M1(int x) { x += 1; }\nstatic void M2(ref int x) { x += 2; }\nstatic void M3(out int x) { x = 3; }\nstatic void Main(string[] args)\n{\n  int a = 0;\n  M1(a);\n  Console.Write(a + \" \");\n  M2(ref a);\n  Console.Write(a + \" \");\n  M3(out a);\n  Console.Write(a);\n}"
+    }
+   ],
+   "choices": [
+    "0 3 2",
+    "3 3 3",
+    "0 2 2",
+    "0 2 3",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 3,
+   "why": "تعمل M1 على نسخة فيبقى ‎a = 0‎. وتعمل M2 على المتحول نفسه بسبب ref فيصبح 2، ثم تسند M3 إليه القيمة 3 بسبب out.",
+   "topic": "الصفوف والأغراض والطرق",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-003",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-003-1.png",
+     "alt": "int a = 7;\nint b = 3;\na = a + b;\nb = a - b;\na = a - b;\nConsole.Write(a + \" \" + b);"
+    }
+   ],
+   "choices": [
+    "3",
+    "7",
+    "3 7",
+    "7 3",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 2,
+   "why": "تبدل التعليمات الثلاث القيمتين دون متحول وسيط: يصبح ‎a = 10‎، ثم ‎b = 10 − 3 = 7‎، ثم ‎a = 10 − 7 = 3‎.",
+   "topic": "الصفوف والأغراض والطرق",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-004",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-004-1.png",
+     "alt": "int x = 5, y = 14, res = 0;\nwhile (y != 0)\n{\n  if (y % 2 != 0)\n    res = res + x;\n  y = y / 2;\n  x = x * 2;\n}\nConsole.WriteLine(res);"
+    }
+   ],
+   "choices": [
+    "Error",
+    "حلقة لا نهائية",
+    "70",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 2,
+   "why": "يحسب البرنامج الجداء ‎5 × 14‎: يأخذ y القيم 14 و7 و3 و1، ويضاف x المقابل للفردية منها: ‎10 + 20 + 40 = 70‎. وتنتهي الحلقة لأن القسمة الصحيحة ‎1 / 2‎ تعطي صفرا.",
+   "topic": "الصفوف والأغراض والطرق",
+   "source": "دورة S24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-005",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-005-1.png",
+     "alt": "static int M(int n)\n{\n  if (n % 2 == 0 && n > 5)\n    return M(n - 1) + M(n - 2);\n  else\n    return 1;\n}\nstatic void Main(string[] args)\n{\n  Console.WriteLine(M(8));\n}"
+    }
+   ],
+   "choices": [
+    "3",
+    "8",
+    "10",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "يستدعي ‎M(8)‎ كلا من ‎M(7)‎ و‎M(6)‎. الأول يعيد 1 لأن 7 فردي، والثاني يستدعي ‎M(5)‎ و‎M(4)‎ وكل منهما يعيد 1، فالناتج ‎1 + 1 + 1‎.",
+   "topic": "الصفوف والأغراض والطرق"
+  },
+  {
+   "id": "bpg402-exam-006",
+   "kind": "single",
+   "text": "ما نتيجة تنفيذ البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-006-1.png",
+     "alt": "double x = 0;\ndouble y = 9;\ndouble res;\nx * y = res;\nConsole.WriteLine(\"{0}\", res);"
+    }
+   ],
+   "choices": [
+    "0",
+    "9",
+    "0 * 9",
+    "res",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 4,
+   "why": "لا يترجم البرنامج: يوضع في الطرف الأيسر للإسناد متحول يستقبل القيمة، ولا يصلح له الجداء ‎x * y‎، ثم إن res لم تعط قيمة. الترتيب الصحيح ‎res = x * y‎.",
+   "topic": "الصفوف والأغراض والطرق",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-007",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-007-1.png",
+     "alt": "int[] numbers = { 1, 2, 3, 4, 5, 6, 7, 8,\n  9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20 };\nint x = 0;\nfor (int i = 0; i < numbers.Length; i++)\n{\n  if (i % 2 == 0)\n  {\n    if (numbers[i] % 5 == 0)\n      x += numbers[i];\n  }\n}\nConsole.WriteLine(x);"
+    }
+   ],
+   "choices": [
+    "10",
+    "40",
+    "Error",
+    "5",
+    "20"
+   ],
+   "answer": 1,
+   "why": "ينقص العدد 18 من الجدول، فيقع 20 عند الدليل الزوجي 18 ويدخل في المجموع مع 5 و15. لو كان الجدول كاملا لوقع 20 عند الدليل 19 وبقي المجموع 20.",
+   "topic": "الصفوف والأغراض والطرق"
+  },
+  {
+   "id": "bpg402-exam-008",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-008-1.png",
+     "alt": "int i;\nint j = 0;\nfor (i = 0; i <= 10; i++)\n{\n  continue;\n  for (; j <= 10; j++)\n  {\n    j += 2;\n  }\n}\nConsole.WriteLine(\"{0}{1}\", i, j);"
+    }
+   ],
+   "choices": [
+    "11",
+    "10",
+    "1010",
+    "110",
+    "1111"
+   ],
+   "answer": 3,
+   "why": "تمنع continue الوصول إلى الحلقة الداخلية، فيبقى ‎j = 0‎ ويبلغ i القيمة 11 عند الخروج. القالب ‎{0}{1}‎ يلصق القيمتين دون فاصل.",
+   "topic": "الصفوف والأغراض والطرق"
+  },
+  {
+   "id": "bpg402-exam-009",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-009-1.png",
+     "alt": "int[] arr = { 2, 3, 5, 7 };\nforeach (int x in arr)\n{\n  Console.Write(x);\n}"
+    }
+   ],
+   "choices": [
+    "2357",
+    "235",
+    "Exception",
+    "Error"
+   ],
+   "answer": 0,
+   "why": "تمر foreach على كل عناصر الجدول بترتيبها، ومنها الأخير. وتكتب Write القيم متلاصقة لأنها لا تضيف فراغا ولا سطرا جديدا.",
+   "topic": "الصفوف والأغراض والطرق"
+  },
+  {
+   "id": "bpg402-exam-010",
+   "kind": "single",
+   "text": "ما نتيجة تنفيذ البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-010-1.png",
+     "alt": "Random rand = new Random();\nint n = rand.Next(3, 100);\nConsole.WriteLine(n);"
+    }
+   ],
+   "choices": [
+    "لا يظهر شيء",
+    "قيمة عشوائية واحدة من 3 إلى 99",
+    "خطأ لأن الصف Random غير موجود",
+    "جدول من 3 قيم عشوائية من 0 إلى 100"
+   ],
+   "answer": 1,
+   "why": "المعامل الأول هو أصغر قيمة ممكنة، والثاني حد أعلى غير داخل. وتعيد Next عددا واحدا في كل استدعاء، لا جدولا.",
+   "topic": "الصفوف والأغراض والطرق"
+  },
+  {
+   "id": "bpg402-exam-011",
+   "kind": "single",
+   "text": "ما نتيجة ترجمة التعليمة التالية وتنفيذها؟",
+   "images": [
+    {
+     "image": "images/bpg402-011-1.png",
+     "alt": "Console.Write(Math.Floor(-23.4) + \" \"\n            + Math.Floor(22) + \" \"\n            + Math.Ceiling(22.2));"
+    }
+   ],
+   "choices": [
+    "-23 22 22",
+    "-24 21 23",
+    "-24 22 23",
+    "Error",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 3,
+   "why": "للطريقة Floor صيغتان، double وdecimal، والعدد الصحيح 22 يتحول إلى كل منهما ضمنيا، فلا يعرف المترجم أيهما يختار ويعطي خطأ. لو كتبنا ‎Math.Floor(22.0)‎ لظهر ‎-24 22 23‎.",
+   "topic": "الصف Math والسلاسل النصية",
+   "source": "دورة S24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-012",
+   "kind": "single",
+   "text": "ما خرج التعليمة الأخيرة؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-012-1.png",
+     "alt": "int num = 1;\nint val = 2;\nConsole.WriteLine(num + val + \"\");"
+    }
+   ],
+   "choices": [
+    "1 2",
+    "12",
+    "3",
+    "Error"
+   ],
+   "answer": 2,
+   "why": "ينفذ الجمع من اليسار: ‎1 + 2‎ عددان فيعطيان 3، ثم تلصق السلسلة الفارغة. يظهر 12 لو بدأ التعبير بالسلسلة.",
+   "topic": "الصف Math والسلاسل النصية",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-013",
+   "kind": "single",
+   "text": "ما خرج التعليمة الأخيرة؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-013-1.png",
+     "alt": "int num = 1;\nint val = 2;\nConsole.WriteLine(\"\" + num + val);"
+    }
+   ],
+   "choices": [
+    "Error",
+    "3",
+    "12",
+    "1 2"
+   ],
+   "answer": 2,
+   "why": "يبدأ التعبير بسلسلة، فيتحول num إلى نص ويلصق بها، ثم val كذلك. لا يحدث جمع عددي إلا إذا وضع ‎num + val‎ بين قوسين.",
+   "topic": "الصف Math والسلاسل النصية",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-014",
+   "kind": "single",
+   "text": "ما نتيجة تنفيذ البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-014-1.png",
+     "alt": "int num1 = 6;\nint num2 = 20;\nConsole.WriteLine(\" \" + num1 - num2);"
+    }
+   ],
+   "choices": [
+    "14",
+    "خطأ لأنه لا يمكن تنفيذ عملية الطرح",
+    "خطأ لنقص فاصلة منقوطة في إحدى التعليمات",
+    "-14"
+   ],
+   "answer": 1,
+   "why": "تلصق ‎\" \" + num1‎ أولا فينتج نص، ولا توجد عملية طرح بين نص وعدد. وضع الطرح بين قوسين ‎(num1 - num2)‎ يصلح التعليمة ويظهر ‎-14‎.",
+   "topic": "الصف Math والسلاسل النصية",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-015",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-015-1.png",
+     "alt": "int s = 0;\nstring[,] array = {\n  { \"1\", \"2\", \"3\", \"4\", \"5\" },\n  { \"BA\", \"AAB\", \"DF\", \"AS\", \"CD\" },\n  { \"11\", \"12\", \"13\", \"14\", \"15\" } };\nfor (int i = 0; i < 2; i++)\n  for (int j = 0; j < 5; j++)\n    if (array[i, j].IndexOf(\"AB\") != -1)\n      s += Int32.Parse(array[0, j]);\nConsole.WriteLine(s);"
+    }
+   ],
+   "choices": [
+    "Error",
+    "-2",
+    "2",
+    "-1",
+    "1"
+   ],
+   "answer": 2,
+   "why": "السلسلة الوحيدة التي تحوي AB متتاليين هي AAB في العمود ذي الدليل 1، فيضاف العنصر المقابل من السطر الأول وهو ‎\"2\"‎. أما BA فحرفاها بالترتيب المعاكس فتعيد IndexOf القيمة ‎-1‎.",
+   "topic": "الصف Math والسلاسل النصية"
+  },
+  {
+   "id": "bpg402-exam-016",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي من أجل سطر الدخل ‎Rami 75 90‎؟",
+   "images": [
+    {
+     "image": "images/bpg402-016-1.png",
+     "alt": "string line;\nstring[] words;\nline = Console.ReadLine();\nwords = line.Split();\nConsole.WriteLine(words.Length + \",\"\n                  + words[1]);"
+    }
+   ],
+   "choices": [
+    "لا شيء",
+    "2,75",
+    "3,90",
+    "3,Rami",
+    "3,75"
+   ],
+   "answer": 4,
+   "why": "تقطع Split السطر عند الفراغات إلى ثلاث كلمات، والدليل 1 يعني الكلمة الثانية لأن العد يبدأ من الصفر.",
+   "topic": "الصف Math والسلاسل النصية"
+  },
+  {
+   "id": "bpg402-exam-017",
+   "kind": "single",
+   "text": "ما نتيجة تنفيذ البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-017-1.png",
+     "alt": "string sold;\nstring s = \"I am Hero\";\nstring[] aw = s.Split(' ');\nforeach (string a in aw)\n{\n  sold += a;\n}\nConsole.WriteLine(sold);"
+    }
+   ],
+   "choices": [
+    "خطأ ترجمة لأن sold بلا قيمة ابتدائية",
+    "I am Hero",
+    "IamHero",
+    "Hero"
+   ],
+   "answer": 0,
+   "why": "المتحول المحلي لا يأخذ قيمة تلقائيا، والعملية ‎+=‎ تقرأ قيمته قبل الإضافة. لو كتبنا ‎string sold = \"\";‎ لظهر IamHero دون فراغات لأن Split حذفتها.",
+   "topic": "الصف Math والسلاسل النصية",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-018",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-018-1.png",
+     "alt": "string sold = \"\";\nbool[] b = new bool[3];\nint i = 0;\nstring s = \"I am Hero\";\nforeach (string a in s.Split(' '))\n{\n  sold += a;\n  b[i] = sold.StartsWith(\"i\");\n  i++;\n}\nfor (i = 0; i < b.Length; i++)\n  Console.Write(b[i] + \" \");"
+    }
+   ],
+   "choices": [
+    "True False False",
+    "False True True",
+    "True True True",
+    "False False False"
+   ],
+   "answer": 3,
+   "why": "تبدأ sold بالحرف الكبير I، والبحث في StartsWith يميز بين الحروف الكبيرة والصغيرة، فلا يطابق i في أي دورة.",
+   "topic": "الصف Math والسلاسل النصية",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-019",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي بفرض أن المستخدم أدخل 0 ثم O؟",
+   "images": [
+    {
+     "image": "images/bpg402-019-1.png",
+     "alt": "try\n{\n  string sx = Console.ReadLine();\n  int x = int.Parse(sx);\n  string sy = Console.ReadLine();\n  int y = int.Parse(sx);\n  Console.WriteLine(y / x);\n}\ncatch (DivideByZeroException)\n{\n  Console.WriteLine(\n    \"divide By zero Exception\");\n}\ncatch (FormatException)\n{\n  Console.WriteLine(\"Format Exception\");\n}"
+    }
+   ],
+   "choices": [
+    "divide By zero Exception",
+    "0",
+    "O",
+    "Format Exception",
+    "Error"
+   ],
+   "answer": 0,
+   "why": "تحول التعليمة الثانية sx لا sy، فلا يقرأ الحرف O عددا أبدا ولا ينطلق FormatException. تصبح القيمتان صفرا، والقسمة الصحيحة على صفر تطلق DivideByZeroException.",
+   "topic": "الاستثناءات"
+  },
+  {
+   "id": "bpg402-exam-020",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي إذا أدخل المستخدم ‎12.5‎ ثم 12؟ أسطر الخرج مفصولة بفواصل في الخيارات.",
+   "images": [
+    {
+     "image": "images/bpg402-020-1.png",
+     "alt": "string s;\nint N = 0;\nbool OKN = false;\nwhile (!OKN)\n{\n  try\n  {\n    s = Console.ReadLine();\n    N = int.Parse(s);\n    OKN = true;\n  }\n  catch\n  {\n    Console.WriteLine(\"Exception\");\n  }\n}\nConsole.WriteLine(N);"
+    }
+   ],
+   "choices": [
+    "0",
+    "Exception,12",
+    "حلقة تكرار لا نهائية",
+    "لا شيء",
+    "Exception,0"
+   ],
+   "answer": 1,
+   "why": "لا تقبل ‎int.Parse‎ الفاصلة العشرية فيلتقط الاستثناء وتبقى OKN خاطئة، فيعاد الطلب. القيمة الثانية 12 صحيحة فتنهي الحلقة وتطبع.",
+   "topic": "الاستثناءات"
+  },
+  {
+   "id": "bpg402-exam-021",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-021-1.png",
+     "alt": "TextWriter fout =\n  new StreamWriter(\"File.txt\");\nfor (int i = 1; i <= 3; i++)\n  fout.WriteLine(i + \",\" + i * 10);\nfout.Close();\nTextReader fin =\n  new StreamReader(\"File.txt\");\nstring line = fin.ReadLine();\nstring[] n = line.Split(',');\nfor (int i = 0; i < n.Length; i++)\n  Console.Write(n[i] + \"*\");\nfin.Close();"
+    }
+   ],
+   "choices": [
+    "1*10*2*20*3",
+    "1*10*",
+    "Error",
+    "1 10 2 20 3 30",
+    "1,10,",
+    "1*10*2*20 3 30"
+   ],
+   "answer": 1,
+   "why": "يكتب البرنامج ثلاثة أسطر لكنه يستدعي ReadLine مرة واحدة، فيقرأ السطر الأول وحده وهو ‎1,10‎. ثم تقطعه Split إلى قيمتين تطبع بعد كل منهما نجمة.",
+   "topic": "الملفات النصية التسلسلية",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-022",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي إذا كان الملف ‎Students.txt‎ يحوي الأسطر المبينة؟",
+   "images": [
+    {
+     "image": "images/bpg402-022-1.png",
+     "alt": "4 8 4 3 8\n6 9 7 8 1\n5 12 2 1 6\n8 7 5 8 1\n2 8 3 7 6"
+    },
+    {
+     "image": "images/bpg402-022-2.png",
+     "alt": "string[] line =\n  File.ReadAllLines(\"Students.txt\");\nint sum = 0;\nfor (int i = 1; i <= 3; i++)\n{\n  string[] w = line[i].Split();\n  sum = 0;\n  for (int j = 1; j <= 3; j++)\n    sum += int.Parse(w[j]);\n  Console.Write(\"a = {0} \", sum / 2);\n}"
+    }
+   ],
+   "choices": [
+    "a = 12 a = 10 a = 14",
+    "a = 12 a = 7 a = 10",
+    "a = 15 a = 10 a = 14",
+    "a = 24 a = 20 a = 15"
+   ],
+   "answer": 1,
+   "why": "تبدأ الأدلة من الصفر، فتقرأ الأسطر الثاني والثالث والرابع، ومن كل منها الأعداد الثاني والثالث والرابع: المجاميع 24 و15 و20. والقسمة الصحيحة على 2 تعطي 12 و7 و10.",
+   "topic": "الملفات النصية التسلسلية",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-023",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-023-1.png",
+     "alt": "class C1\n{\n  public int x;\n  public int y;\n  public C1()\n  {\n    x = 1; y = 2;\n  }\n}\n...\nC1 o = new C1();\nConsole.WriteLine(o.x + \" \" + o.y);"
+    }
+   ],
+   "choices": [
+    "1 2",
+    "0 0",
+    "Error",
+    "o.x + \" \" + o.y",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 0,
+   "why": "ينفذ الباني عند إنشاء الغرض فيعطي العنصرين قيمتيهما. تظهر ‎0 0‎ لو لم يسند الباني القيم.",
+   "topic": "الصف كنمط معطيات",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-024",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-024-1.png",
+     "alt": "class C1\n{\n  private double x;\n  public C1(double a)\n  {\n    x = a;\n    Console.WriteLine(a);\n  }\n}\n...\nC1 o = new C1(2.3);"
+    }
+   ],
+   "choices": [
+    "2.3",
+    "2",
+    "Error",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 0,
+   "why": "الباني نفسه يطبع القيمة عند إنشاء الغرض. ولا يمنع كون x خاصا ذلك، لأن الباني داخل الصف ويصل إلى عناصره الخاصة.",
+   "topic": "الصف كنمط معطيات",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-025",
+   "kind": "single",
+   "text": "ما نتيجة تنفيذ البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-025-1.png",
+     "alt": "class C1\n{\n  int A(int a)\n  {\n    if (a < 0) { return 0; }\n    else return a + B(ref a);\n  }\n  int B(ref int a)\n  {\n    if (a < 0) { return a++; }\n    else return a * a;\n  }\n}\n...\nC1 o = new C1();\nConsole.WriteLine(o.A(2));"
+    }
+   ],
+   "choices": [
+    "6",
+    "4",
+    "Error",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 2,
+   "why": "لم يكتب محدد وصول أمام الطريقة A فهي خاصة private، ولا يستطيع صف آخر استدعاءها. لو كانت عامة لظهر 6، أي ‎2 + 2 × 2‎.",
+   "topic": "الصف كنمط معطيات",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-026",
+   "kind": "single",
+   "text": "ما نتيجة تنفيذ البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-026-1.png",
+     "alt": "class C1\n{\n  int Data(ref int a)\n  {\n    a = -2;\n    return ++a;\n  }\n}\n...\nfloat y = 3.0f;\nC1 o = new C1();\nConsole.WriteLine(o.Data(ref y));"
+    }
+   ],
+   "choices": [
+    "3.0",
+    "-2",
+    "Error",
+    "3.0f",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 2,
+   "why": "في البرنامج خطآن: الطريقة Data خاصة فلا تستدعى من صف آخر، والمعامل ref يجب أن يكون من النمط نفسه تماما، أي int لا float.",
+   "topic": "الصف كنمط معطيات",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-027",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-027-1.png",
+     "alt": "class C1\n{\n  public int Data(ref int b)\n  {\n    int a = 2;\n    b = a + (b * b);\n    a = b - 2;\n    return a;\n  }\n}\n...\nC1 o = new C1();\nint y = -1;\nint t = 0;\nt = t + o.Data(ref y) + o.Data(ref y);\nConsole.WriteLine(\"{0}\", o.Data(ref y));"
+    }
+   ],
+   "choices": [
+    "2",
+    "Error",
+    "0",
+    "121",
+    "-2"
+   ],
+   "answer": 3,
+   "why": "تتغير y بعد كل استدعاء بسبب ref: تصبح 3 ثم 11، والاستدعاء الثالث يحسب ‎2 + 11 × 11 = 123‎ ويعيد 121. قيمة t لا تطبع.",
+   "topic": "الصف كنمط معطيات"
+  },
+  {
+   "id": "bpg402-exam-028",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-028-1.png",
+     "alt": "class D\n{\n  static public int x = 0;\n  public D(int i) { x = x + i; }\n  D() { }\n  public void generator(int i)\n  {\n    D o = new D();\n  }\n}\n...\nD o = new D(0);\nfor (int count = 0; count <= 3; count++)\n  o.generator(count);\nConsole.WriteLine(D.x);"
+    }
+   ],
+   "choices": [
+    "Error",
+    "4",
+    "2",
+    "3",
+    "0"
+   ],
+   "answer": 4,
+   "why": "تنشئ generator الأغراض بالباني الفارغ الذي لا يغير x، فلا تستعمل قيمة i أبدا. والباني الخاص يجوز استدعاؤه من داخل الصف نفسه فلا يحدث خطأ.",
+   "topic": "الصف كنمط معطيات"
+  },
+  {
+   "id": "bpg402-exam-029",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-029-1.png",
+     "alt": "class Person\n{\n  public string name;\n  public int age;\n  public Person(string name, int age)\n  { this.name = name; this.age = age; }\n  public override string ToString()\n  { return name + \" is \" + age; }\n}\n...\nstatic void ChangePerson(Person p)\n{\n  p = new Person(\"Dima\", 25);\n  p.age += 5;\n}\nstatic void Main(string[] args)\n{\n  Person ola = new Person(\"Ola\", 30);\n  ChangePerson(ola);\n  Console.WriteLine(ola);\n}"
+    }
+   ],
+   "choices": [
+    "Dima is 25",
+    "Dima is 30",
+    "Ola is 30",
+    "Error",
+    "Ola is 25"
+   ],
+   "answer": 2,
+   "why": "المعامل p نسخة من المؤشر: عندما يسند إليه غرض جديد ينقطع عن الغرض الأصلي، فلا يصل التعديل إلى ola. لو كتبنا ‎p.age += 5‎ قبل الإسناد لتغير عمر ola.",
+   "topic": "الصف كنمط معطيات"
+  },
+  {
+   "id": "bpg402-exam-030",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-030-1.png",
+     "alt": "class Point\n{\n  private int x;\n  private int y;\n  public Point add(int x, int y)\n  {\n    this.x = x;\n    this.y = y;\n    return this;\n  }\n  public override string ToString()\n  { return x + \" , \" + y; }\n}\n...\nPoint p = new Point();\np.add(3, 2);\nConsole.WriteLine(p);"
+    }
+   ],
+   "choices": [
+    "Error",
+    "3 , 2",
+    "2 , 3",
+    "0 , 0",
+    "this"
+   ],
+   "answer": 1,
+   "why": "الكلمة this تعني الغرض نفسه، فتكتب add القيمتين في عنصريه. ولا يلزم حفظ القيمة المعادة لأن التعديل جرى على p مباشرة.",
+   "topic": "الصف كنمط معطيات"
+  },
+  {
+   "id": "bpg402-exam-031",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-031-1.png",
+     "alt": "class F\n{\n  private int b, m;\n  public F(int b, int m)\n  { this.b = b; this.m = m; }\n  public F add(F i)\n  { return new F(b * i.m + m * i.b,\n                 m * i.m); }\n  public F prod(int p)\n  { return new F(b * p, m * p); }\n  public override string ToString()\n  { return b + \"/\" + m; }\n}\n...\nF o = new F(2, 3);\nConsole.Write(o.add(o));\nConsole.WriteLine(\" -- \" + o.prod(2));"
+    }
+   ],
+   "choices": [
+    "12/9 -- 2/3",
+    "12/9 -- 4/3",
+    "12/9 -- 4/6",
+    "4/6 -- 4/6",
+    "4/3 -- 4/6",
+    "البرنامج خطأ وغير قابل للتنفيذ"
+   ],
+   "answer": 2,
+   "why": "تجمع add الكسرين بتوحيد المقام دون اختزال: ‎(2×3 + 3×2) / (3×3) = 12/9‎. وتضرب prod البسط والمقام معا بالعدد 2، ولا تغير الغرض o بل تعيد غرضا جديدا.",
+   "topic": "الصف كنمط معطيات"
+  },
+  {
+   "id": "bpg402-exam-032",
+   "kind": "single",
+   "text": "ماذا يظهر البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-032-1.png",
+     "alt": "class C1\n{\n  private string name = \"\";\n  public string Name\n  {\n    get { return name; }\n    set { name = value; }\n  }\n  public override string ToString()\n  { return name; }\n}\n...\nC1 o = new C1();\nConsole.WriteLine(o);\no.Name = \"BPG402\";"
+    }
+   ],
+   "choices": [
+    "سطر فارغ",
+    "ConsoleApp1",
+    "BPG402",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 0,
+   "why": "تجري الطباعة قبل الإسناد، والقيمة عندها هي السلسلة الفارغة. وتستدعي WriteLine الطريقة ToString التي أعدنا تعريفها، فلا يظهر اسم الصف.",
+   "topic": "خصائص الصف",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-033",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-033-1.png",
+     "alt": "class C1\n{\n  private string name = \"BPG401\";\n  public string Name\n  {\n    get { return name; }\n    set { name = value; }\n  }\n  public override string ToString()\n  { return Name; }\n}\n...\nC1 a = new C1();\nConsole.WriteLine(a);\na.Name = \"BPG402\";"
+    }
+   ],
+   "choices": [
+    "BPG402",
+    "سطر فارغ",
+    "BPG401",
+    "C1"
+   ],
+   "answer": 2,
+   "why": "للعنصر name قيمة ابتدائية تأخذها كل الأغراض عند الإنشاء، وتطبع قبل أن تغيرها التعليمة الأخيرة. ولا فرق بين إعادة name أو Name لأن get تعيد العنصر نفسه.",
+   "topic": "خصائص الصف",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-034",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-034-1.png",
+     "alt": "class C1\n{\n  private int x = 15;\n  public int Total\n  {\n    get { x = 15; return x; }\n    set { x = value; }\n  }\n  public override string ToString()\n  { return x.ToString(); }\n}\n...\nC1 a = new C1();\na.Total = 20;\nConsole.WriteLine(a);"
+    }
+   ],
+   "choices": [
+    "35",
+    "15",
+    "0",
+    "20"
+   ],
+   "answer": 3,
+   "why": "تكتب set القيمة 20 في x، وتقرأ ToString العنصر x مباشرة دون المرور بالخاصية، فلا تنفذ get التي تعيده إلى 15.",
+   "topic": "خصائص الصف",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-035",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-035-1.png",
+     "alt": "class C1\n{\n  private int x = 15;\n  public int Total\n  {\n    get { x = 15; return x; }\n    set { x = value; }\n  }\n  public override string ToString()\n  { return Total.ToString(); }\n}\n...\nC1 a = new C1();\na.Total = 20;\nConsole.WriteLine(a);"
+    }
+   ],
+   "choices": [
+    "15",
+    "0",
+    "20",
+    "35"
+   ],
+   "answer": 0,
+   "why": "تقرأ ToString الخاصية Total، فتنفذ get التي تسند 15 إلى x قبل إعادته، وتضيع القيمة 20 التي كتبتها set. لو أعادت ToString العنصر x لظهر 20.",
+   "topic": "خصائص الصف",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-036",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-036-1.png",
+     "alt": "class Student\n{\n  private int id;\n  public int Id\n  {\n    get { return id; }\n    set { id = value; }\n  }\n}\n...\nStudent student = new Student();\nstudent.Id = 50;\nConsole.WriteLine(student.Id);"
+    }
+   ],
+   "choices": [
+    "500",
+    "1",
+    "0",
+    "50",
+    "Error",
+    "ConsoleApp1"
+   ],
+   "answer": 3,
+   "why": "تحمل value القيمة 50 المسندة إلى الخاصية فتخزنها set في id، ثم تعيدها get. والوصول من خارج الصف مسموح لأن الخاصية عامة وإن كان id خاصا.",
+   "topic": "خصائص الصف",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-037",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-037-1.png",
+     "alt": "class A\n{\n  private int x;\n  public int X\n  {\n    get { return x / 2; }\n    set { x = value / 2; }\n  }\n}\n...\nA a = new A();\na.X = 50;\nConsole.WriteLine(a.X);"
+    }
+   ],
+   "choices": [
+    "0",
+    "25",
+    "12",
+    "50",
+    "a.X"
+   ],
+   "answer": 2,
+   "why": "تقسم set القيمة 50 على 2 فتخزن 25، ثم تقسم get المخزن على 2 مرة أخرى قسمة صحيحة فتعيد 12 لا ‎12.5‎.",
+   "topic": "خصائص الصف"
+  },
+  {
+   "id": "bpg402-exam-038",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-038-1.png",
+     "alt": "class C1\n{\n  public virtual void Show()\n  { Console.WriteLine(\"C1\"); }\n}\nclass C2 : C1\n{\n  public override void Show()\n  { Console.WriteLine(\"C2\"); }\n}\nclass C3 : C2 { }\n...\nC3 a = new C3();\na.Show();"
+    }
+   ],
+   "choices": [
+    "Error",
+    "C2",
+    "C1",
+    "C3",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 1,
+   "why": "لا يعيد C3 تعريف Show، فيرث آخر تعريف لها وهو الذي في C2. ولا يعني فراغ الصف خطأ، ولا تطبع الطريقة اسم صف الغرض بل النص المكتوب فيها.",
+   "topic": "الوراثة",
+   "source": "دورة S24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-039",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-039-1.png",
+     "alt": "class C1 { public int x = 10; }\nclass C2 : C1 { public new int x = 20; }\nclass C3 : C2 { }\n...\nC3 a = new C3();\nConsole.WriteLine(a.x);"
+    }
+   ],
+   "choices": [
+    "10",
+    "Error",
+    "30",
+    "20"
+   ],
+   "answer": 3,
+   "why": "العنصر x في C2 يخفي الموروث من C1، وC3 يرث من C2 فيرى أقرب تعريف إليه. القيمة 10 ما زالت موجودة في الغرض ونصل إليها بالقسر إلى C1.",
+   "topic": "الوراثة",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-040",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/exams-bpg402-040-1.png",
+     "alt": "class A\n{\n  public void Data() { Console.Write(\"Bon\"); }\n}\nclass B : A\n{\n  new public void Data()\n  {\n    base.Data();\n    Console.WriteLine(\"jour\");\n  }\n}\n...\nB o = new B();\no.Data();"
+    }
+   ],
+   "choices": [
+    "Bon",
+    "jour",
+    "Error",
+    "Bonjour",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 3,
+   "why": "تستدعي Data في الصف B نسخة الأب أولا بالكلمة base فتطبع Bon دون سطر جديد، ثم تكمل jour. والكلمة new هنا إخفاء مقصود للطريقة الموروثة وليست خطأ.",
+   "topic": "الوراثة",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-041",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-041-1.png",
+     "alt": "class A\n{ public void Data() { Console.Write(1); } }\nclass B : A\n{ new public void Data()\n  { base.Data(); Console.Write(2); } }\nclass C : B\n{ new public void Data()\n  { base.Data(); Console.Write(3); } }\n...\nC c = new C();\nc.Data();"
+    }
+   ],
+   "choices": [
+    "123",
+    "13",
+    "3",
+    "321"
+   ],
+   "answer": 0,
+   "why": "يصل كل استدعاء base إلى الصف الأب المباشر قبل أن يطبع رقمه، فيطبع A أولا ثم B ثم C. الترتيب 321 يحتاج إلى وضع ‎base.Data()‎ بعد الطباعة.",
+   "topic": "الوراثة",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-042",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-042-1.png",
+     "alt": "class A { public virtual void M()\n          { Console.Write(\"A \"); } }\nclass B : A { public override void M()\n              { Console.Write(\"B \"); } }\nclass C : B { public override void M()\n              { Console.Write(\"C \"); } }\nclass D : C { public override void M()\n              { Console.Write(\"D \"); } }\n...\nD d = new D(); C c = d; B b = c; A a = b;\na.M(); b.M(); c.M(); d.M();\nB b2 = new B(); C c2 = new C();\nb2.M(); c2.M();"
+    }
+   ],
+   "choices": [
+    "D D D D D D",
+    "D D D D B C",
+    "A A A A B C",
+    "A B C D B C"
+   ],
+   "answer": 1,
+   "why": "المتحولات الأربعة الأولى تشير إلى غرض واحد من الصف D، ومع override تنفذ طريقة نمط الغرض الحقيقي لا نمط المتحول. أما b2 وc2 فغرضان جديدان من B وC.",
+   "topic": "الوراثة",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-043",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-043-1.png",
+     "alt": "class A\n{\n  int a = 5;\n  public void Show()\n  { Console.WriteLine(a); }\n}\nclass Ac : A\n{\n  int a = 6;\n}\n...\nAc ac = new Ac();\nac.Show();"
+    }
+   ],
+   "choices": [
+    "6",
+    "ac",
+    "Error",
+    "5",
+    "0"
+   ],
+   "answer": 3,
+   "why": "الطريقة Show معرفة في A فتقرأ العنصر a الخاص بالصف A. العنصر a في Ac متحول آخر مستقل لا تراه Show، لأن العناصر لا تخضع لإعادة التعريف.",
+   "topic": "الوراثة",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-044",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-044-1.png",
+     "alt": "class A\n{\n  public A(int a) { Console.Write(a); }\n}\nclass AC : A\n{\n  int x, k;\n  public AC(int a) : base(5)\n  { x = a; k = x + 5; }\n  public override string ToString()\n  { return x + \"\" + k; }\n}\n...\nAC ac = new AC(10);\nConsole.WriteLine(ac);"
+    }
+   ],
+   "choices": [
+    "51015",
+    "5 1015",
+    "510",
+    "5 10 15",
+    "510 15"
+   ],
+   "answer": 0,
+   "why": "ينفذ باني الأب أولا بالقيمة 5 فيطبعها دون سطر جديد، ثم تطبع ToString القيمتين 10 و15 ملتصقتين. القيمة 10 لا تصل إلى A لأن base كتبت معها 5.",
+   "topic": "الوراثة",
+   "source": "دورة S24"
+  },
+  {
+   "id": "bpg402-exam-045",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-045-1.png",
+     "alt": "class C1\n{\n  int age;\n  string name;\n  public C1(int age, string name)\n  {\n    age = 30;\n    name = \"Ahmad\";\n    this.age = age;\n    this.name = name;\n    Console.WriteLine(age + \" \" + name);\n  }\n}\nclass C2 : C1\n{\n  int x;\n  public C2(int y) : base(y, \"BPG402\")\n  { x = y; }\n}\n...\nC2 o = new C2(20);"
+    }
+   ],
+   "choices": [
+    "Error",
+    "20 Ahmad",
+    "20 BPG402",
+    "30 BPG402",
+    "30 Ahmad"
+   ],
+   "answer": 4,
+   "why": "تصل القيمتان 20 وBPG402 إلى باني C1، لكنه يستبدل بهما 30 وAhmad في أول سطرين قبل أي استعمال. لذلك لا يظهر أي مما مرره C2.",
+   "topic": "الوراثة"
+  },
+  {
+   "id": "bpg402-exam-046",
+   "kind": "single",
+   "text": "ما نتيجة تنفيذ البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-046-1.png",
+     "alt": "abstract class A\n{\n  public abstract void show();\n}\nclass Ac : A\n{\n  public override void show()\n  { Console.WriteLine(\"Hi\"); }\n}\n...\nnew A();"
+    }
+   ],
+   "choices": [
+    "Hi",
+    "لا شيء",
+    "البرنامج لن يعمل بسبب وجود خطأ",
+    "A"
+   ],
+   "answer": 2,
+   "why": "لا يجوز إنشاء غرض من صف مجرد لأن فيه طريقة بلا جسم، فيرفضه المترجم. يعمل البرنامج لو أنشئ الغرض من Ac، ولا يظهر Hi إلا باستدعاء show.",
+   "topic": "الصف المجرد"
+  },
+  {
+   "id": "bpg402-exam-047",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg402-047-1.png",
+     "alt": "abstract class A\n{\n  public abstract void show();\n}\nclass Ac : A\n{\n  public override void show()\n  { Console.WriteLine(\"Hi\"); }\n}\n...\nAc ac = new Ac();\nac.show();"
+    }
+   ],
+   "choices": [
+    "لا شيء",
+    "البرنامج لن يعمل بسبب وجود خطأ",
+    "Hi",
+    "Ac",
+    "كل ما سبق خاطئ"
+   ],
+   "answer": 2,
+   "why": "كتب Ac جسم الطريقة المجردة فأصبح صفا عاديا يجوز إنشاء غرض منه. الخطأ يحدث عند إنشاء غرض من A نفسه لا من الصف المشتق.",
+   "topic": "الصف المجرد",
+   "source": "دورة S24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg402-exam-048",
+   "kind": "single",
+   "text": "نريد في برنامج واجهة بيانية إخفاء الزر الظاهر buttonArea. أي تعليمة نستخدم؟",
+   "choices": [
+    "buttonArea.Visible = false;",
+    "buttonArea.Visible = False;",
+    "buttonArea.Hide = true;",
+    "buttonArea.Text = null;",
+    "buttonArea.Enabled = !buttonArea.Enabled;"
+   ],
+   "answer": 0,
+   "why": "تتحكم الخاصية Visible بظهور العنصر، والقيمة المنطقية تكتب false بحرف صغير. أما Hide فطريقة لا يسند إليها، وEnabled تعطل الزر ويبقى ظاهرا، وحذف النص يبقي الزر.",
+   "topic": "الواجهات البيانية التخاطبية"
+  },
+  {
+   "id": "bpg402-exam-049",
+   "kind": "single",
+   "text": "لدينا في الواجهة لصاقة Label اسمها البرمجي LBIR، والمتحول ‎string s = \"\"‎. أي تعليمة تكتب القيمة 10 عليها؟",
+   "choices": [
+    "LBIR.Name = s + 10;",
+    "LBIR.Text = 10;",
+    "LBIR.Text = s + 10;",
+    "لا يمكن تغيير النص الموجود على اللصاقة"
+   ],
+   "answer": 2,
+   "why": "الخاصية Text من النمط string، فلا تقبل العدد 10 مباشرة، لكن جمعه إلى سلسلة فارغة يحوله إلى نص. أما Name فاسم العنصر في الكود ولا يظهر للمستخدم.",
+   "topic": "الواجهات البيانية التخاطبية",
+   "fixedOrder": true
+  }
+ ]
+}

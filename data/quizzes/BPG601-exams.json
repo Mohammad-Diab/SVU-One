@@ -1,0 +1,2950 @@
+{
+ "rules": 1,
+ "course": "BPG601",
+ "title": "أسئلة من دورات سابقة",
+ "credits": [],
+ "questions": [
+  {
+   "id": "bpg601-exam-001",
+   "kind": "single",
+   "text": "ما خرج التعليمة التالية في بايثون؟",
+   "images": [
+    {
+     "image": "images/bpg601-001-1.png",
+     "alt": "print(not(4 > 3), not(5 < 5), True, bool(1))"
+    }
+   ],
+   "choices": [
+    "True False True True",
+    "False True True True",
+    "False True True 1",
+    "False False True True"
+   ],
+   "answer": 1,
+   "why": "المقارنة ‎4 > 3‎ صحيحة فنفيها False، و‎5 < 5‎ خاطئة لأن العددين متساويان فنفيها True. ويحول ‎bool(1)‎ العدد غير الصفري إلى True فلا يظهر 1.",
+   "topic": "التعليمات الأساسية وأنماط المعطيات"
+  },
+  {
+   "id": "bpg601-exam-002",
+   "kind": "single",
+   "text": "ماذا يحدث عند تنفيذ التعليمة التالية وحدها في برنامج بايثون جديد؟",
+   "images": [
+    {
+     "image": "images/bpg601-002-1.png",
+     "alt": "print(4 + x * 3)"
+    }
+   ],
+   "choices": [
+    "استثناء من النمط NameError",
+    "استثناء من النمط TypeError",
+    "يطبع 4",
+    "يطبع 7"
+   ],
+   "answer": 0,
+   "why": "لم يسند إلى x أي قيمة قبل استعماله، فلا يعرف بايثون هذا الاسم. لا يعطي بايثون المتحولات قيمة ابتدائية صفرية، وTypeError يحدث عندما يكون x موجودا لكن نمطه لا يناسب العملية.",
+   "topic": "التعليمات الأساسية وأنماط المعطيات"
+  },
+  {
+   "id": "bpg601-exam-003",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-003-1.png",
+     "alt": "rlist = ['rayan', 'siham', 'bayan',\n         'sedra', 'joud']\nprint(rlist[:])"
+    }
+   ],
+   "choices": [
+    "rayan siham bayan sedra joud",
+    "['rayan']",
+    "['rayan', 'siham', 'bayan', 'sedra', 'joud']",
+    "['rayansihambayansedrajoud']"
+   ],
+   "answer": 2,
+   "why": "الشريحة [:] دون بداية ولا نهاية تعطي نسخة عن القائمة كلها، وتطبع القائمة بأقواسها وعلامات الاقتباس. وطباعة الكلمات دون أقواس تحتاج إلى join أو إلى حلقة.",
+   "topic": "الجداول والقوائم",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bpg601-exam-004",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-004-1.png",
+     "alt": "rlist = ['rayan', 'siham', 'bayan',\n         'sedra', 'joud']\nr = rlist[1][0]\nprint(r)"
+    }
+   ],
+   "choices": [
+    "siham",
+    "r",
+    "a",
+    "s"
+   ],
+   "answer": 3,
+   "why": "الدليل الأول 1 يختار العنصر الثاني siham لأن العد يبدأ من الصفر، والدليل الثاني 0 يختار محرفه الأول. الحرف r كان سيظهر لو كتبنا ‎rlist[0][0]‎.",
+   "topic": "الجداول والقوائم",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bpg601-exam-005",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-005-1.png",
+     "alt": "students = [\"Ahmad\", \"Ali\", \"Samer\",\n            \"Rama\", \"Nawal\", \"Zouhair\"]\nn = len(students)\na = len(students[0])\nb = len(students[n - 1])\nprint(a, a == b)"
+    }
+   ],
+   "choices": [
+    "4 True",
+    "5 False",
+    "7 False",
+    "7 True"
+   ],
+   "answer": 1,
+   "why": "العنصر الأول Ahmad طوله 5 محارف، والعنصر الأخير عند الدليل ‎n - 1‎ هو Zouhair وطوله 7، فالمقارنة خاطئة.",
+   "topic": "الجداول والقوائم"
+  },
+  {
+   "id": "bpg601-exam-006",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-006-1.png",
+     "alt": "value1 = [1, 2, 3, 4]\nvalue2 = [2, 4, 5]\ndef checknum(num):\n    return num in value1\nlist1 = [x for x in value2 if checknum(x)]\nprint(list1)"
+    }
+   ],
+   "choices": [
+    "[True, True, False]",
+    "[2, 4, 5]",
+    "[1, 2, 3, 4]",
+    "[2, 4]"
+   ],
+   "answer": 3,
+   "why": "تمر العبارة على عناصر value2 وتبقي منها ما يوجد في value1، فيسقط 5. ينفع ناتج checknum شرطا للاختيار فقط ولا يوضع في القائمة.",
+   "topic": "الجداول والقوائم"
+  },
+  {
+   "id": "bpg601-exam-007",
+   "kind": "single",
+   "text": "ما الذي يوضع مكان النقاط ليكون الخرج ‎[1, 3]‎؟",
+   "images": [
+    {
+     "image": "images/bpg601-007-1.png",
+     "alt": "lst1 = [1, 2, 7, 7, 7, 3]\nlst2 = [2, 6, 8, 7]\nprint(........)"
+    }
+   ],
+   "choices": [
+    "[x for x in lst1 if x not in lst2]",
+    "lst1 - lst2",
+    "[x for x in lst1 if x in lst2]",
+    "[x for x in lst2 if x not in lst1]"
+   ],
+   "answer": 0,
+   "why": "المطلوب عناصر القائمة الأولى غير الموجودة في الثانية. تبديل القائمتين يعطي ‎[6, 8]‎، وعملية الطرح غير معرفة بين القوائم وإن كانت معرفة بين المجموعات set.",
+   "topic": "الجداول والقوائم",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bpg601-exam-008",
+   "kind": "single",
+   "text": "ما العملية التي توضع مكان النقاط لدمج القائمتين؟",
+   "images": [
+    {
+     "image": "images/bpg601-008-1.png",
+     "alt": "listp = ['a', 'b', 'c']\nlisth = ['r', 'a', 'n']\nprint(\"result:\", listh .... listp)"
+    }
+   ],
+   "choices": [
+    "*",
+    "-",
+    "+"
+   ],
+   "answer": 2,
+   "why": "تصنع العملية + قائمة جديدة فيها عناصر الأولى ثم الثانية. أما * فتكرر القائمة ويلزم أن يكون الطرف الآخر عددا، والطرح غير معرف بين القوائم.",
+   "topic": "الجداول والقوائم",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bpg601-exam-009",
+   "kind": "single",
+   "text": "ما القالب الذي يوضع مكان النقاط ليظهر ‎123.46‎ مسبوقا بفراغات في حقل عرضه 12 محرفا؟",
+   "images": [
+    {
+     "image": "images/bpg601-009-1.png",
+     "alt": "s = 123.456\nprint(\"the value is ......\".format(s))"
+    }
+   ],
+   "choices": [
+    "{:2.6f}",
+    "{:12.2d}",
+    "{:12.2f}",
+    "{:012.2f}"
+   ],
+   "answer": 2,
+   "why": "العدد 12 عرض الحقل و‎.2f‎ خانتان بعد الفاصلة. كتابة 0 قبل 12 تملأ الحقل بأصفار بدل الفراغات، والرمز d للأعداد الصحيحة فيولد خطأ هنا.",
+   "topic": "السلاسل المحرفية",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bpg601-exam-010",
+   "kind": "single",
+   "text": "ما الذي يوضع مكان النقاط ليعمل البرنامج دون أخطاء؟",
+   "images": [
+    {
+     "image": "images/bpg601-010-1.png",
+     "alt": "r = 3\nprint(\"wow\" + ...... + \"nice\")"
+    }
+   ],
+   "choices": [
+    "str(r)",
+    "r",
+    "string(r)",
+    "str.r"
+   ],
+   "answer": 0,
+   "why": "لا تجمع العملية + سلسلة مع عدد، فيحول العدد أولا بالتابع str. وضع r وحده يولد TypeError، ولا يوجد في بايثون تابع جاهز باسم string.",
+   "topic": "السلاسل المحرفية",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bpg601-exam-011",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-011-1.png",
+     "alt": "S = 'l go to school every weekend '\nprint(','.join([elem for elem in S.split()\n                if len(elem) > 2]))"
+    }
+   ],
+   "choices": [
+    "school every weekend",
+    "l,go,to,school,every,weekend",
+    "school,every,weekend",
+    "l,go,to"
+   ],
+   "answer": 2,
+   "why": "تقطع split الجملة إلى كلمات، ويبقي الشرط ما زاد طوله على محرفين، ثم تلصقها join بفاصلة. الكلمتان go وto طولهما 2 تماما فلا تحققان الشرط.",
+   "topic": "السلاسل المحرفية",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bpg601-exam-012",
+   "kind": "single",
+   "text": "أي كتابة صحيحة للتابع f الذي يحسب ‎x³ + y² + z‎؟",
+   "choices": [
+    "f = lambda x,y,z return x**3+y**2+z",
+    "f = lambda x,y,z = x**3+y**2+z",
+    "f = lambda (x,y,z): x**3+y**2+z",
+    "f = lambda x,y,z: x**3+y**2+z"
+   ],
+   "answer": 3,
+   "why": "تكتب المعاملات بعد lambda دون أقواس، ثم نقطتان، ثم التعبير الذي يعاد ناتجه تلقائيا. لذلك لا تكتب return، وإحاطة المعاملات بقوسين خطأ في صيغة بايثون 3.",
+   "topic": "البرامج الجزئية وتوابع lambda",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bpg601-exam-013",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-013-1.png",
+     "alt": "lambdaFun = lambda L: [elem+1 for elem in L]\nprint(lambdaFun([3, 4, 5]))"
+    }
+   ],
+   "choices": [
+    "[3, 4, 5, 1]",
+    "[4, 5, 6]",
+    "13",
+    "[3, 4, 5]"
+   ],
+   "answer": 1,
+   "why": "يعيد التابع قائمة جديدة فيها كل عنصر زائد واحد. إضافة 1 إلى آخر القائمة تحتاج إلى append، وجمع العناصر إلى sum.",
+   "topic": "البرامج الجزئية وتوابع lambda"
+  },
+  {
+   "id": "bpg601-exam-014",
+   "kind": "single",
+   "text": "ما نتيجة تنفيذ البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-014-1.png",
+     "alt": "def subprog1():\n    global x\n    x = 5\ndef subprog2():\n    global x\n    x = 10\nx = 2\nsubprog2()\nsubprog1()\nprint(\"the result is\" + x)"
+    }
+   ],
+   "choices": [
+    "the result is2",
+    "استثناء من النمط TypeError",
+    "the result is10",
+    "the result is5"
+   ],
+   "answer": 1,
+   "why": "تصبح قيمة x في النهاية 5 لأن subprog1 استدعي أخيرا، لكن العملية + لا تجمع سلسلة مع عدد صحيح. لو كتبنا ‎str(x)‎ لظهر ‎the result is5‎.",
+   "topic": "البرامج الجزئية وتوابع lambda",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bpg601-exam-015",
+   "kind": "single",
+   "text": "ما نتيجة تنفيذ البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-015-1.png",
+     "alt": "def Map(f, iList):\n    newList = []\n    for i in iList:\n        newList += [f(i)]\n    return newList\nprint(Map(lambda x: x**2, 1))"
+    }
+   ],
+   "choices": [
+    "استثناء من النمط TypeError",
+    "لا يظهر شيء",
+    "[1]",
+    "1"
+   ],
+   "answer": 0,
+   "why": "تحاول الحلقة أن تمر على العدد 1، والأعداد لا تمر عليها for. لو مررنا القائمة ‎[1]‎ لظهر ‎[1]‎.",
+   "topic": "البرامج الجزئية وتوابع lambda"
+  },
+  {
+   "id": "bpg601-exam-016",
+   "kind": "single",
+   "text": "ما الذي يوضع مكان النقاط ليكون الخرج ‎[0, 1, 8, 27, 64, 125]‎؟",
+   "images": [
+    {
+     "image": "images/bpg601-016-1.png",
+     "alt": "def Map(f, iList):\n    resultList = []\n    for element in iList:\n        resultList += [f(element)]\n    return resultList\ndef cubeX(x):\n    return x**3\niList = [0, 1, 2, 3, 4, 5]\nrList = ........\nprint(rList)"
+    }
+   ],
+   "choices": [
+    "Map(iList, cubeX)",
+    "cubeX(iList)",
+    "Map(cubeX(), iList)",
+    "Map(cubeX, iList)"
+   ],
+   "answer": 3,
+   "why": "يمرر التابع باسمه دون قوسين، فالقوسان يستدعيانه فورا ويولدان خطأ لغياب المعامل. والترتيب مهم: التابع أولا ثم القائمة. ولا يقبل بايثون رفع قائمة إلى قوة.",
+   "topic": "البرامج الجزئية وتوابع lambda"
+  },
+  {
+   "id": "bpg601-exam-017",
+   "kind": "single",
+   "text": "ما نتيجة تنفيذ البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-017-1.png",
+     "alt": "def addTo2(x):\n    return x + 2\nprint(addTo2(\"2\"))"
+    }
+   ],
+   "choices": [
+    "2",
+    "4",
+    "استثناء من النمط TypeError",
+    "22"
+   ],
+   "answer": 2,
+   "why": "القيمة ‎\"2\"‎ سلسلة والعدد 2 صحيح، ولا يحول بايثون أحدهما إلى الآخر عند الجمع. النتيجة 22 تحتاج إلى سلسلتين، والنتيجة 4 إلى عددين.",
+   "topic": "البرامج الجزئية وتوابع lambda"
+  },
+  {
+   "id": "bpg601-exam-018",
+   "kind": "single",
+   "text": "أدخل المستخدم 2 ثم 4 ثم 8. ما آخر سطر يطبعه البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-018-1.png",
+     "alt": "def ReadFloat(var):\n    while True:\n        try:\n            f = input(\"Enter %s: \" % var)\n            return float(f)\n        except ValueError:\n            print(\"Value Error\")\na = ReadFloat(\"a\")\nb = ReadFloat(\"b\")\nc = ReadFloat(\"c\")\nprint(\"{0}x2+{1}x+{2}=0\".format(a, b, c))"
+    }
+   ],
+   "choices": [
+    "لا يظهر شيء",
+    "2.0x2+4.0x+8.0=0",
+    "Value Error",
+    "Type Error"
+   ],
+   "answer": 1,
+   "why": "القيم الثلاث أعداد صحيحة الكتابة فلا يحدث استثناء، ويحولها float إلى ‎2.0‎ و‎4.0‎ و‎8.0‎ ثم توضع في أماكنها من القالب. يظهر ‎Value Error‎ فقط إذا أدخل نص لا يمثل عددا.",
+   "topic": "الاستثناءات"
+  },
+  {
+   "id": "bpg601-exam-019",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-019-1.png",
+     "alt": "list1 = [1, 1, 2, 7, 7, 7, 5, 5, 8, 3]\nlist2 = [x for x in list1 if x > 5]\nset1 = set(list2)\nprint(set1)"
+    }
+   ],
+   "choices": [
+    "{8, 7}",
+    "{7, 7, 7, 5, 5, 8}",
+    "{1, 1, 2, 7, 7, 7, 5, 5, 8, 3}",
+    "{7, 7, 7, 8}"
+   ],
+   "answer": 0,
+   "why": "يبقي الشرط ما هو أكبر من 5 تماما فتخرج القيمة 5، ثم تحذف المجموعة التكرار فيبقى 7 و8. ترتيب عناصر المجموعة عند الطباعة غير مهم.",
+   "topic": "أنماط المعطيات التجميعية"
+  },
+  {
+   "id": "bpg601-exam-020",
+   "kind": "single",
+   "text": "ما نتيجة تنفيذ البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-020-1.png",
+     "alt": "y = ['hani', 'siham', 5]\nprint(sorted(y))"
+    }
+   ],
+   "choices": [
+    "['5', 'hani', 'siham']",
+    "[5, 'hani', 'siham']",
+    "استثناء من النمط TypeError",
+    "['hani', 'siham', 5]"
+   ],
+   "answer": 2,
+   "why": "يقارن sorted العناصر بعضها ببعض، ولا توجد علاقة أصغر بين سلسلة وعدد. القائمة نفسها صحيحة وتقبل الخلط، لكن فرزها يحتاج إلى نمط واحد.",
+   "topic": "أنماط المعطيات التجميعية",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bpg601-exam-021",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-021-1.png",
+     "alt": "rlist = ['rayan', 'siham', 'bayan',\n         'sedra', 'joud']\ns = 'rayan' in rlist\nd = 'ahmad' in rlist\nprint(s or d)"
+    }
+   ],
+   "choices": [
+    "False",
+    "rayan",
+    "True False",
+    "True"
+   ],
+   "answer": 3,
+   "why": "تعطي in قيمة منطقية: s هي True وd هي False، ويكفي أحد الطرفين مع or. لا تعيد in العنصر نفسه، والطباعة لقيمة واحدة لا لقيمتين.",
+   "topic": "أنماط المعطيات التجميعية",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bpg601-exam-022",
+   "kind": "single",
+   "text": "ما التعليمة التي توضع مكان النقاط ليصبح الخرج ‎{'rayan': 'wow', 'siham': 'queen', 'joud': 'smart'}‎؟",
+   "images": [
+    {
+     "image": "images/bpg601-022-1.png",
+     "alt": "d = {'rayan': 'wow', 'siham': 'many',\n     'joud': 'smart'}\n........\nprint(d)"
+    }
+   ],
+   "choices": [
+    "d[1] = 'queen'",
+    "d['many'] = 'queen'",
+    "d['siham'] = 'queen'",
+    "d.append('queen')"
+   ],
+   "answer": 2,
+   "why": "يصل المفتاح siham إلى القيمة القديمة فيستبدلها الإسناد. أما استعمال مفتاح غير موجود، مثل many أو 1، فيضيف زوجا جديدا، ولا يملك القاموس الطريقة append.",
+   "topic": "أنماط المعطيات التجميعية",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bpg601-exam-023",
+   "kind": "single",
+   "text": "يعد البرنامج التالي مرات ورود كلمة Python في النص. ما الذي يوضع مكان النقاط ليكون الخرج 3؟",
+   "images": [
+    {
+     "image": "images/bpg601-023-1.png",
+     "alt": "text = \"\"\"I love Python very much,\nPython is a strong language, and Python\nis not related to snakes\"\"\"\ntextlist = text.split()\nsearchword = \"Python\"\ncounter = len([word for word in textlist\n               if word == ......])\nprint(counter)"
+    }
+   ],
+   "choices": [
+    "word",
+    "textlist",
+    "counter",
+    "searchword"
+   ],
+   "answer": 3,
+   "why": "يمر word على كلمات القائمة، ويبقى منها ما يساوي الكلمة المبحوث عنها searchword، وعددها 3. لو كتب word لصار الشرط صحيحاً دائماً فتعد كل الكلمات، وcounter لم يعرف بعد عند تنفيذ السطر.",
+   "topic": "السلاسل المحرفية"
+  },
+  {
+   "id": "bpg601-exam-024",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-024-1.png",
+     "alt": "values1 = [1, 2, 3, 4]\nvalues2 = [6, 2, 3]\nlist1 = [x for x in values2\n         if (lambda x: x in values1)(x)]\nprint(list1)"
+    }
+   ],
+   "choices": [
+    "[2, 3]",
+    "[1, 2, 3, 4]",
+    "[6, 2, 3]",
+    "[1, 2, 3, 4, 6, 2, 3]"
+   ],
+   "answer": 0,
+   "why": "يعرف تابع lambda ويستدعى في السطر نفسه على كل عنصر من values2، ويعيد True إن كان في values1. العدد 6 ليس فيها فيسقط، ويبقى 2 و3.",
+   "topic": "البرامج الجزئية وتوابع lambda"
+  },
+  {
+   "id": "bpg601-exam-025",
+   "kind": "single",
+   "text": "ماذا يطبع البرنامج التالي إذا كان الملف غير موجود؟",
+   "images": [
+    {
+     "image": "images/bpg601-025-1.png",
+     "alt": "try:\n    fr = open(r\"d:\\anyfilePath.txt\", \"r\")\n    result = fr.read()\n    print(result)\n    fr.close()\nexcept FileNotFoundError as e:\n    print(\"Exception 1\")\nexcept ZeroDivisionError:\n    print(\"Exception 2\")\nfinally:\n    print(\"End of program\")"
+    }
+   ],
+   "choices": [
+    "يطبع Exception 1 فقط",
+    "يطبع Exception 2 فقط",
+    "يطبع Exception 2 ثم End of program",
+    "يطبع Exception 1 ثم End of program",
+    "يطبع End of program فقط"
+   ],
+   "answer": 3,
+   "why": "يولد open الاستثناء FileNotFoundError فتلتقطه كتلته وتطبع Exception 1، ثم تنفذ كتلة finally في كل الأحوال وتطبع End of program. لا تتوقف التعليمة عند كتلة except.",
+   "topic": "الاستثناءات"
+  },
+  {
+   "id": "bpg601-exam-026",
+   "kind": "single",
+   "text": "لدينا ‎x = 456‎. أي تعليمة تطبع ‎The value is 000456‎؟",
+   "choices": [
+    "print(f'The value is {x:010d}')",
+    "print(f'The value is {x:06d}')",
+    "print(r'The value is {x:06d}')",
+    "print(r'The value is {x:010d}')"
+   ],
+   "answer": 1,
+   "why": "الحرف f قبل السلسلة يجعل ما بين القوسين تعبيراً يحسب، و06d تعني عدداً صحيحاً في 6 خانات تكمل بأصفار. الحرف r يعني سلسلة خاماً فيطبع القوسان كما هما، و010d تعطي 10 خانات.",
+   "topic": "السلاسل المحرفية"
+  },
+  {
+   "id": "bpg601-exam-027",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-027-1.png",
+     "alt": "list1 = [\"Ahmad\", \"Ali\", \"Samer\",\n         \"Zouhair\", 23, 56, 78, 1, 15]\nprint(all(len(x) < 4 for x in list1[:4]),\n      all(x < 4 for x in list1[4:]))"
+    }
+   ],
+   "choices": [
+    "True True",
+    "False True",
+    "True False",
+    "False False"
+   ],
+   "answer": 3,
+   "why": "يعيد all القيمة True إذا تحقق الشرط لكل العناصر. من الأسماء الأربعة Ali وحده أقصر من 4 محارف، ومن الأعداد 1 وحده أصغر من 4، فالنتيجتان False. لو كان التابع any لكانتا True.",
+   "topic": "أنماط المعطيات التجميعية"
+  },
+  {
+   "id": "bpg601-exam-028",
+   "kind": "single",
+   "text": "ماذا ينتج عن تنفيذ التعليمة التالية وحدها في برنامج بايثون جديد؟",
+   "images": [
+    {
+     "image": "images/bpg601-028-1.png",
+     "alt": "print(4 / 0 + x * 3)"
+    }
+   ],
+   "choices": [
+    "استثناء من النمط ZeroDivisionError",
+    "يطبع 4",
+    "استثناء من النمط NameError",
+    "يطبع 3"
+   ],
+   "answer": 0,
+   "why": "يحسب الطرف الأيسر من الجمع أولاً، فتقع القسمة على صفر قبل أن يصل بايثون إلى x غير المعرف. لو كانت القسمة صحيحة لظهر NameError عند قراءة x.",
+   "topic": "الاستثناءات"
+  },
+  {
+   "id": "bpg601-exam-029",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-029-1.png",
+     "alt": "lambdaFunc = lambda x, y: x + y\nprint(lambdaFunc(3, 4))"
+    }
+   ],
+   "choices": [
+    "3,4",
+    "7",
+    "(3, 4)",
+    "x,y"
+   ],
+   "answer": 1,
+   "why": "يأخذ التابع معاملين ويعيد مجموعهما، فالنتيجة 7. النقطتان في lambda تفصلان المعاملات عن التعبير الذي يعاد.",
+   "topic": "البرامج الجزئية وتوابع lambda"
+  },
+  {
+   "id": "bpg601-exam-030",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-030-1.png",
+     "alt": "lambdaFunc = lambda L: [[elem] for elem in L]\nprint(lambdaFunc([\"John\", \"Percy\", \"Sam\"]))"
+    }
+   ],
+   "choices": [
+    "['John', 'Percy', 'Sam']",
+    "['JohnPercySam']",
+    "[['John'], ['Percy'], ['Sam']]",
+    "استثناء من النمط TypeError"
+   ],
+   "answer": 2,
+   "why": "القوسان حول elem يضعان كل عنصر في قائمة خاصة به، فالناتج قائمة من ثلاث قوائم. دون القوسين الداخليين لكان الناتج نسخة من القائمة الأصلية.",
+   "topic": "البرامج الجزئية وتوابع lambda"
+  },
+  {
+   "id": "bpg601-exam-031",
+   "kind": "single",
+   "text": "ما الذي يوضع مكان النقاط ليكون الخرج ‎Jon has 90 books and 34 novel‎؟",
+   "images": [
+    {
+     "image": "images/bpg601-031-1.png",
+     "alt": "print(\"......\".format(34, 90))"
+    }
+   ],
+   "choices": [
+    "Jon has {0} books and {1} novel",
+    "Jon has {y} books and {x} novel",
+    "Jon has {} books and {} novel",
+    "Jon has {1} books and {0} novel"
+   ],
+   "answer": 3,
+   "why": "الرقم بين القوسين هو دليل المعامل في format: المعامل 0 هو 34 والمعامل 1 هو 90، فيجب أن يأتي 1 أولاً. القوسان الفارغان يأخذان المعاملات بترتيبها، والاسمان x وy غير ممررين فيولدان KeyError.",
+   "topic": "السلاسل المحرفية"
+  },
+  {
+   "id": "bpg601-exam-032",
+   "kind": "single",
+   "text": "ما خرج البرنامج التالي؟",
+   "images": [
+    {
+     "image": "images/bpg601-032-1.png",
+     "alt": "oneItem = {\"one Item\",}\nprint(type(oneItem))"
+    }
+   ],
+   "choices": [
+    "<class 'str'>",
+    "<class 'set'>",
+    "<class 'dict'>",
+    "<class 'tuple'>"
+   ],
+   "answer": 1,
+   "why": "القوسان المعقوفان حول قيمة دون مفتاح ينشئان مجموعة set، والفاصلة الأخيرة لا تغير شيئاً. القاموس يحتاج أزواجاً مفتاح وقيمة، والفاصلة تصنع tuple مع القوسين المدورين فقط.",
+   "topic": "أنماط المعطيات التجميعية"
+  },
+  {
+   "id": "bpg601-exam-033",
+   "kind": "single",
+   "text": "ما الطريقة الصحيحة لكتابة تعليق على سطر واحد في بايثون؟",
+   "choices": [
+    "\"This is a comment\"",
+    "// This is a comment",
+    "# This is a comment",
+    "/* This is a comment */"
+   ],
+   "answer": 2,
+   "why": "يبدأ التعليق في بايثون بالمحرف # حتى نهاية السطر. الشكلان الآخران بالخط المائل من ‎C#‎ وجافا ويولدان SyntaxError، والنص بين علامتي اقتباس سلسلة محرفية لا تعليق.",
+   "topic": "التعليمات الأساسية وأنماط المعطيات"
+  },
+  {
+   "id": "bpg601-exam-034",
+   "kind": "single",
+   "text": "ما الذي يوضع مكان الخط ليكون الخرج ‎{1: 4, 2: 5, 3: 6, 4: 7}‎؟",
+   "images": [
+    {
+     "image": "images/bpg601-034-1.png",
+     "alt": "list1 = [1, 2, 3, 4]\nlist2 = [4, 5, 6, 7]\nlist3 = [(x, list2[list1.______(x)])\n         for x in list1]\nprint(dict(list3))"
+    }
+   ],
+   "choices": [
+    "add",
+    "remove",
+    "index",
+    "position"
+   ],
+   "answer": 2,
+   "why": "يعيد index موضع x في list1، فيؤخذ العنصر المقابل من list2 وتصنع الأزواج قاموساً. القائمة لا تملك add ولا position، وremove يحذف العنصر ويعيد None فلا يصلح دليلاً.",
+   "topic": "الجداول والقوائم"
+  },
+  {
+   "id": "bpg601-t001",
+   "kind": "single",
+   "text": "صح أم خطأ: كل الاستثناءات في بايثون مشتقة من الصف Exception.",
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "fixedOrder": true,
+   "why": "الصف الأب لكل الاستثناءات هو BaseException. يشتق منه Exception، وتشتق منه مباشرة استثناءات أخرى مثل KeyboardInterrupt وSystemExit.",
+   "source": "دورة S25",
+   "topic": "الاستثناءات"
+  },
+  {
+   "id": "bpg601-h-s1_1",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s1_1-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s1_1-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s1_1-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s1_1-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s1_1-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة S25",
+   "topic": "تمارين العملي – S25"
+  },
+  {
+   "id": "bpg601-h-s1_2",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s1_2-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s1_2-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s1_2-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s1_2-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s1_2-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة S25",
+   "topic": "تمارين العملي – S25"
+  },
+  {
+   "id": "bpg601-h-s1_3",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s1_3-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s1_3-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s1_3-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s1_3-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s1_3-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة S25",
+   "topic": "تمارين العملي – S25"
+  },
+  {
+   "id": "bpg601-h-s1_4",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s1_4-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s1_4-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s1_4-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s1_4-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s1_4-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة S25",
+   "topic": "تمارين العملي – S25"
+  },
+  {
+   "id": "bpg601-h-s1_6",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s1_6-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s1_6-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s1_6-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s1_6-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s1_6-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة S25",
+   "topic": "تمارين العملي – S25"
+  },
+  {
+   "id": "bpg601-h-s1_7",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s1_7-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s1_7-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s1_7-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s1_7-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s1_7-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة S25",
+   "topic": "تمارين العملي – S25"
+  },
+  {
+   "id": "bpg601-h-s1_8",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s1_8-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s1_8-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s1_8-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s1_8-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s1_8-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة S25",
+   "topic": "تمارين العملي – S25"
+  },
+  {
+   "id": "bpg601-h-s1_9",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s1_9-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s1_9-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s1_9-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s1_9-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s1_9-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 1,
+   "source": "دورة S25",
+   "topic": "تمارين العملي – S25"
+  },
+  {
+   "id": "bpg601-h-s1_10",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s1_10-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s1_10-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s1_10-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s1_10-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s1_10-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 1,
+   "source": "دورة S25",
+   "topic": "تمارين العملي – S25"
+  },
+  {
+   "id": "bpg601-h-s1_11",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s1_11-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s1_11-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s1_11-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s1_11-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s1_11-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 1,
+   "source": "دورة S25",
+   "topic": "تمارين العملي – S25"
+  },
+  {
+   "id": "bpg601-h-s1_12",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s1_12-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s1_12-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s1_12-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s1_12-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s1_12-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة S25",
+   "topic": "تمارين العملي – S25"
+  },
+  {
+   "id": "bpg601-h-s1_13",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s1_13-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s1_13-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s1_13-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s1_13-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s1_13-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة S25",
+   "topic": "تمارين العملي – S25"
+  },
+  {
+   "id": "bpg601-h-s2_2",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s2_2-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة S25",
+   "topic": "تمارين النظري – S25",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s2_4",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s2_4-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة S25",
+   "topic": "تمارين النظري – S25",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s2_5",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s2_5-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة S25",
+   "topic": "تمارين النظري – S25",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s2_6",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s2_6-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة S25",
+   "topic": "تمارين النظري – S25",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s2_7",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s2_7-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة S25",
+   "topic": "تمارين النظري – S25",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s2_8",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s2_8-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة S25",
+   "topic": "تمارين النظري – S25",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s2_9",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s2_9-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة S25",
+   "topic": "تمارين النظري – S25",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s2_10",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s2_10-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة S25",
+   "topic": "تمارين النظري – S25",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s2_11",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s2_11-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة S25",
+   "topic": "تمارين النظري – S25",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s2_12",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s2_12-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة S25",
+   "topic": "تمارين النظري – S25",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s2_13",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s2_13-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة S25",
+   "topic": "تمارين النظري – S25",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s2_14",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s2_14-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة S25",
+   "topic": "تمارين النظري – S25",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s3_2",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_2-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_2-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_2-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_2-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_2-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 1,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_3",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_3-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_3-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_3-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_3-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_3-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_4",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_4-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_4-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_4-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_4-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_4-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_5",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_5-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_5-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_5-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_5-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_5-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_6",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_6-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_6-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_6-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_6-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_6-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 1,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_7",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_7-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_7-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_7-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_7-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_7-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_8",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_8-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_8-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_8-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_8-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_8-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 1,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_9",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_9-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_9-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_9-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_9-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_9-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_10",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_10-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_10-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_10-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_10-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_10-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 1,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_12",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_12-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_12-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_12-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_12-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_12-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_13",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_13-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_13-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_13-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_13-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_13-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_14",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_14-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_14-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_14-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_14-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_14-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_15",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_15-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_15-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_15-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_15-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_15-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_17",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_17-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_17-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_17-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_17-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_17-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_18",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_18-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_18-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_18-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_18-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_18-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_19",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_19-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_19-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_19-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_19-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_19-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_20",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_20-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_20-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_20-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_20-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_20-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_21",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_21-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_21-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_21-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_21-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_21-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_23",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_23-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_23-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_23-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_23-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_23-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s3_24",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s3_24-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s3_24-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s3_24-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s3_24-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s3_24-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة F24",
+   "topic": "تمارين العملي – F24"
+  },
+  {
+   "id": "bpg601-h-s4_1",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s4_1-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة F24",
+   "topic": "تمارين النظري – F24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s4_2",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s4_2-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة F24",
+   "topic": "تمارين النظري – F24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s4_3",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s4_3-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة F24",
+   "topic": "تمارين النظري – F24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s4_8",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s4_8-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة F24",
+   "topic": "تمارين النظري – F24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s4_9",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s4_9-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة F24",
+   "topic": "تمارين النظري – F24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s4_11",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s4_11-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة F24",
+   "topic": "تمارين النظري – F24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s4_14",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s4_14-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة F24",
+   "topic": "تمارين النظري – F24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s4_15",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s4_15-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة F24",
+   "topic": "تمارين النظري – F24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s5_1",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s5_1-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s5_1-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s5_1-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s5_1-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s5_1-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 1,
+   "source": "دورة S24",
+   "topic": "تمارين العملي – S24"
+  },
+  {
+   "id": "bpg601-h-s5_2",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s5_2-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s5_2-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s5_2-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s5_2-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s5_2-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة S24",
+   "topic": "تمارين العملي – S24"
+  },
+  {
+   "id": "bpg601-h-s5_3",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s5_3-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s5_3-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s5_3-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s5_3-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s5_3-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة S24",
+   "topic": "تمارين العملي – S24"
+  },
+  {
+   "id": "bpg601-h-s5_4",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s5_4-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s5_4-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s5_4-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s5_4-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s5_4-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة S24",
+   "topic": "تمارين العملي – S24"
+  },
+  {
+   "id": "bpg601-h-s5_5",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s5_5-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s5_5-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s5_5-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s5_5-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s5_5-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة S24",
+   "topic": "تمارين العملي – S24"
+  },
+  {
+   "id": "bpg601-h-s5_6",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s5_6-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s5_6-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s5_6-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s5_6-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s5_6-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة S24",
+   "topic": "تمارين العملي – S24"
+  },
+  {
+   "id": "bpg601-h-s5_7",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s5_7-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s5_7-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s5_7-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s5_7-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s5_7-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة S24",
+   "topic": "تمارين العملي – S24"
+  },
+  {
+   "id": "bpg601-h-s5_9",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s5_9-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s5_9-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s5_9-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s5_9-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s5_9-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة S24",
+   "topic": "تمارين العملي – S24"
+  },
+  {
+   "id": "bpg601-h-s5_10",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s5_10-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s5_10-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s5_10-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s5_10-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s5_10-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة S24",
+   "topic": "تمارين العملي – S24"
+  },
+  {
+   "id": "bpg601-h-s6_1",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s6_1-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة S24",
+   "topic": "تمارين النظري – S24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s6_5",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s6_5-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة S24",
+   "topic": "تمارين النظري – S24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s6_7",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s6_7-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة S24",
+   "topic": "تمارين النظري – S24",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s9_3",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s9_3-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s9_3-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s9_3-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s9_3-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s9_3-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة S23",
+   "topic": "تمارين العملي – S23"
+  },
+  {
+   "id": "bpg601-h-s9_5",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s9_5-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s9_5-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s9_5-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s9_5-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s9_5-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة S23",
+   "topic": "تمارين العملي – S23"
+  },
+  {
+   "id": "bpg601-h-s9_8",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s9_8-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s9_8-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s9_8-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s9_8-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s9_8-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 1,
+   "source": "دورة S23",
+   "topic": "تمارين العملي – S23"
+  },
+  {
+   "id": "bpg601-h-s9_9",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s9_9-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s9_9-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s9_9-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s9_9-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s9_9-D.png",
+     "alt": "الخيار D"
+    },
+    {
+     "image": "images/bpg601-h-s9_9-E.png",
+     "alt": "الخيار E"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة S23",
+   "topic": "تمارين العملي – S23"
+  },
+  {
+   "id": "bpg601-h-s9_11",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s9_11-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s9_11-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s9_11-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s9_11-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s9_11-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة S23",
+   "topic": "تمارين العملي – S23"
+  },
+  {
+   "id": "bpg601-h-s9_12",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s9_12-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s9_12-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s9_12-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s9_12-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s9_12-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة S23",
+   "topic": "تمارين العملي – S23"
+  },
+  {
+   "id": "bpg601-h-s10_6",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s10_6-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة S23",
+   "topic": "تمارين النظري – S23",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s10_7",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s10_7-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة S23",
+   "topic": "تمارين النظري – S23",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s10_8",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s10_8-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة S23",
+   "topic": "تمارين النظري – S23",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s10_10",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s10_10-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة S23",
+   "topic": "تمارين النظري – S23",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s10_11",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s10_11-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 1,
+   "source": "دورة S23",
+   "topic": "تمارين النظري – S23",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s10_12",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s10_12-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": 0,
+   "source": "دورة S23",
+   "topic": "تمارين النظري – S23",
+   "fixedOrder": true
+  },
+  {
+   "id": "bpg601-h-s11_4",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_4-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_4-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_4-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_4-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_4-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_5",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_5-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_5-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_5-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_5-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_5-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_6",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_6-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_6-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_6-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_6-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_6-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 1,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_7",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_7-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_7-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_7-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_7-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_7-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_8",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_8-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_8-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_8-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_8-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_8-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_10",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_10-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_10-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_10-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_10-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_10-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_11",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_11-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_11-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_11-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_11-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_11-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_12",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_12-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_12-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_12-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_12-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_12-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_13",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_13-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_13-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_13-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_13-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_13-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_14",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_14-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_14-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_14-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_14-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_14-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_16",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_16-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_16-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_16-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_16-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_16-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_18",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_18-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_18-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_18-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_18-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_18-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_19",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_19-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_19-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_19-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_19-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_19-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_20",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_20-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "NameError استثناء من النوع",
+    "ZeroDivisionError استثناء من النوع",
+    "لايعطي استثناء ولايقبل التنفيذ أصلاً",
+    "ValueError استثناء من النوع"
+   ],
+   "answer": 3,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  },
+  {
+   "id": "bpg601-h-s11_21",
+   "kind": "single",
+   "text": {
+    "image": "images/bpg601-h-s11_21-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bpg601-h-s11_21-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bpg601-h-s11_21-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bpg601-h-s11_21-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bpg601-h-s11_21-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 2,
+   "source": "دورة F22",
+   "topic": "تمارين إضافية – F22"
+  }
+ ]
+}

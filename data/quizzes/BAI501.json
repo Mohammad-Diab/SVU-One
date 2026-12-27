@@ -396,7 +396,7 @@
    "images": [
     {
      "image": "images/bai501-027-1.png",
-     "alt": "P ∨ Q ∨ R ∨ S  و  ¬P ∨ Q ∨ W"
+     "alt": "P ∨ Q ∨ R ∨ S  و  ‎¬P ∨ Q ∨ W‎"
     }
    ],
    "choices": [
@@ -1145,7 +1145,7 @@
    "images": [
     {
      "image": "images/bai501-074-1.png",
-     "alt": "P(f(y),A) ∨ Q(B,C)  و  ¬P(x,A) ∨ R(x,C) ∨ S(A,B)"
+     "alt": "P(f(y),A) ∨ Q(B,C)  و  ‎¬P(x,A) ∨ R(x,C) ∨ S(A,B)‎"
     }
    ],
    "choices": [
@@ -2269,7 +2269,7 @@
    "images": [
     {
      "image": "images/bai501-145-1.png",
-     "alt": "الحالة: 3 2 1 ثم 4 5 6 ثم 7 8 فراغ. الهدف: 1 2 3 ثم 4 5 6 ثم 7 8 فراغ"
+     "alt": "الحالة: ‎3 2 1‎ ثم ‎4 5 6‎ ثم ‎7 8‎ فراغ. الهدف: ‎1 2 3‎ ثم ‎4 5 6‎ ثم ‎7 8‎ فراغ"
     }
    ],
    "choices": [
@@ -2289,7 +2289,7 @@
    "images": [
     {
      "image": "images/bai501-146-1.png",
-     "alt": "الحالة: 2 8 1 ثم 4 5 6 ثم 7 3 فراغ. الهدف: 1 2 3 ثم 4 5 6 ثم 7 8 فراغ"
+     "alt": "الحالة: ‎2 8 1‎ ثم ‎4 5 6‎ ثم ‎7 3‎ فراغ. الهدف: ‎1 2 3‎ ثم ‎4 5 6‎ ثم ‎7 8‎ فراغ"
     }
    ],
    "choices": [
@@ -2511,7 +2511,7 @@
     "720"
    ],
    "answer": 0,
-   "why": "عدد المدن كلها 6 وعدد المسارات ‎(n − 1)! = 5! = 120‎. القيمة 720 هي 6! وتعد المدينة الأولى متغيرة.",
+   "why": "عدد المدن كلها 6 وعدد المسارات ‎(n − 1)! = 5! = 120‎. القيمة 720 هي ‎6!‎ وتعد المدينة الأولى متغيرة.",
    "topic": "خوارزميات البحث الذكية"
   },
   {
@@ -3202,6 +3202,1168 @@
    ],
    "why": "يتناوب اللاعبان على المستويات. وقد تنتهي اللعبة في فرع قبل غيره، فتختلف أعماق الأوراق.",
    "topic": "خوارزميات الألعاب"
+  },
+  {
+   "id": "bai501-h-ch1_2",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch1_2-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch1_2-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch1_2-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch1_2-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch1_2-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "topic": "CH1"
+  },
+  {
+   "id": "bai501-h-ch1_5",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch1_5-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch1_5-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch1_5-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch1_5-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch1_5-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 1,
+   "topic": "CH1"
+  },
+  {
+   "id": "bai501-h-ch1_7",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch1_7-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch1_7-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch1_7-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch1_7-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch1_7-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "topic": "CH1"
+  },
+  {
+   "id": "bai501-h-ch1_11",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch1_11-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch1_11-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch1_11-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch1_11-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch1_11-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "topic": "CH1"
+  },
+  {
+   "id": "bai501-h-ch1_12",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch1_12-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "topic": "CH1"
+  },
+  {
+   "id": "bai501-h-ch1_13",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch1_13-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "topic": "CH1"
+  },
+  {
+   "id": "bai501-h-ch1_14",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch1_14-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "النمذجة صحيحة",
+    "النمذجة خاطئة",
+    "تتعلق النمذجة بقيم المتغيرات",
+    "لايمكن نمذجة هذه العبارة"
+   ],
+   "answer": 1,
+   "topic": "CH1"
+  },
+  {
+   "id": "bai501-h-ch1_15",
+   "kind": "single",
+   "text": "حدد الصيغة الصالحة (Valid) فيما يلي:",
+   "choices": [
+    {
+     "image": "images/bai501-h-ch1_15-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch1_15-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch1_15-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch1_15-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "topic": "CH1",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch1_17",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch1_17-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "مرة واحدة",
+    "مرتان",
+    "3 مرات",
+    "4 مرات"
+   ],
+   "answer": 2,
+   "topic": "CH1"
+  },
+  {
+   "id": "bai501-h-ch1_18",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch1_18-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch1_18-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch1_18-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch1_18-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch1_18-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "topic": "CH1"
+  },
+  {
+   "id": "bai501-h-ch1_19",
+   "kind": "single",
+   "text": "أي مما يلي هو نمذجة للحقيقة التالية: John has exactly one brother",
+   "choices": [
+    {
+     "image": "images/bai501-h-ch1_19-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch1_19-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch1_19-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch1_19-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "image": "images/bai501-h-ch1_19-why.png",
+    "alt": "ملاحظة من الملف"
+   },
+   "topic": "CH1",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch1_20",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch1_20-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch1_20-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch1_20-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch1_20-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch1_20-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "topic": "CH1"
+  },
+  {
+   "id": "bai501-h-ch1_21",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch1_21-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch1_21-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch1_21-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch1_21-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch1_21-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "topic": "CH1"
+  },
+  {
+   "id": "bai501-h-ch1_22",
+   "kind": "single",
+   "text": "ليكن لدينا المعارف التالية If it is raining, then the temperature is above freezing, and if it is above freezing in some place and the other place is warmer, then it is also above freezing there. It is raining in Moscow. The weather in London is warmer than in Moscow. It is warmer in Rome than in London. يمكن من هذه القواعد برهان:",
+   "choices": [
+    {
+     "image": "images/bai501-h-ch1_22-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch1_22-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch1_22-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch1_22-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "topic": "CH1"
+  },
+  {
+   "id": "bai501-h-ch2_1",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch2_1-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "الفقرتان في (1) قابلتان للتوحيد",
+    "الفقرات الثلاث في (2) قابلة للتوحيد",
+    "الفقرتان في (3) قابلتان للتوحيد",
+    "الفقرتان في (4) قابلتان للتوحيد"
+   ],
+   "answer": 1,
+   "topic": "CH2"
+  },
+  {
+   "id": "bai501-h-ch2_3",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch2_3-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "صح",
+    "خطأ",
+    "بعض الأحيان",
+    "حسب قيمة ثوابت سكوليم"
+   ],
+   "answer": 0,
+   "topic": "CH2"
+  },
+  {
+   "id": "bai501-h-ch2_11",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch2_11-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "topic": "CH2"
+  },
+  {
+   "id": "bai501-h-ch2_16",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch2_16-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "A, B, C and D",
+    "A and B only",
+    "A, B and C only",
+    "A, B and D only"
+   ],
+   "answer": 0,
+   "topic": "CH2",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch2_19",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch2_19-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "topic": "CH2"
+  },
+  {
+   "id": "bai501-h-ch2_21",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch2_21-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch2_21-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch2_21-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch2_21-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch2_21-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "topic": "CH2"
+  },
+  {
+   "id": "bai501-h-ch2_22",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch2_22-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "للصيغتين نفس الشكل النظامي",
+    "الشكل النظامي للصيغة الأولى هو نفي الشكل النظامي للصيغة الثانية",
+    "الشكل النظامي للصيغة الثانية هو نفي الشكل النظامي للصيغة الأولى",
+    "لايوجد أي علاقة بين الشكل النظامي للصيغة الأولى والشكل للصيغة الثانية"
+   ],
+   "answer": 0,
+   "topic": "CH2",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch2_24",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch2_24-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch2_24-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch2_24-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch2_24-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch2_24-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "topic": "CH2",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch2_25",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch2_25-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch2_25-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch2_25-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch2_25-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch2_25-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "topic": "CH2"
+  },
+  {
+   "id": "bai501-h-ch3_2",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch3_2-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "0.33",
+    "0.66",
+    "0",
+    "ولاخيار مما سبق"
+   ],
+   "answer": 3,
+   "topic": "CH3",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch3_3",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch3_3-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch3_3-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch3_3-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch3_3-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch3_3-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "topic": "CH3"
+  },
+  {
+   "id": "bai501-h-ch3_5",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch3_5-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch3_5-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch3_5-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch3_5-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch3_5-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "topic": "CH3"
+  },
+  {
+   "id": "bai501-h-ch4_1a",
+   "kind": "single",
+   "text": "سؤال 1 – الفقرة 1:\nماذا سيكون الناتج باعتماد خوارزمية العمق أولاً؟",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_1a-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "A,B,D,C,E",
+    "A,B,E",
+    "A,C,E",
+    "غير ذلك"
+   ],
+   "answer": 0,
+   "topic": "CH4",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch4_1b",
+   "kind": "single",
+   "text": "سؤال 1 – الفقرة 2:\nماذا سيكون الناتج باعتماد خوارزمية العرض أولاً؟",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_1b-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "A,B, D,C,E",
+    "A,B,E",
+    "A,C,E",
+    "غير ذلك"
+   ],
+   "answer": 1,
+   "topic": "CH4",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch4_1c",
+   "kind": "single",
+   "text": "سؤال 1 – الفقرة 3:\nماذا سيكون الناتج باعتماد خوارزمية الكلفة المنتظمة؟",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_1c-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "A,B, D,C,E",
+    "A,B,E",
+    "A,C,E",
+    "غير ذلك"
+   ],
+   "answer": 2,
+   "topic": "CH4",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch4_1d",
+   "kind": "single",
+   "text": "سؤال 1 – الفقرة 4:\nماذا سيكون الناتج باعتماد خوارزمية تسلق الكتلة؟",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_1d-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "A,B,C,D,E",
+    "A,B,E",
+    "A,C,E",
+    "غير ذلك"
+   ],
+   "answer": 1,
+   "topic": "CH4",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch4_1e",
+   "kind": "single",
+   "text": "سؤال 1 – الفقرة 5:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_1e-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    },
+    {
+     "image": "images/bai501-h-ch4_1e-2.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "A,B,C,D,E",
+    "A,B,E",
+    "A,C,E",
+    "غير ذلك"
+   ],
+   "answer": 2,
+   "topic": "CH4",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch4_2a",
+   "kind": "single",
+   "text": "سؤال 2 – الفقرة 1:\nتعطى خوارزمية البحث من النمط العمق أولاً Depth-First Search:",
+   "choices": [
+    "حل أمثلي دائماً فقط في مسألة البائع الجوال",
+    "حل أمثلي دائماً فقط في مسائل الألعاب بلاعب واحد (مثل ‎8-puzzle‎)",
+    "حل أمثلي دائماً فقط في جميع مسائل البحث",
+    "ولا خيار من الخيارات الثلاثة السابقة"
+   ],
+   "answer": 3,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch4_2b",
+   "kind": "single",
+   "text": "سؤال 2 – الفقرة 2:\nتعطى خوارزمية البحث من النمط العرض أولاً Breadth-First Search:",
+   "choices": [
+    "حل أمثلي دائماً فقط في مسألة البائع الجوال",
+    "حل أمثلي دائماً فقط في مسائل الألعاب بلاعب واحد (مثل ‎8-puzzle‎)",
+    "حل أمثلي دائماً فقط في جميع مسائل البحث",
+    "ولا خيار من الخيارات الثلاثة السابقة"
+   ],
+   "answer": 1,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch4_2c",
+   "kind": "single",
+   "text": "سؤال 2 – الفقرة 3:\nتعطى خوارزمية البحث من النمط البحث المنتظم Uniform Search:",
+   "choices": [
+    "حل أمثلي دائماً فقط في مسألة البائع الجوال",
+    "حل أمثلي دائماً فقط في مسائل الألعاب بلاعب واحد (مثل ‎8-puzzle‎)",
+    "حل أمثلي دائماً فقط في جميع مسائل البحث",
+    "ولا خيار من الخيارات الثلاثة السابقة"
+   ],
+   "answer": 2,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch4_3",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch4_3-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "5",
+    "7",
+    "13",
+    "غير ذلك"
+   ],
+   "answer": 1,
+   "topic": "CH4",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch4_4a",
+   "kind": "single",
+   "text": "سؤال 4 – الفقرة 1:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_4a-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    },
+    {
+     "image": "images/bai501-h-ch4_4a-2.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "7",
+    "6",
+    "5",
+    "ولاخيار مما سبق"
+   ],
+   "answer": 0,
+   "topic": "CH4",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch4_5a",
+   "kind": "single",
+   "text": "سؤال 5 – الفقرة 1:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_5a-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    },
+    {
+     "image": "images/bai501-h-ch4_5a-2.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "ABE",
+    "ABCE",
+    "ACE",
+    "ولا خيار من الخيارات الثلاثة السابقة"
+   ],
+   "answer": 0,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch4_5b",
+   "kind": "single",
+   "text": "سؤال 5 – الفقرة 2:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_5b-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    },
+    {
+     "image": "images/bai501-h-ch4_5b-2.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "ABE",
+    "ABCE",
+    "ACE",
+    "ولا خيار من الخيارات الثلاثة السابقة"
+   ],
+   "answer": 3,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch4_6a",
+   "kind": "single",
+   "text": "سؤال 6 – الفقرة 1:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_6a-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    },
+    {
+     "image": "images/bai501-h-ch4_6a-2.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "ADBECA",
+    "ADEBCA",
+    "ADCEBA",
+    "ADECBA"
+   ],
+   "answer": 2,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch4_6b",
+   "kind": "single",
+   "text": "سؤال 6 – الفقرة 2:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_6b-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    },
+    {
+     "image": "images/bai501-h-ch4_6b-2.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "ADBECA",
+    "ADEBCA",
+    "ADCEBA",
+    "ADECBA"
+   ],
+   "answer": 0,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch4_6c",
+   "kind": "single",
+   "text": "سؤال 6 – الفقرة 3:\nتكون كلفة الحل الأمثل للمسألة:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_6c-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "34",
+    "36",
+    "38",
+    "40"
+   ],
+   "answer": 1,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch4_6d",
+   "kind": "single",
+   "text": "سؤال 6 – الفقرة 4:\nيوجد للمسألة بنفس الكلفة:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_6d-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "حل وحيد أمثل",
+    "حلين أمثلين",
+    "ثلاثة حلول أمثلية",
+    "أربعة حلول أمثلية"
+   ],
+   "answer": 1,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch4_8a",
+   "kind": "single",
+   "text": "سؤال 8 – الفقرة 1:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_8a-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    },
+    {
+     "image": "images/bai501-h-ch4_8a-2.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "9",
+    "10",
+    "11",
+    "ولا خيار من الخيارات السابقة"
+   ],
+   "answer": 0,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch4_8c",
+   "kind": "single",
+   "text": "سؤال 8 – الفقرة 3:\nيكون عدد الحلول الأمثلية للمسألة السابقة",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_8c-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "2",
+    "1",
+    "3",
+    "ولا خيار من الخيارات السابقة"
+   ],
+   "answer": 0,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch4_9",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch4_9-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch4_9-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch4_9-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch4_9-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch4_9-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 3,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch4_11",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch4_11-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "لا تعيد جميع التجريبيات نفس الحل",
+    "تعيد جميع التجريبيات الحل التالي: S,B,C,G",
+    "تعيد جميع التجريبيات الحل التالي: S,B,D,G",
+    "تعيد جميع التجريبيات الحل التالي: S,A,G"
+   ],
+   "answer": 0,
+   "topic": "CH4",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch4_12",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch4_12-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "S,A,D,B,D,G",
+    "S,B,D,G",
+    "S,A,C,D,G",
+    "غير ذلك"
+   ],
+   "answer": 0,
+   "topic": "CH4",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch4_13",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch4_13-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch4_13-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch4_13-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch4_13-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch4_13-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 0,
+   "topic": "CH4"
+  },
+  {
+   "id": "bai501-h-ch5_1",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch5_1-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    {
+     "image": "images/bai501-h-ch5_1-A.png",
+     "alt": "الخيار A"
+    },
+    {
+     "image": "images/bai501-h-ch5_1-B.png",
+     "alt": "الخيار B"
+    },
+    {
+     "image": "images/bai501-h-ch5_1-C.png",
+     "alt": "الخيار C"
+    },
+    {
+     "image": "images/bai501-h-ch5_1-D.png",
+     "alt": "الخيار D"
+    }
+   ],
+   "answer": 1,
+   "topic": "CH5"
+  },
+  {
+   "id": "bai501-h-ch5_3",
+   "kind": "single",
+   "text": "لتكن الشجرة اللعب التالية والمطلوب إيجاد قيم الأوراق كي نستطيع تحقيق القطعين الظاهرين:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch5_3-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "نضع قيم متساوي في جميع الأوراق",
+    "نضع قيم بترتيب تنازلي لعقد Max وبترتيب تصاعدي لعقد Min",
+    "نضع قيم بترتيب تنازلي لعقد Min وبترتيب تصاعدي لعقد Max",
+    "ولا خيار من الخيارات الثلاث السابقة"
+   ],
+   "answer": 3,
+   "topic": "CH5"
+  },
+  {
+   "id": "bai501-h-ch5_5",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch5_5-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "يأخذ قرص من برج يحوي قرص",
+    "يأخذ قرص من البرج الذي يحوي قرصين",
+    "يأخذ قرصين من البرج الذي يحوي قرصين",
+    "ولا خيار مما سبق"
+   ],
+   "answer": 1,
+   "topic": "CH5",
+   "fixedOrder": true
+  },
+  {
+   "id": "bai501-h-ch5_6a",
+   "kind": "single",
+   "text": "سؤال 6 – الفقرة 1:\nتنفذ الخوارزمية ألفا-بيتا:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch5_6a-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "قطع واحد من النوع ألفا وقطعتين من النوع بتا",
+    "قطعين من النوع ألفا وقطعتين من النوع بتا",
+    "قطعين من النوع ألفا وقطع من النوع بتا",
+    "ولا جواب صحيح"
+   ],
+   "answer": 2,
+   "topic": "CH5"
+  },
+  {
+   "id": "bai501-h-ch5_6b",
+   "kind": "single",
+   "text": "سؤال 6 – الفقرة 2:\nما عدد الأوراق التي لن نحتاج لمعرفة قيمها عند تطبيق ألفا - بيتا؟",
+   "images": [
+    {
+     "image": "images/bai501-h-ch5_6b-1.png",
+     "alt": "صورة مرافقة للسؤال"
+    }
+   ],
+   "choices": [
+    "7",
+    "6",
+    "8",
+    "ولا جواب صحيح"
+   ],
+   "answer": 0,
+   "topic": "CH5"
+  },
+  {
+   "id": "bai501-h-ch5_7",
+   "kind": "single",
+   "text": {
+    "image": "images/bai501-h-ch5_7-1.png",
+    "alt": "صورة السؤال"
+   },
+   "choices": [
+    "12",
+    "14",
+    "7",
+    "غير ذلك"
+   ],
+   "answer": 1,
+   "topic": "CH5",
+   "fixedOrder": true
   }
  ]
 }

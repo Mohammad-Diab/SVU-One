@@ -1,0 +1,374 @@
+{
+ "rules": 1,
+ "course": "BWP501",
+ "title": "أسئلة من دورات سابقة",
+ "credits": [],
+ "questions": [
+  {
+   "id": "bwp501-exam-001",
+   "kind": "single",
+   "text": "ماذا تظهر الشيفرة التالية؟",
+   "images": [
+    {
+     "image": "images/bwp501-001-1.png",
+     "alt": "$array1 = array(1, 2, 3);\n$array2 = array(1, 2, 4);\n$array3 = array_merge($array1, $array2);\nprint_r($array3);"
+    }
+   ],
+   "choices": [
+    "Array ( [0] => 1 [1] => 2 [2] => 3 )",
+    "Array ( [0] => 1 [1] => 2 [2] => 3 [3] => 4 )",
+    "Error",
+    "Array ( [0] => 1 [1] => 2 [2] => 3 [3] => 1 [4] => 2 [5] => 4 )"
+   ],
+   "answer": 3,
+   "why": "تضع ‎array_merge‎ عناصر المصفوفة الثانية بعد الأولى وتعيد ترقيم المفاتيح العددية، ولا تحذف المكرر. حذف المكرر عمل ‎array_unique‎، والإبقاء على مفاتيح الأولى وحدها عمل المعامل +.",
+   "topic": "المصفوفات والدوال الجاهزة",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bwp501-exam-002",
+   "kind": "single",
+   "text": "ماذا تظهر الشيفرة التالية؟",
+   "images": [
+    {
+     "image": "images/bwp501-002-1.png",
+     "alt": "abstract class Car {\n  public $name;\n  public function __construct($name) {\n    $this->name = $name;\n  }\n  abstract public function intro();\n}\nclass Audi extends Car {\n  public function intro() { echo \"Audi \"; }\n}\n$audi = new Audi(\"Audi\");\necho $audi->intro();"
+    }
+   ],
+   "choices": [
+    "False",
+    "Audi",
+    "0",
+    "Error"
+   ],
+   "answer": 1,
+   "why": "الصف Audi كتب كود الطريقة المجردة intro فيجوز إنشاء غرض منه، وتطبع الطريقة كلمة Audi. لا تعيد intro قيمة، فلا تضيف echo الخارجية شيئا. الخطأ يحدث لو أنشئ غرض من الصف Car نفسه.",
+   "topic": "الصفوف والأغراض",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bwp501-exam-003",
+   "kind": "single",
+   "text": "أي كلمة مما يلي غريبة عن المجموعة في الصفوف والأغراض بلغة PHP؟",
+   "choices": [
+    "hidden",
+    "protected",
+    "public",
+    "private"
+   ],
+   "answer": 0,
+   "why": "مستويات الوصول إلى عناصر الصف ثلاثة: عام ومحمي وخاص. أما hidden فقيمة للواصفة type في حقول النماذج ولا علاقة لها بالصفوف.",
+   "topic": "الصفوف والأغراض",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bwp501-exam-004",
+   "kind": "single",
+   "text": "أي رمز مما يلي غريب عن المجموعة في الصفوف والأغراض بلغة PHP؟",
+   "choices": [
+    "static",
+    "->",
+    "=>",
+    "::"
+   ],
+   "answer": 2,
+   "why": "يصل ‎->‎ إلى عناصر الغرض، و:: إلى العناصر الساكنة والثوابت، وstatic تعرفها. أما ‎=>‎ فيربط المفتاح بالقيمة في المصفوفات، وشكله القريب من ‎->‎ سبب الخلط.",
+   "topic": "الصفوف والأغراض",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bwp501-exam-005",
+   "kind": "single",
+   "text": "أي تعليمة تنقل المستخدم إلى صفحة المنتجات Products مع تمرير رقم المنتج 3؟",
+   "choices": [
+    "header(\"Products?product_id=3\");",
+    "http(\"Location: Products?product_id=3\");",
+    "header(\"Location: Products?product_id=3\");",
+    "request(\"Location: Products?product_id=3\");"
+   ],
+   "answer": 2,
+   "why": "ترسل الدالة header ترويسة HTTP، والترويسة التي تطلب الانتقال اسمها Location. بلا هذا الاسم لا تكون الترويسة صحيحة، والدالتان http وrequest غير موجودتين في PHP.",
+   "topic": "بناء نماذج قواعد البيانات",
+   "source": "دورتا F20 وS22"
+  },
+  {
+   "id": "bwp501-exam-006",
+   "kind": "single",
+   "text": "ما لاحقة ملف JSON؟",
+   "choices": [
+    ".json",
+    ".txt",
+    ".js"
+   ],
+   "answer": 0,
+   "why": "اللاحقة ‎.js‎ لملفات شيفرة JavaScript التي تنفذ، أما ملف ‎.json‎ فبيانات نصية لا تنفذ.",
+   "topic": "مهارات JSON",
+   "source": "دورة F20"
+  },
+  {
+   "id": "bwp501-exam-007",
+   "kind": "single",
+   "text": "هل صيغة JSON حساسة لحالة الأحرف؟",
+   "choices": [
+    "نعم",
+    "لا"
+   ],
+   "answer": 0,
+   "why": "المفتاحان ‎\"Name\"‎ و‎\"name\"‎ مختلفان في JSON، والقيم true وfalse وnull لا تقبل إلا بأحرف صغيرة. وهذا بخلاف أسماء الدوال في PHP.",
+   "topic": "مهارات JSON",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bwp501-exam-008",
+   "kind": "single",
+   "text": "ما قيمة json بعد تنفيذ شيفرة JavaScript التالية؟",
+   "images": [
+    {
+     "image": "images/bwp501-008-1.png",
+     "alt": "var days = {};\ndays['Monday'] = true;\ndays['Wednesday'] = true;\ndays['Sunday'] = false;\nvar json = JSON.stringify({x: days});"
+    }
+   ],
+   "choices": [
+    "{\"day\":{\"Monday\":\"true\",\"Wednesday\":\"true\",\"Sunday\":\"false\"}}",
+    "{\"x\":{\"Monday\":true,\"Wednesday\":true,\"Sunday\":false}}",
+    "{\"x\":[\"Monday\":true,\"Wednesday\":true,\"Sunday\":false]}",
+    "{\"day\":{\"Monday\":true,\"Wednesday\":true,\"Sunday\":false}}"
+   ],
+   "answer": 1,
+   "why": "يصبح اسم الخاصية x مفتاحا، لا اسم المتحول days. وتبقى القيم المنطقية بلا علامتي اقتباس، والغرض يكتب بين قوسين {} لا بين [] لأنه أزواج مفتاح وقيمة.",
+   "topic": "مهارات JSON",
+   "source": "دورة F20"
+  },
+  {
+   "id": "bwp501-exam-009",
+   "kind": "single",
+   "text": "ماذا تظهر الشيفرة التالية علما أن الملف ‎test.json‎ موجود وفيه الأشخاص John بالحالة Wait، ثم Jennifer بالحالة Active، ثم James بالحالة Active؟",
+   "images": [
+    {
+     "image": "images/bwp501-009-1.png",
+     "alt": "$s = file_get_contents(\"test.json\");\nif ($s === false) echo \"Error 1\";\n$json_a = json_decode($s, true);\nif ($json_a === null) echo \"Error 2\";\nforeach ($json_a as $name => $person)\n  echo $person['status'];"
+    }
+   ],
+   "choices": [
+    "WaitActiveActive",
+    "Error 2",
+    "Error 1",
+    "Error"
+   ],
+   "answer": 0,
+   "why": "يقرأ الملف ويحول إلى مصفوفة تجميعية لأن المعامل الثاني true، ثم تطبع الحلقة قيمة status لكل شخص دون فاصل. يظهر ‎Error 2‎ لو كان النص غير صالح بصيغة JSON.",
+   "topic": "مهارات JSON",
+   "source": "دورة F20"
+  },
+  {
+   "id": "bwp501-exam-010",
+   "kind": "single",
+   "text": "ما محتوى الملف ‎test.json‎ بعد تنفيذ الشيفرة التالية؟",
+   "images": [
+    {
+     "image": "images/bwp501-010-1.png",
+     "alt": "$data = array('Name' => 'Foo',\n              'Surname' => 'Bar');\nfile_put_contents('test.json',\n                  json_encode($data));"
+    }
+   ],
+   "choices": [
+    "Error",
+    "ملف فارغ",
+    "{}",
+    "{\"Name\":\"Foo\",\"Surname\":\"Bar\"}"
+   ],
+   "answer": 3,
+   "why": "تحول ‎json_encode‎ المصفوفة التجميعية إلى غرض JSON، وتنشئ ‎file_put_contents‎ الملف إن لم يوجد وتكتب فيه النص. لو كانت المصفوفة بلا مفاتيح نصية لكتبت بين القوسين [].",
+   "topic": "مهارات JSON",
+   "source": "دورتا F20 وS22"
+  },
+  {
+   "id": "bwp501-exam-011",
+   "kind": "single",
+   "text": "ما الدالة التي تقرأ ملفا إلى مصفوفة، كل عنصر منها سطر؟",
+   "choices": [
+    "arr_file()",
+    "file()",
+    "file_arr()",
+    "arrfile()"
+   ],
+   "answer": 1,
+   "why": "تعيد file مصفوفة أسطر الملف. أما قراءته كله في سلسلة واحدة فبالدالة ‎file_get_contents‎، والأسماء الأخرى غير موجودة في PHP.",
+   "topic": "التعامل مع الملفات",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bwp501-exam-012",
+   "kind": "single",
+   "text": "ما الدالة التي تكتب محتوى متغير نصي في ملف مفتوح؟",
+   "choices": [
+    "filewrite()",
+    "fwrites()",
+    "fwrite()",
+    "filewrites()"
+   ],
+   "answer": 2,
+   "why": "تأخذ fwrite مؤشر الملف الذي أعادته fopen ثم النص. الأسماء الأخرى غير معرفة في PHP، وللكتابة دون فتح الملف توجد ‎file_put_contents‎.",
+   "topic": "التعامل مع الملفات",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bwp501-exam-013",
+   "kind": "single",
+   "text": "ما الدالة التي تسند زمن آخر تعديل أو وصول إلى ملف؟",
+   "choices": [
+    "touch()",
+    "set()",
+    "sets()",
+    "touched()"
+   ],
+   "answer": 0,
+   "why": "تغير touch زمني التعديل والوصول إلى الوقت الحالي أو إلى وقت معطى، وتنشئ الملف فارغا إن لم يكن موجودا. ولقراءة زمن التعديل فقط نستعمل filemtime.",
+   "topic": "التعامل مع الملفات",
+   "source": "دورة S22"
+  },
+  {
+   "id": "bwp501-t001",
+   "kind": "single",
+   "text": "ما الدالة التي تنقل المؤشر الداخلي لمصفوفة في PHP إلى العنصر السابق وتعيد قيمته؟",
+   "choices": [
+    "previous()",
+    "prev()",
+    "back()",
+    "reset()"
+   ],
+   "answer": 1,
+   "why": "اسم الدالة مختصر prev. تعيد reset المؤشر إلى أول عنصر لا إلى السابق، وليس في PHP دالة مصفوفات باسم previous أو back.",
+   "topic": "المصفوفات والدوال الجاهزة"
+  },
+  {
+   "id": "bwp501-t002",
+   "kind": "single",
+   "text": "ما الدالة التي تنقل المؤشر الداخلي لمصفوفة في PHP إلى العنصر التالي وتعيد قيمته؟",
+   "choices": [
+    "current()",
+    "end()",
+    "next()",
+    "key()"
+   ],
+   "answer": 2,
+   "why": "تتقدم next عنصرا واحدا وتعيد FALSE إذا لم يبق عناصر. تعيد current العنصر الحالي دون نقل المؤشر، وتنقله end إلى آخر عنصر.",
+   "topic": "المصفوفات والدوال الجاهزة"
+  },
+  {
+   "id": "bwp501-t003",
+   "kind": "single",
+   "text": "ما الدالة التي تقارن سلسلتين محرفيتين في PHP وتعيد 0 عند تساويهما؟",
+   "choices": [
+    "strcmp()",
+    "strlen()",
+    "strpos()",
+    "str_replace()"
+   ],
+   "answer": 0,
+   "why": "تعيد strcmp القيمة 0 للتساوي، وقيمة سالبة أو موجبة بحسب الترتيب. تبحث strpos عن سلسلة داخل أخرى، وقد تعيد 0 إذا وجدتها في البداية.",
+   "topic": "المصفوفات والدوال الجاهزة"
+  },
+  {
+   "id": "bwp501-h-c5_92",
+   "kind": "single",
+   "text": "لاختبار أن قيمة متغير فارغة نستخدم:",
+   "choices": [
+    "empty()",
+    "isempty()",
+    "isblank()",
+    "blank()"
+   ],
+   "answer": 0,
+   "topic": "النماذج Forms"
+  },
+  {
+   "id": "bwp501-h-c5_93",
+   "kind": "single",
+   "text": "ماذا سيكون الإظهار:",
+   "images": [
+    {
+     "image": "images/bwp501-h-c5_93-c1.png",
+     "alt": "echo htmlspecialchars(\"<b> php </b> \");"
+    }
+   ],
+   "choices": [
+    "&lt;b&gt; php &lt;/b&gt;",
+    "<b> php </b>",
+    "php (in bold)",
+    "php (no bold)"
+   ],
+   "answer": 1,
+   "topic": "النماذج Forms"
+  },
+  {
+   "id": "bwp501-h-c5_94",
+   "kind": "single",
+   "text": "ما سيكون الإظهار؟",
+   "images": [
+    {
+     "image": "images/bwp501-h-c5_94-c1.png",
+     "alt": "echo preg_match(\"/[0-9]+/\",\"12 12 2020\")"
+    }
+   ],
+   "choices": [
+    "1",
+    "true",
+    "12",
+    "[12,12,2020]"
+   ],
+   "answer": 0,
+   "topic": "النماذج Forms"
+  },
+  {
+   "id": "bwp501-h-c7_125",
+   "kind": "single",
+   "text": "متى تنتهي كعكة لم نحدد زمن انتهائها؟",
+   "choices": [
+    "عند انتهاء جلسة مستخدم المستعرض",
+    "لاتنتهي أبداً",
+    "لايتم وضع القيم فيها",
+    "تنتهي فوراً"
+   ],
+   "answer": 0,
+   "topic": "إدارة الحالة"
+  },
+  {
+   "id": "bwp501-h-c9_154",
+   "kind": "single",
+   "text": "ما سيكون الإظهار؟ علماً أن الملف test.json الموجود بنفس المجلد يحوي:",
+   "images": [
+    {
+     "image": "images/bwp501-h-c9_154-c1.png",
+     "alt": "<?php\n$string = file_get_contents(\"test.json\");\nif ($string === false) {\n    echo \"Error 1\";\n}\n$json_a = json_decode($string, true);\nif ($json_a === null) {\n     echo \"Error 2\";\n}\nforeach ($json_a as $person_name => $person_a) {\n    echo $person_a['status'];\n}\n?>\n\ntest.json:\n{\n    \"John\": {\n       \"status\":\"Wait\"\n    },\n    \"Jennifer\": {\n        \"status\":\"Active\"\n    },\n    \"James\": {\n        \"status\":\"Active\",\n        \"age\":56,\n        \"count\":10,\n        \"progress\":0.0029857,\n        \"bad\":0\n    }\n}"
+    }
+   ],
+   "choices": [
+    "Error 1",
+    "Error 2",
+    "WaitActiveActive",
+    "Error"
+   ],
+   "answer": 2,
+   "topic": "مهارات JSON"
+  },
+  {
+   "id": "bwp501-h-c9_155",
+   "kind": "single",
+   "text": "ماذا سيكون محتوى الملف test.json بعد التنفيذ؟",
+   "images": [
+    {
+     "image": "images/bwp501-h-c9_155-c1.png",
+     "alt": "<?php\n$data = array('Name' => 'Foo', 'Surname' => 'Bar');\nfile_put_contents('test.json', json_encode($data));\n?>"
+    }
+   ],
+   "choices": [
+    "{\"Name\":\"Foo\",\"Surname\":\"Bar\"}",
+    "{}",
+    "Empty file",
+    "Error"
+   ],
+   "answer": 0,
+   "topic": "مهارات JSON"
+  }
+ ]
+}

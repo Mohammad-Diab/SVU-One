@@ -462,7 +462,7 @@
     "Where"
    ],
    "answer": 2,
-   "why": "السؤال عن البلد يكون بـ where: Where are you from?",
+   "why": "السؤال عن البلد يكون بـ ‎where: Where are you from?‎",
    "topic": "تراكيب الجملة"
   },
   {
@@ -553,7 +553,7 @@
     "got"
    ],
    "answer": 2,
-   "why": "التركيب have got يعني يملك: Have you got a car?",
+   "why": "التركيب have got يعني يملك: ‎Have you got a car?‎",
    "topic": "الأزمنة والأفعال"
   },
   {
@@ -943,7 +943,7 @@
     "stay"
    ],
    "answer": 0,
-   "why": "الخطة المستقبلية المرتبة تعبر بالمضارع المستمر: Are you staying...?",
+   "why": "الخطة المستقبلية المرتبة تعبر بالمضارع المستمر: ‎Are you staying...?‎",
    "topic": "الأزمنة والأفعال"
   },
   {
@@ -1008,7 +1008,7 @@
     "will"
    ],
    "answer": 2,
-   "why": "الجملة منفية بـ won't فيكون الذيل مثبتا: will they?",
+   "why": "الجملة منفية بـ won't فيكون الذيل مثبتا: ‎will they?‎",
    "topic": "تراكيب الجملة"
   },
   {
@@ -1185,7 +1185,7 @@
     "possible"
    ],
    "answer": 2,
-   "why": "التركيب be able to يعني يستطيع: Were you able to...?",
+   "why": "التركيب be able to يعني يستطيع: ‎Were you able to...?‎",
    "topic": "تراكيب الجملة"
   },
   {
@@ -1269,7 +1269,7 @@
     "Which"
    ],
    "answer": 1,
-   "why": "السؤال عن المظهر: What does he look like?",
+   "why": "السؤال عن المظهر: ‎What does he look like?‎",
    "topic": "المحادثة"
   },
   {
@@ -1367,7 +1367,7 @@
     "is you like"
    ],
    "answer": 2,
-   "why": "السؤال في المضارع البسيط: What do you like to do?",
+   "why": "السؤال في المضارع البسيط: ‎What do you like to do?‎",
    "topic": "الأزمنة والأفعال"
   },
   {
@@ -6618,7 +6618,7 @@
     "did students pass"
    ],
    "answer": 0,
-   "why": "حين يكون السؤال عن الفاعل لا نستعمل do: How many students passed?",
+   "why": "حين يكون السؤال عن الفاعل لا نستعمل ‎do: How many students passed?‎",
    "topic": "تراكيب الجملة"
   },
   {
@@ -6646,7 +6646,7 @@
     "you'll get better"
    ],
    "answer": 2,
-   "why": "التركيب the + مقارنة ... the + مقارنة يعني كلما ... كلما.",
+   "why": "التركيب the + مقارنة ‎... the‎ + مقارنة يعني كلما ... كلما.",
    "topic": "تراكيب الجملة"
   },
   {
