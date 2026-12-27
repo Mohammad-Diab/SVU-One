@@ -5,8 +5,14 @@
    {
     "file": "ANN601.json",
     "title": "مراجعة المحاضرات",
-    "updated": "2026-12-24",
-    "count": 156
+    "updated": "2026-12-27",
+    "count": 195
+   },
+   {
+    "file": "ANN601-exams.json",
+    "title": "أسئلة من دورات سابقة",
+    "updated": "2026-12-27",
+    "count": 22
    }
   ],
   "BAI501": [
