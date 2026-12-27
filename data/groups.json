@@ -14,7 +14,7 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/ILWQwwOv09bEZqXgAUxGoW",
-              "label": "مسار تعلم الآلة"
+              "label": "الرؤية الحاسوبية"
             }
           ]
         },
@@ -24,7 +24,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/LAQA66mqyvy17FEyigJX3F"
+              "url": "https://chat.whatsapp.com/LAQA66mqyvy17FEyigJX3F",
+              "label": "النظم الخبيرة"
             }
           ]
         },
@@ -35,7 +36,7 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/CvmE6DlqoP8A8846DXUlCK",
-              "label": "مسار تعلم الآلة"
+              "label": "معالجة الصورة الرقمية"
             }
           ]
         },
@@ -46,7 +47,7 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/BitwyutjNxwF4nqbgbQvRp",
-              "label": "مسار تعلم الآلة"
+              "label": "تعلم الآلة"
             }
           ]
         },
@@ -57,7 +58,7 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/Gf0kORICzGJLjKTp0SXqYN",
-              "label": "مسار تعلم الآلة"
+              "label": "معالجة اللغات الطبيعية"
             }
           ]
         },
@@ -68,7 +69,7 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/BRNIoRLx8goEPc9P9eeAFf",
-              "label": "مسار تعلم الآلة"
+              "label": "الشبكات العصبونية والمنطق العائم"
             }
           ]
         },
@@ -78,7 +79,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/G7KMBHqBlrQ8DZoIMePczd"
+              "url": "https://chat.whatsapp.com/G7KMBHqBlrQ8DZoIMePczd",
+              "label": "الواقع الافتراضي"
             }
           ]
         },
@@ -89,21 +91,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/Kiq1pF50n4pDcruliQjbyo",
-              "label": "SVU.ITE.2022/2023"
+              "label": "الذكاء الصنعي · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/LHQKYQLrEtU5qGMX3mBYh8",
-              "label": "مجتمع SVU ITE"
+              "label": "الذكاء الصنعي · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+-476jPHXl-5hYTc0",
-              "label": "مجتمع SVU ITE"
+              "label": "الذكاء الصنعي"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/Hc3dgzoQVPZLks4SDdU5gF"
+              "url": "https://chat.whatsapp.com/Hc3dgzoQVPZLks4SDdU5gF",
+              "label": "الذكاء الصنعي · مجموعة 2"
             }
           ]
         },
@@ -114,21 +117,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/Dr1nlPGopzfG0Wif0Wo8Zx",
-              "label": "SVU.ITE.2022/2023"
+              "label": "بنى جبرية · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/JJPR7k7I9duAyGa4w0rEuG",
-              "label": "مجتمع SVU ITE"
+              "label": "بنى جبرية · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+xOrnBn2726AxMGJk",
-              "label": "مجتمع SVU ITE"
+              "label": "بنى جبرية"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/EHgFIeoqsv08tUNg64MWIK"
+              "url": "https://chat.whatsapp.com/EHgFIeoqsv08tUNg64MWIK",
+              "label": "بنى جبرية · مجموعة 2"
             }
           ]
         },
@@ -139,21 +143,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/HrWmC3lZd5VA86RfaLRRCP",
-              "label": "SVU.ITE.2022/2023"
+              "label": "أوتومات ولغات صورية · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/JE1M0EDmIgCJXDF7GefYnp",
-              "label": "مجتمع SVU ITE"
+              "label": "أوتومات ولغات صورية · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+eSGu-NlP5PFmMWJk",
-              "label": "مجتمع SVU ITE"
+              "label": "أوتومات ولغات صورية"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/DAX1XGvfDrgDE0sO1K9n60"
+              "url": "https://chat.whatsapp.com/DAX1XGvfDrgDE0sO1K9n60",
+              "label": "أوتومات ولغات صورية · مجموعة 2"
             }
           ]
         },
@@ -164,21 +169,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/KXoodlNdqOF2vqlvAVbXlJ",
-              "label": "SVU.ITE.2022/2023"
+              "label": "بنيان الحاسوب 1 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/GQ8zKp8sZkVBKSnESoC4gg",
-              "label": "مجتمع SVU ITE"
+              "label": "بنيان الحاسوب 1 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+NykWwdxZQ9wxYjI0",
-              "label": "مجتمع SVU ITE"
+              "label": "بنيان الحاسوب 1"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/BzlDHYWOjkf4HB78XktOBf"
+              "url": "https://chat.whatsapp.com/BzlDHYWOjkf4HB78XktOBf",
+              "label": "بنيان الحاسوب 1 · مجموعة 2"
             }
           ]
         },
@@ -189,21 +195,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/DxSFKnoUvSrKjhms4lUWSw",
-              "label": "SVU.ITE.2022/2023"
+              "label": "البيانيات · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/ImQVl37e6Db2aY4L90yma7",
-              "label": "مجتمع SVU ITE"
+              "label": "البيانيات · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+HzPV8Qq5kawyNjI0",
-              "label": "مجتمع SVU ITE"
+              "label": "البيانيات"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/Lut9MPuKRO3IXjGt1hSWvJ"
+              "url": "https://chat.whatsapp.com/Lut9MPuKRO3IXjGt1hSWvJ",
+              "label": "البيانيات · مجموعة 2"
             }
           ]
         },
@@ -214,21 +221,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/FKtkvh0gt0RDmXh5SlElAY",
-              "label": "SVU.ITE.2022/2023"
+              "label": "المترجمات · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/DcamVcRelI9KIT6fnZ2WwT",
-              "label": "مجتمع SVU ITE"
+              "label": "المترجمات · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+aXlg1edXXTgyZmFk",
-              "label": "مجتمع SVU ITE"
+              "label": "المترجمات"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/FocADUoFhJA1UNV7zD1vuh"
+              "url": "https://chat.whatsapp.com/FocADUoFhJA1UNV7zD1vuh",
+              "label": "المترجمات · مجموعة 2"
             }
           ]
         },
@@ -239,21 +247,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/H4q8mzV269zFKKwXbETNvy",
-              "label": "SVU.ITE.2022/2023"
+              "label": "بنى المعطيات والخوارزميات 1 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/Bq249YaPPeF6Mq3yMoQMM1",
-              "label": "مجتمع SVU ITE"
+              "label": "بنى المعطيات والخوارزميات 1 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+dTIEWu-ZNHBhZDM8",
-              "label": "مجتمع SVU ITE"
+              "label": "بنى المعطيات والخوارزميات 1"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/KPkws847TuTGB7Mx9OvLRA"
+              "url": "https://chat.whatsapp.com/KPkws847TuTGB7Mx9OvLRA",
+              "label": "بنى المعطيات والخوارزميات 1 · مجموعة 2"
             }
           ]
         },
@@ -264,21 +273,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/K4PMrvDVEZPLYTaXo1zEol",
-              "label": "SVU.ITE.2022/2023"
+              "label": "نظم قواعد البيانات 1 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/KkGFGKxPk2sBSnAtfVxkGt",
-              "label": "مجتمع SVU ITE"
+              "label": "نظم قواعد البيانات 1 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+l9u3OgKA0FFmYzM8",
-              "label": "مجتمع SVU ITE"
+              "label": "نظم قواعد البيانات 1"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/GMKSRWLKSsAFZskPsFP48J"
+              "url": "https://chat.whatsapp.com/GMKSRWLKSsAFZskPsFP48J",
+              "label": "نظم قواعد البيانات 1 · مجموعة 2"
             }
           ]
         },
@@ -289,21 +299,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/F3VHKuSHc664Vf1j7e5kkb",
-              "label": "SVU.ITE.2022/2023"
+              "label": "مخبر نظم قواعد البيانات 1 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/D8RQ3HhhDwN6O7jJRymuC7",
-              "label": "مجتمع SVU ITE"
+              "label": "مخبر نظم قواعد البيانات 1 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+GtGNVc07vM0xZmM0",
-              "label": "مجتمع SVU ITE"
+              "label": "مخبر نظم قواعد البيانات 1"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/CsBZNd8SNRRFC6mCg8eiJa"
+              "url": "https://chat.whatsapp.com/CsBZNd8SNRRFC6mCg8eiJa",
+              "label": "مخبر نظم قواعد البيانات 1 · مجموعة 2"
             }
           ]
         },
@@ -314,21 +325,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/IzilckIoGhJ5GcY4Li8yuI",
-              "label": "SVU.ITE.2022/2023"
+              "label": "الرياضيات المتقطعة · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/GQJfa4kjHl9CbfdkpVExQM",
-              "label": "مجتمع SVU ITE"
+              "label": "الرياضيات المتقطعة · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+1XTdv1R3kuxlZGE0",
-              "label": "مجتمع SVU ITE"
+              "label": "الرياضيات المتقطعة"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/C8sxk5JpVwbJ64LY2mEsDV"
+              "url": "https://chat.whatsapp.com/C8sxk5JpVwbJ64LY2mEsDV",
+              "label": "الرياضيات المتقطعة · مجموعة 2"
             }
           ]
         },
@@ -339,21 +351,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/L9v9NWCWY6n5u3wHUf6uYv",
-              "label": "SVU.ITE.2022/2023"
+              "label": "الدارات الإلكترونية · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/KjVWUBlWjbAFvoscZUWFfs",
-              "label": "مجتمع SVU ITE"
+              "label": "الدارات الإلكترونية · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+tKwTRoJWKKg0OTlk",
-              "label": "مجتمع SVU ITE"
+              "label": "الدارات الإلكترونية"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/ICpv5HvRAN59ObkU0Hf1G6"
+              "url": "https://chat.whatsapp.com/ICpv5HvRAN59ObkU0Hf1G6",
+              "label": "الدارات الإلكترونية · مجموعة 2"
             }
           ]
         },
@@ -364,16 +377,17 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/HoO8Nu3nzuh9RidwaRtTbq",
-              "label": "SVU.ITE.2022/2023"
+              "label": "الخوارزميات الذكية · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/JO0EEp6Ad7WLTt93C83Da1",
-              "label": "مع د. عصام"
+              "label": "الخوارزميات الذكية · مع د. عصام"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/L1MRxVM05GA5Pk9inHIwKs"
+              "url": "https://chat.whatsapp.com/L1MRxVM05GA5Pk9inHIwKs",
+              "label": "الخوارزميات الذكية"
             }
           ]
         },
@@ -384,11 +398,12 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/GA4ZlW0o17a0A5s7XsTmzS",
-              "label": "SVU.ITE.2022/2023"
+              "label": "تحليل وتصميم نظم المعلومات · 2022/2023"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/Cdv6xRFY76GBeuNRM2cSKZ"
+              "url": "https://chat.whatsapp.com/Cdv6xRFY76GBeuNRM2cSKZ",
+              "label": "تحليل وتصميم نظم المعلومات"
             }
           ]
         },
@@ -399,12 +414,12 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/Fu2HPKxIGVL0zpFboRbZNS",
-              "label": "SVU.ITE.2022/2023"
+              "label": "أمن نظم المعلومات · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/DNbLc9MIAyc5qOlt9TzTiC",
-              "label": "مسار تعلم الآلة"
+              "label": "أمن نظم المعلومات · تعلم الآلة"
             }
           ]
         },
@@ -415,21 +430,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/EpR282gd7zuFkEel9Lexxz",
-              "label": "SVU.ITE.2022/2023"
+              "label": "الجبر الخطي · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/L2H932ZsGG857ybnPso1bZ",
-              "label": "مجتمع SVU ITE"
+              "label": "الجبر الخطي · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+cKJLTAQ8fycyZDU0",
-              "label": "مجتمع SVU ITE"
+              "label": "الجبر الخطي"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/Ky2sdsuUjAILbOQvlcXSOd"
+              "url": "https://chat.whatsapp.com/Ky2sdsuUjAILbOQvlcXSOd",
+              "label": "الجبر الخطي · مجموعة 2"
             }
           ]
         },
@@ -440,21 +456,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/BSkzbRpIaaj2VS79ngVYkh",
-              "label": "SVU.ITE.2022/2023"
+              "label": "الدارات المنطقية · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/INXEfnJlgnD7D8JCnin2Av",
-              "label": "مجتمع SVU ITE"
+              "label": "الدارات المنطقية · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+d-WXbxQLUDI0ZDFk",
-              "label": "مجتمع SVU ITE"
+              "label": "الدارات المنطقية"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/KU99FH0wLyp0ToTWz5DTCb"
+              "url": "https://chat.whatsapp.com/KU99FH0wLyp0ToTWz5DTCb",
+              "label": "الدارات المنطقية · مجموعة 2"
             }
           ]
         },
@@ -465,21 +482,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/Cxn8eqw4brY8LioBbrz55v",
-              "label": "SVU.ITE.2022/2023"
+              "label": "التحليل الرياضي 1 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/Lhp2ld8XhI4Ll6lj7OHCOf",
-              "label": "مجتمع SVU ITE"
+              "label": "التحليل الرياضي 1 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+BZRfjIEVR7dlMDA0",
-              "label": "مجتمع SVU ITE"
+              "label": "التحليل الرياضي 1"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/GjWFiSYmr5vAHK80qhn9wF"
+              "url": "https://chat.whatsapp.com/GjWFiSYmr5vAHK80qhn9wF",
+              "label": "التحليل الرياضي 1 · مجموعة 2"
             }
           ]
         },
@@ -490,21 +508,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/K6B0o1TwZAr7DScR5YlRId",
-              "label": "SVU.ITE.2022/2023"
+              "label": "التحليل الرياضي 2 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/G0BbNsKcBUc12JNV5cLsUe",
-              "label": "مجتمع SVU ITE"
+              "label": "التحليل الرياضي 2 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+8GQQ3rIUI040MDJk",
-              "label": "مجتمع SVU ITE"
+              "label": "التحليل الرياضي 2"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/Bae8H5wdrFe8pIz09tfHfF"
+              "url": "https://chat.whatsapp.com/Bae8H5wdrFe8pIz09tfHfF",
+              "label": "التحليل الرياضي 2 · مجموعة 2"
             }
           ]
         },
@@ -515,11 +534,12 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/D3bz25P9dfWG7QvMxNZcY0",
-              "label": "SVU.ITE.2022/2023"
+              "label": "نظم الوسائط المتعددة · 2022/2023"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/GbM5yM3dlQh6F331Y8d5mL"
+              "url": "https://chat.whatsapp.com/GbM5yM3dlQh6F331Y8d5mL",
+              "label": "نظم الوسائط المتعددة"
             }
           ]
         },
@@ -530,11 +550,12 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/JFBmXVf5BakLB5oekBQKXw",
-              "label": "SVU.ITE.2022/2023"
+              "label": "برمجة تطبيقات النقال · 2022/2023"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/GfRwmpMGR0i3g68ZQRRm3p"
+              "url": "https://chat.whatsapp.com/GfRwmpMGR0i3g68ZQRRm3p",
+              "label": "برمجة تطبيقات النقال"
             }
           ]
         },
@@ -545,21 +566,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/HBqzCtmNLpbEFhSDreKtFc",
-              "label": "SVU.ITE.2022/2023"
+              "label": "تحليل عددي · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/HYBg0Piw1X04WhV5US1qnw",
-              "label": "مجتمع SVU ITE"
+              "label": "تحليل عددي · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+kjgvpjUubydiNGZk",
-              "label": "مجتمع SVU ITE"
+              "label": "تحليل عددي"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/DtJjsUw1KeZC757k887iCi"
+              "url": "https://chat.whatsapp.com/DtJjsUw1KeZC757k887iCi",
+              "label": "تحليل عددي · مجموعة 2"
             }
           ]
         },
@@ -570,21 +592,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/J0DYP7haPR304bIwnecKjs",
-              "label": "SVU.ITE.2022/2023"
+              "label": "الشبكات الحاسوبية 1 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/E3a4HoXuUzhHS5aszIsr8R",
-              "label": "مجتمع SVU ITE"
+              "label": "الشبكات الحاسوبية 1 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+wwSrBCHkDvQxNTM0",
-              "label": "مجتمع SVU ITE"
+              "label": "الشبكات الحاسوبية 1"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/L3jpGyroOxY01eESYPbb81"
+              "url": "https://chat.whatsapp.com/L3jpGyroOxY01eESYPbb81",
+              "label": "الشبكات الحاسوبية 1 · مجموعة 2"
             }
           ]
         },
@@ -595,21 +618,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/CmGo8U4BlYdBkAyApnOroA",
-              "label": "SVU.ITE.2022/2023"
+              "label": "نظم التشغيل 1 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/DURo4mwWVcZ8kQnl4m1HCu",
-              "label": "مجتمع SVU ITE"
+              "label": "نظم التشغيل 1 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+y-rb8IpXOfo4Y2Q0",
-              "label": "مجتمع SVU ITE"
+              "label": "نظم التشغيل 1"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/E9gLNUEf9Y1KN4nDUoJrnc"
+              "url": "https://chat.whatsapp.com/E9gLNUEf9Y1KN4nDUoJrnc",
+              "label": "نظم التشغيل 1 · مجموعة 2"
             }
           ]
         },
@@ -620,21 +644,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/DXoI5pH8OERGabs6EWg521",
-              "label": "SVU.ITE.2022/2023"
+              "label": "مخبر نظم التشغيل 1 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/FA4dpiD3jQ17pk6C0GrLWP",
-              "label": "مجتمع SVU ITE"
+              "label": "مخبر نظم التشغيل 1 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+Nm25Whbh1Bw0MWZk",
-              "label": "مجتمع SVU ITE"
+              "label": "مخبر نظم التشغيل 1"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/KEeSacsgaXu0vflFo24x3i"
+              "url": "https://chat.whatsapp.com/KEeSacsgaXu0vflFo24x3i",
+              "label": "مخبر نظم التشغيل 1 · مجموعة 2"
             }
           ]
         },
@@ -645,21 +670,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/HbOtIBtbuDs7V2bEPA5OZW",
-              "label": "SVU.ITE.2022/2023"
+              "label": "برمجة 1 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/DX7MurRjPIeIcmiSP57wfW",
-              "label": "مجتمع SVU ITE"
+              "label": "برمجة 1 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+z_2z8mf32YdjZDM0",
-              "label": "مجتمع SVU ITE"
+              "label": "برمجة 1"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/E6mMaaehzZhLITXahK1mqo"
+              "url": "https://chat.whatsapp.com/E6mMaaehzZhLITXahK1mqo",
+              "label": "برمجة 1 · مجموعة 2"
             }
           ]
         },
@@ -670,21 +696,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/KFk6CgMtzwfLO7EWhQif2d",
-              "label": "SVU.ITE.2022/2023"
+              "label": "برمجة 2 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/GLLENTOOGNqLtI6cX1TIz0",
-              "label": "مجتمع SVU ITE"
+              "label": "برمجة 2 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+wlBiZgFsFo4zNGI0",
-              "label": "مجتمع SVU ITE"
+              "label": "برمجة 2"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/DdyigXAHARM03juLxYHo8u"
+              "url": "https://chat.whatsapp.com/DdyigXAHARM03juLxYHo8u",
+              "label": "برمجة 2 · مجموعة 2"
             }
           ]
         },
@@ -695,21 +722,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/FKX256Z54i5CDigWpZrNzz",
-              "label": "SVU.ITE.2022/2023"
+              "label": "برمجة 3 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/GgDNzt1VnFXIWFlbjYO5KK",
-              "label": "مجتمع SVU ITE"
+              "label": "برمجة 3 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+U02JzdwgU6NkNDk0",
-              "label": "مجتمع SVU ITE"
+              "label": "برمجة 3"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/CFBK4GCBKqM7ZTWJwaEJaW"
+              "url": "https://chat.whatsapp.com/CFBK4GCBKqM7ZTWJwaEJaW",
+              "label": "برمجة 3 · مجموعة 2"
             }
           ]
         },
@@ -720,16 +748,17 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/DfZeYc0TaVGGKrpRAhSP89",
-              "label": "SVU.ITE.2022/2023"
+              "label": "الفيزياء · 2022/2023"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+6kHPY5vV0J43OGRk",
-              "label": "مجتمع SVU ITE"
+              "label": "الفيزياء"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/B5unF46GCQI3IfKcZ4m0jD"
+              "url": "https://chat.whatsapp.com/B5unF46GCQI3IfKcZ4m0jD",
+              "label": "الفيزياء"
             }
           ]
         },
@@ -740,12 +769,12 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/CtjJnHVhLgQ66FbgA2bLDK",
-              "label": "SVU.ITE.2022/2023"
+              "label": "مشروع 1 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/GYlHc2GnIap67NUliMdiCt",
-              "label": "مسار تعلم الآلة"
+              "label": "مشروع 1 · تعلم الآلة"
             }
           ]
         },
@@ -756,22 +785,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/BfwJZ52EZHc10MPwu1QLCw",
-              "label": "SVU.ITE.2022/2023"
+              "label": "مشروع 2 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/GrOu6NW1hhK83rQZX0pScw",
-              "label": "مسار تعلم الآلة"
+              "label": "مشروع 2 · تعلم الآلة"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/G4VhdVvcvICFjNrQKHije5",
-              "label": "برمجيات"
+              "label": "مشروع 2 · برمجيات"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/DmyVED1pihW56JZbVkUihL",
-              "label": "شبكات"
+              "label": "مشروع 2 · شبكات"
             }
           ]
         },
@@ -782,21 +811,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/GqwkAm2Nsvx2n82FiOrqjZ",
-              "label": "SVU.ITE.2022/2023"
+              "label": "الاحتمالات والإحصاء · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/KoaRSxaOKbHGRrLnRX9FO9",
-              "label": "مجتمع SVU ITE"
+              "label": "الاحتمالات والإحصاء · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+Mz61XhdaUIMwMWY0",
-              "label": "مجتمع SVU ITE"
+              "label": "الاحتمالات والإحصاء"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/I9lRk5OBPNgGKPH13cLk90"
+              "url": "https://chat.whatsapp.com/I9lRk5OBPNgGKPH13cLk90",
+              "label": "الاحتمالات والإحصاء · مجموعة 2"
             }
           ]
         },
@@ -807,21 +837,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/JsJGcnvjawTG3eMW4yD8nl",
-              "label": "SVU.ITE.2022/2023"
+              "label": "هندسة البرمجيات 1 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/B5MFtefFCm75sW0AtNxcgV",
-              "label": "مجتمع SVU ITE"
+              "label": "هندسة البرمجيات 1 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+S_N5AVPAidtjYjY0",
-              "label": "مجتمع SVU ITE"
+              "label": "هندسة البرمجيات 1"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/BlkUXJhQvLm53WKCt9RRWd"
+              "url": "https://chat.whatsapp.com/BlkUXJhQvLm53WKCt9RRWd",
+              "label": "هندسة البرمجيات 1 · مجموعة 2"
             }
           ]
         },
@@ -832,12 +863,12 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/D7VoyPG7llpCTogLb9vXVw",
-              "label": "مسار تعلم الآلة"
+              "label": "النمذجة والمحاكاة والتحقق · تعلم الآلة"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/B9070ZccPjMCMNPdsLcXGQ",
-              "label": "SVU.ITE.2022/2023"
+              "label": "النمذجة والمحاكاة والتحقق · 2022/2023"
             }
           ]
         },
@@ -848,21 +879,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/CrSMDg0XTj16gp8YzDjjif",
-              "label": "SVU.ITE.2022/2023"
+              "label": "معالجة إشارة · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/GoYMLrFdEf8B7tpWkIMncA",
-              "label": "مجتمع SVU ITE"
+              "label": "معالجة إشارة · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+B__uZzE9W3VmMDdk",
-              "label": "مجتمع SVU ITE"
+              "label": "معالجة إشارة"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/BvsC0PBkaYYHv3EmLIxmEV"
+              "url": "https://chat.whatsapp.com/BvsC0PBkaYYHv3EmLIxmEV",
+              "label": "معالجة إشارة · مجموعة 2"
             }
           ]
         },
@@ -873,21 +905,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/FRyHuK9UGDXLJ0UlpVyRdG",
-              "label": "SVU.ITE.2022/2023"
+              "label": "نظم الاتصالات · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/LJMrj9bldEJ6wtHa7reVtm",
-              "label": "مجتمع SVU ITE"
+              "label": "نظم الاتصالات · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+o2_lJiNYhTswNWI0",
-              "label": "مجتمع SVU ITE"
+              "label": "نظم الاتصالات"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/BRKWFVhoJ4M9y8BtcRLjN2"
+              "url": "https://chat.whatsapp.com/BRKWFVhoJ4M9y8BtcRLjN2",
+              "label": "نظم الاتصالات · مجموعة 2"
             }
           ]
         },
@@ -898,21 +931,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/DUVDSbCh9466nyE3yB4R71",
-              "label": "SVU.ITE.2022/2023"
+              "label": "برمجة الويب 1 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/H88m3btLWfF8WX01fxyMK4",
-              "label": "مجتمع SVU ITE"
+              "label": "برمجة الويب 1 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+L55nRhxh9EszOGM8",
-              "label": "مجتمع SVU ITE"
+              "label": "برمجة الويب 1"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/Hqb0LmKNgIaCCd65qdLNgM"
+              "url": "https://chat.whatsapp.com/Hqb0LmKNgIaCCd65qdLNgM",
+              "label": "برمجة الويب 1 · مجموعة 2"
             }
           ]
         },
@@ -923,21 +957,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/FGE7iX0mMvpJD6RiRCsIyn",
-              "label": "SVU.ITE.2022/2023"
+              "label": "برمجة الويب 2 · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/HKgDp8vK5RtHceK73ugMKo",
-              "label": "مجتمع SVU ITE"
+              "label": "برمجة الويب 2 · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+Crx93VgPjtwzNjQ0",
-              "label": "مجتمع SVU ITE"
+              "label": "برمجة الويب 2"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/I91PdWPLVPE25y6QlbbaOH"
+              "url": "https://chat.whatsapp.com/I91PdWPLVPE25y6QlbbaOH",
+              "label": "برمجة الويب 2 · مجموعة 2"
             }
           ]
         },
@@ -947,7 +982,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/EB981tMB1mQ5UHjxYOPrOq"
+              "url": "https://chat.whatsapp.com/EB981tMB1mQ5UHjxYOPrOq",
+              "label": "نظم التعمية"
             }
           ]
         },
@@ -957,7 +993,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/BdqTc67yS38CBqP2VlQlPa"
+              "url": "https://chat.whatsapp.com/BdqTc67yS38CBqP2VlQlPa",
+              "label": "الاختراق الأخلاقي"
             }
           ]
         },
@@ -967,7 +1004,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/BgYXX5bBXbQ7Cbk5q6H14O"
+              "url": "https://chat.whatsapp.com/BgYXX5bBXbQ7Cbk5q6H14O",
+              "label": "الاستجابة للأحداث الأمنية"
             }
           ]
         },
@@ -977,7 +1015,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/BxMaD6VcricDWOs8UkfHKX"
+              "url": "https://chat.whatsapp.com/BxMaD6VcricDWOs8UkfHKX",
+              "label": "الأمن في النظم الحديثة"
             }
           ]
         },
@@ -987,7 +1026,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/KqXKPfy91aY7WNiFy2EJpw"
+              "url": "https://chat.whatsapp.com/KqXKPfy91aY7WNiFy2EJpw",
+              "label": "إدارة الأمن"
             }
           ]
         },
@@ -997,7 +1037,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/CtmNTma58V45iRXLQlG8k7"
+              "url": "https://chat.whatsapp.com/CtmNTma58V45iRXLQlG8k7",
+              "label": "أمن نظم التشغيل"
             }
           ]
         },
@@ -1007,7 +1048,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/EBV0I8mM6cfJqI7FzT82cI"
+              "url": "https://chat.whatsapp.com/EBV0I8mM6cfJqI7FzT82cI",
+              "label": "مواضيع متقدمة في البيانات الضخمة"
             }
           ]
         },
@@ -1017,7 +1059,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/KhugiRBfkLn55vJ1SQavZp"
+              "url": "https://chat.whatsapp.com/KhugiRBfkLn55vJ1SQavZp",
+              "label": "التمثيل المرئي للبيانات"
             }
           ]
         },
@@ -1027,7 +1070,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/IVYxHVGCUyyAXGoOMZlw95"
+              "url": "https://chat.whatsapp.com/IVYxHVGCUyyAXGoOMZlw95",
+              "label": "قواعد بيانات NoSQL"
             }
           ]
         },
@@ -1037,7 +1081,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/Egw9Am9fqLd1qNu5iaKBfN"
+              "url": "https://chat.whatsapp.com/Egw9Am9fqLd1qNu5iaKBfN",
+              "label": "البيانات المفتوحة والبيانات الضخمة"
             }
           ]
         },
@@ -1047,7 +1092,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/H8AtMrkyu04Ixe91Oh70U3"
+              "url": "https://chat.whatsapp.com/H8AtMrkyu04Ixe91Oh70U3",
+              "label": "برمجة خاصة بعلم البيانات"
             }
           ]
         },
@@ -1057,7 +1103,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/GLNLUUAPTZT6c8gVLSgJnJ"
+              "url": "https://chat.whatsapp.com/GLNLUUAPTZT6c8gVLSgJnJ",
+              "label": "الإحصاء وتحليل البيانات"
             }
           ]
         },
@@ -1068,21 +1115,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/LQJ2aHuniYPD7PHrh5EBHO",
-              "label": "SVU.ITE.2022/2023"
+              "label": "المحاسبة · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/CSwnkgjb2qJDfWFJI6wtAy",
-              "label": "مجتمع SVU ITE"
+              "label": "المحاسبة · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+3NSOhID7UGBkYzg8",
-              "label": "مجتمع SVU ITE"
+              "label": "المحاسبة"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/CQjtQEnsgYV2nYTqiwawKY"
+              "url": "https://chat.whatsapp.com/CQjtQEnsgYV2nYTqiwawKY",
+              "label": "المحاسبة · مجموعة 2"
             }
           ]
         },
@@ -1093,21 +1141,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/HQKpVNSTrT94vbvjYT3Ekz",
-              "label": "SVU.ITE.2022/2023"
+              "label": "مهارات الحاسوب · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/EmSnxsWWrazLAyDfyUoAwK",
-              "label": "مجتمع SVU ITE"
+              "label": "مهارات الحاسوب · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+jOS1EQJJ93kzN2M0",
-              "label": "مجتمع SVU ITE"
+              "label": "مهارات الحاسوب"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/Lc2UrwWUiu2HfGL8XfSZ4O"
+              "url": "https://chat.whatsapp.com/Lc2UrwWUiu2HfGL8XfSZ4O",
+              "label": "مهارات الحاسوب · مجموعة 2"
             }
           ]
         },
@@ -1118,17 +1167,17 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/IpfzIIsOoCa63TrLFjIKZw",
-              "label": "All English SVU Exp"
+              "label": "اللغة الإنكليزية 1 · مجموعة 1"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/DmE35HzLx9ADsau2SOVw0t",
-              "label": "مجتمع SVU ITE"
+              "label": "اللغة الإنكليزية 1 · مجموعة 2"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+0nI7Iq9LHjJlZDFk",
-              "label": "مجتمع SVU ITE"
+              "label": "اللغة الإنكليزية 1"
             }
           ]
         },
@@ -1139,17 +1188,17 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/KxodzRxIXW313SSfCH8bZe",
-              "label": "All English SVU Exp"
+              "label": "اللغة الإنكليزية 2 · مجموعة 1"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/JGV6i9A9pi7BXJnGnsMkmE",
-              "label": "مجتمع SVU ITE"
+              "label": "اللغة الإنكليزية 2 · مجموعة 2"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+vEntL4pjP5A2MjU0",
-              "label": "مجتمع SVU ITE"
+              "label": "اللغة الإنكليزية 2"
             }
           ]
         },
@@ -1160,17 +1209,17 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/LHK4sgayoKuHLcuMWPM4di",
-              "label": "All English SVU Exp"
+              "label": "اللغة الإنكليزية 3 · مجموعة 1"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/F1j0HDnRbcc607H99Da71R",
-              "label": "مجتمع SVU ITE"
+              "label": "اللغة الإنكليزية 3 · مجموعة 2"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+QuMJslZLgcxlZDk0",
-              "label": "مجتمع SVU ITE"
+              "label": "اللغة الإنكليزية 3"
             }
           ]
         },
@@ -1181,12 +1230,12 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/G5K6hKzXviF1PQQuxDh8zM",
-              "label": "مجتمع SVU ITE"
+              "label": "اللغة الإنكليزية 4"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+ByjOqgl1JCYxNDVk",
-              "label": "مجتمع SVU ITE"
+              "label": "اللغة الإنكليزية 4"
             }
           ]
         },
@@ -1197,12 +1246,12 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/ITwkKvlqUUH6CudE25iOnp",
-              "label": "مجتمع SVU ITE"
+              "label": "اللغة الإنكليزية 5"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+VPfwBcZdVdEzZDg0",
-              "label": "مجتمع SVU ITE"
+              "label": "اللغة الإنكليزية 5"
             }
           ]
         },
@@ -1213,12 +1262,12 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/JtNp0eKszux4wAi8ddlo3Z",
-              "label": "SVU.ITE.2022/2023"
+              "label": "نظرية المعرفة وعلوم الحاسوب · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/IYoOlBKJTrh5rVPBvDJ3ch",
-              "label": "مسار تعلم الآلة"
+              "label": "نظرية المعرفة وعلوم الحاسوب · تعلم الآلة"
             }
           ]
         },
@@ -1229,12 +1278,12 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/BxrmRs88U2sBK18bdSxu2O",
-              "label": "SVU.ITE.2022/2023"
+              "label": "أخلاقيات المهنة والمجتمع · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/EcO7Tkd6qXc2jlcXgixbjl",
-              "label": "مسار تعلم الآلة"
+              "label": "أخلاقيات المهنة والمجتمع · تعلم الآلة"
             }
           ]
         },
@@ -1245,21 +1294,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/DhxtMOHnLAjJHVSLhVZEX1",
-              "label": "SVU.ITE.2022/2023"
+              "label": "أساسيات الإدارة · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/FkJRcNsDgiqBQIPMUb7Zd2",
-              "label": "مجتمع SVU ITE"
+              "label": "أساسيات الإدارة · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+Rd5Xc0dD3x81ODc0",
-              "label": "مجتمع SVU ITE"
+              "label": "أساسيات الإدارة"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/HQ84TmcNKb3KkWhcbSq0Wt"
+              "url": "https://chat.whatsapp.com/HQ84TmcNKb3KkWhcbSq0Wt",
+              "label": "أساسيات الإدارة · مجموعة 2"
             }
           ]
         },
@@ -1270,21 +1320,22 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/L2425SQdUFN5W03t1ARYwz",
-              "label": "SVU.ITE.2022/2023"
+              "label": "مدخل إلى التعلم الإلكتروني · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/HwrPuIhQDAU1eYA3v1Ar6Q",
-              "label": "مجتمع SVU ITE"
+              "label": "مدخل إلى التعلم الإلكتروني · مجموعة 1"
             },
             {
               "kind": "telegram",
               "url": "https://t.me/+AfRNVGgsTVNjMWU0",
-              "label": "مجتمع SVU ITE"
+              "label": "مدخل إلى التعلم الإلكتروني"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/IHz2qxcoMMP2h2ZIuoY8gk"
+              "url": "https://chat.whatsapp.com/IHz2qxcoMMP2h2ZIuoY8gk",
+              "label": "مدخل إلى التعلم الإلكتروني · مجموعة 2"
             }
           ]
         },
@@ -1295,11 +1346,12 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/Gm4ygQWyFe8IPyKJIRHf9V",
-              "label": "SVU.ITE.2022/2023"
+              "label": "إدارة المشاريع المعلوماتية · 2022/2023"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/EhzmRT8POZaGuBsV2wYVlB"
+              "url": "https://chat.whatsapp.com/EhzmRT8POZaGuBsV2wYVlB",
+              "label": "إدارة المشاريع المعلوماتية"
             }
           ]
         },
@@ -1310,16 +1362,17 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/I5bZTq5HQ139dCXCV9QN30",
-              "label": "SVU.ITE.2022/2023"
+              "label": "مهارات التواصل والكتابة العلمية · 2022/2023"
             },
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/HFdtCqcD8OS370zV4V2PYo",
-              "label": "مجتمع SVU ITE"
+              "label": "مهارات التواصل والكتابة العلمية · مجموعة 1"
             },
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/KMla31jeUxLJ9neJ7TQk9j"
+              "url": "https://chat.whatsapp.com/KMla31jeUxLJ9neJ7TQk9j",
+              "label": "مهارات التواصل والكتابة العلمية · مجموعة 2"
             }
           ]
         },
@@ -1330,7 +1383,7 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/JZZ4vbu4qcvBnlldtZz46s",
-              "label": "مسار تعلم الآلة"
+              "label": "إنترنت الأشياء وسلاسل الكتل"
             }
           ]
         },
@@ -1341,7 +1394,7 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/GZaM2ujcp20IjBuDjXGQXF",
-              "label": "مسار تعلم الآلة"
+              "label": "تحليل البيانات الضخمة"
             }
           ]
         },
@@ -1352,7 +1405,7 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/Jg2J3mMJPy35jXs2LSRW8a",
-              "label": "مسار تعلم الآلة"
+              "label": "التعلم العميق"
             }
           ]
         },
@@ -1362,7 +1415,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/J542ruKpFBq9lG1vN4R1Qb"
+              "url": "https://chat.whatsapp.com/J542ruKpFBq9lG1vN4R1Qb",
+              "label": "بنيان الحاسوب 2"
             }
           ]
         },
@@ -1372,7 +1426,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/L0CbZrGWFQ4I2x1lFNr8aX"
+              "url": "https://chat.whatsapp.com/L0CbZrGWFQ4I2x1lFNr8aX",
+              "label": "النظم الموزعة والسحابية"
             }
           ]
         },
@@ -1382,7 +1437,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/B6eLtAcqgnRI8FUPYY5P7v"
+              "url": "https://chat.whatsapp.com/B6eLtAcqgnRI8FUPYY5P7v",
+              "label": "إدارة الشبكات"
             }
           ]
         },
@@ -1392,7 +1448,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/FZ0VWwLZ81wJIjNNNQM2zf"
+              "url": "https://chat.whatsapp.com/FZ0VWwLZ81wJIjNNNQM2zf",
+              "label": "برمجة التطبيقات الشبكية"
             }
           ]
         },
@@ -1402,7 +1459,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/CuN0rggecMTLS3q3dM1YCd"
+              "url": "https://chat.whatsapp.com/CuN0rggecMTLS3q3dM1YCd",
+              "label": "خدمات شبكية"
             }
           ]
         },
@@ -1412,7 +1470,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/Ll8QNWLxTJj4jOkbzQT3dF"
+              "url": "https://chat.whatsapp.com/Ll8QNWLxTJj4jOkbzQT3dF",
+              "label": "الشبكات الحاسوبية 2"
             }
           ]
         },
@@ -1422,7 +1481,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/BJWFGLsVKeT2gSUPP2g8qw"
+              "url": "https://chat.whatsapp.com/BJWFGLsVKeT2gSUPP2g8qw",
+              "label": "نظم التشغيل 2"
             }
           ]
         },
@@ -1432,7 +1492,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/CuQP4tdKbBr4fCKLo9iOTC"
+              "url": "https://chat.whatsapp.com/CuQP4tdKbBr4fCKLo9iOTC",
+              "label": "مخبر نظم التشغيل 2"
             }
           ]
         },
@@ -1442,7 +1503,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/FyRApAHAGYY963S507ykvm"
+              "url": "https://chat.whatsapp.com/FyRApAHAGYY963S507ykvm",
+              "label": "نظم الزمن الحقيقي"
             }
           ]
         },
@@ -1452,7 +1514,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/E4oYgi2VeLPCTcM152BVOa"
+              "url": "https://chat.whatsapp.com/E4oYgi2VeLPCTcM152BVOa",
+              "label": "امن الشبكات الحاسوبية"
             }
           ]
         },
@@ -1462,7 +1525,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/KCnqzBIgu8rIVyw7sWxJFX"
+              "url": "https://chat.whatsapp.com/KCnqzBIgu8rIVyw7sWxJFX",
+              "label": "تحليل وتصميم الخوارزميات"
             }
           ]
         },
@@ -1472,7 +1536,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/EpYEJ98Pr6QAB74oWKvLXA"
+              "url": "https://chat.whatsapp.com/EpYEJ98Pr6QAB74oWKvLXA",
+              "label": "مشروع مترجمات"
             }
           ]
         },
@@ -1482,7 +1547,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/KVaAj2QEb0v2rqXJqcNd1p"
+              "url": "https://chat.whatsapp.com/KVaAj2QEb0v2rqXJqcNd1p",
+              "label": "بنى المعطيات والخوارزميات 2"
             }
           ]
         },
@@ -1492,7 +1558,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/BaIrruiKDnPBfEedK74xN7"
+              "url": "https://chat.whatsapp.com/BaIrruiKDnPBfEedK74xN7",
+              "label": "نظم قواعد البيانات 2"
             }
           ]
         },
@@ -1502,7 +1569,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/K6jR0H8CFkmG91TZOxxe3D"
+              "url": "https://chat.whatsapp.com/K6jR0H8CFkmG91TZOxxe3D",
+              "label": "مخبر نظم قواعد البيانات 2"
             }
           ]
         },
@@ -1512,7 +1580,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/ChW5uyOeTb68xwkQNfXiZ6"
+              "url": "https://chat.whatsapp.com/ChW5uyOeTb68xwkQNfXiZ6",
+              "label": "التنقيب في البيانات"
             }
           ]
         },
@@ -1523,7 +1592,7 @@
             {
               "kind": "whatsapp",
               "url": "https://chat.whatsapp.com/GGzLbhClc3e6ZQPd4rtHLd",
-              "label": "مسار تعلم الآلة"
+              "label": "استرجاع المعلومات"
             }
           ]
         },
@@ -1533,7 +1602,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/GTKIVVmr5ZWJiO7Sa2LeWu"
+              "url": "https://chat.whatsapp.com/GTKIVVmr5ZWJiO7Sa2LeWu",
+              "label": "هندسة البرمجيات 2"
             }
           ]
         },
@@ -1543,7 +1613,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/EX33ohylofgAGCDpCmZvFd"
+              "url": "https://chat.whatsapp.com/EX33ohylofgAGCDpCmZvFd",
+              "label": "جودة البرمجيات"
             }
           ]
         },
@@ -1553,7 +1624,8 @@
           "links": [
             {
               "kind": "whatsapp",
-              "url": "https://chat.whatsapp.com/DObGHbBugrZ2c3UfB6MsV7"
+              "url": "https://chat.whatsapp.com/DObGHbBugrZ2c3UfB6MsV7",
+              "label": "الويب الدلالي"
             }
           ]
         }
