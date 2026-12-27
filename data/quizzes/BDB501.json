@@ -3118,23 +3118,14 @@
    "text": "لتكن قاعدة بيانات الموظف في الشكل السابق. ماهي المفاتيح الأساسية Primary keys المناسبة؟",
    "images": [
     {
-     "image": "images/bdb501-h-ch2_10-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bdb501-h-ch2_10-n1.png",
+     "alt": "employee (person_name, street, city)\nworks (person_name, company_name, salary)\ncompany (company_name, city)"
     }
    ],
    "choices": [
-    {
-     "image": "images/bdb501-h-ch2_10-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bdb501-h-ch2_10-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bdb501-h-ch2_10-C.png",
-     "alt": "الخيار C"
-    }
+    "employee[person_name, street], works[person_name, company_name], company[person_name])",
+    "(employee[person_name], works[person_name], company[company_name]",
+    "(employee[person_name,city], works[company_name], company[city])"
    ],
    "answer": 1,
    "topic": "CH2"
@@ -3193,22 +3184,23 @@
    "text": "سؤال 15 – الفقرة 1:\nلتكن قاعدة بيانات الموظف في الشكل ‎(17-2)‎. أعط تعبيراً في الجبر العلائقي للتعبير عن كلٍّ من الاستعلامات التالية:\nابحث عن اسم كل موظف يعيش في مدينة \"Miami\"",
    "images": [
     {
-     "image": "images/bdb501-h-ch2_15a-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bdb501-h-ch2_15a-n1.png",
+     "alt": "employee (person_name, street, city)\nworks (person_name, company_name, salary)\ncompany (company_name, city)"
     }
    ],
    "choices": [
     {
-     "image": "images/bdb501-h-ch2_15a-A.png",
-     "alt": "الخيار A"
+     "image": "images/bdb501-h-ch2_15a-n2.png",
+     "alt": "Π person_name (σ city = Miami (employee))"
     },
     {
-     "image": "images/bdb501-h-ch2_15a-B.png",
-     "alt": "الخيار B"
+     "image": "images/bdb501-h-ch2_15a-n3.png",
+     "alt": "Π employee (σ person_name (Miami))"
     }
    ],
    "answer": 0,
-   "topic": "CH2"
+   "topic": "CH2",
+   "fixedOrder": true
   },
   {
    "id": "bdb501-h-ch2_15b",
@@ -3216,19 +3208,13 @@
    "text": "سؤال 15 – الفقرة 2:\nلتكن قاعدة بيانات الموظف في الشكل ‎(17-2)‎. أعط تعبيراً في الجبر العلائقي للتعبير عن كلٍّ من الاستعلامات التالية:\nابحث عن اسم كل موظف يزيد راتبه عن 100000 دولار",
    "images": [
     {
-     "image": "images/bdb501-h-ch2_15b-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bdb501-h-ch2_15b-n1.png",
+     "alt": "employee (person_name, street, city)\nworks (person_name, company_name, salary)\ncompany (company_name, city)"
     }
    ],
    "choices": [
-    {
-     "image": "images/bdb501-h-ch2_15b-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bdb501-h-ch2_15b-B.png",
-     "alt": "الخيار B"
-    }
+    "σ person_name(Π salary > 100000(employee ⋈ works))",
+    "Π person_name(σ salary > 100000(employee ⋈ works))"
    ],
    "answer": 1,
    "topic": "CH2"
@@ -3239,19 +3225,13 @@
    "text": "سؤال 15 – الفقرة 3:\nلتكن قاعدة بيانات الموظف في الشكل ‎(17-2)‎. أعط تعبيراً في الجبر العلائقي للتعبير عن كلٍّ من الاستعلامات التالية:\nابحث عن اسم كل موظف يعيش في مدينة \"Miami\" ويبلغ راتبه أكثر من 100000",
    "images": [
     {
-     "image": "images/bdb501-h-ch2_15c-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bdb501-h-ch2_15c-n1.png",
+     "alt": "employee (person_name, street, city)\nworks (person_name, company_name, salary)\ncompany (company_name, city)"
     }
    ],
    "choices": [
-    {
-     "image": "images/bdb501-h-ch2_15c-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bdb501-h-ch2_15c-B.png",
-     "alt": "الخيار B"
-    }
+    "Π city = Miami ∧ salary > 100000 (σ person_name(employee ⋈ works))",
+    "Π person_name(σ city = Miami ∧ salary > 100000(employee ⋈ works))"
    ],
    "answer": 1,
    "topic": "CH2"
@@ -3262,19 +3242,13 @@
    "text": "سؤال 16 – الفقرة 1:\nلتكن قاعدة بيانات البنك في الشكل التالي. أعط تعبيراً في الجبر العلائقي لكل من الاستعلامات التالية:\nابحث عن اسم كل فرع في \"Chicago\"",
    "images": [
     {
-     "image": "images/bdb501-h-ch2_16a-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bdb501-h-ch2_16a-n1.png",
+     "alt": "branch(branch_name, branch_city, assets)\ncustomer (ID, customer_name, customer_street, customer_city)\nloan (loan_number, branch_name, amount)\nborrower (ID, loan_number)\naccount (account_number, branch_name, balance)\ndepositor (ID, account_number)"
     }
    ],
    "choices": [
-    {
-     "image": "images/bdb501-h-ch2_16a-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bdb501-h-ch2_16a-B.png",
-     "alt": "الخيار B"
-    }
+    "σ branch_name(Π branch_city = \"Chicago\"(branch))",
+    "Π branch_name(σ branch_city = \"Chicago\"(branch))"
    ],
    "answer": 1,
    "topic": "CH2"

@@ -1417,185 +1417,132 @@
   {
    "id": "bcm601-h-pr1",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr1-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\n‎E → TE′‎\nE′ → +TE′|ε\n‎T → FT′‎\nT′ → *FT′|ε\nF → (E)| Id\nحيث مجموعة الرموز المنتهية هي Terminals = {Id, +, *, (, )}، ورمز البداية هو E أوجد Follow(F)",
    "choices": [
-    "الإجابة a",
-    "الإجابة b",
-    "الإجابة c",
-    "الإجابة d"
+    "{ ( , $ }",
+    "{ ( , Id }",
+    "{ + , Id }",
+    "{ * , + , ) , $ }"
    ],
    "answer": 3,
-   "why": {
-    "image": "images/bcm601-h-pr1-why.png",
-    "alt": "الملاحظة / الحل من الملف الأصلي"
-   },
+   "why": "الرمز F يليه ‎T′‎ في القاعدتين ‎T → FT′‎ و ‎T′ → *FT′‎، ومنه نأخذ First(T′) دون ε أي *، ولأن ‎T′‎ يمكن أن يكون ε نضيف ‎Follow(T) = { + , ) , $ }‎.‏",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr2",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr2-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\nS → aAB|bA|ε\nA → aAb|ε\nB → bB|c\nحيث مجموعة الرموز المنتهية هي Terminals = {a, b, c}، ورمز البداية هو S عندئذ Follow(B) هو:",
    "choices": [
-    "الإجابة a",
-    "الإجابة b",
-    "الإجابة c",
-    "الإجابة d"
+    "{ b , c }",
+    "{ ε }",
+    "{ b , c , $ }",
+    "{ $ }"
    ],
    "answer": 3,
-   "why": {
-    "image": "images/bcm601-h-pr2-why.png",
-    "alt": "الملاحظة / الحل من الملف الأصلي"
-   },
+   "why": "الرمز B لا يظهر إلا في آخر القاعدتين S → aAB و B → bB، فمجموعة Follow(B) هي Follow(S)، و S رمز البداية ولا يظهر في يمين أي قاعدة، أي { $ }.",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr3",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr3-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\nA → BCD\nB → b|ε\nC → cd|ε\nD → e|ε\nحيث مجموعة الرموز المنتهية هي Terminals = {b, c, d, e}، ورمز البداية هو A عندئذ First (B) هو:",
    "choices": [
-    "الإجابة a",
-    "الإجابة b",
-    "الإجابة c",
-    "الإجابة d"
+    "{ C , B , e }",
+    "{ ε }",
+    "{ b , ε }",
+    "{ b }"
    ],
    "answer": 2,
-   "why": {
-    "image": "images/bcm601-h-pr3-why.png",
-    "alt": "الملاحظة / الحل من الملف الأصلي"
-   },
+   "why": "للرمز B قاعدتان: B → b تعطي b، و B → ε تعطي ε، فمجموعة First(B) تضم الاثنين.",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr4",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr4-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\nA → CB\nB → +CB | ε\nC → ED\nD → *ED | ε\nE → (A) | id\nحيث مجموعة الرموز المنتهية هي Terminals = { id , + , * , ( , ) }، ورمز البداية هو A، أي من الخيارات التالية صحيح:",
    "choices": [
-    "الإجابة a",
-    "الإجابة b",
-    "الإجابة c",
-    "الإجابة d"
+    "First(B) = First(A)",
+    "First(B) = Follow(B)",
+    "Follow(C) = Follow(D)",
+    "First(B) = Follow(E)",
+    "None of the answers"
    ],
    "answer": 2,
-   "why": {
-    "image": "images/bcm601-h-pr4-why.png",
-    "alt": "الملاحظة / الحل من الملف الأصلي"
-   },
+   "why": "من القاعدة C → ED يظهر D في آخر قاعدة C، فيأخذ Follow(C) كلها، ولا يضاف إليه غيرها، والنتيجة ‎{ + , ) , $ }‎ للاثنين. أما First(B) = { + , ε } فتختلف عن بقية المجموعات المذكورة.",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr5",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr5-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\nA → CB\nB → pCB | ε\nC → ED\nD → mED | ε\nE → aAb | x\nحيث مجموعة الرموز المنتهية هي Terminals = {a, b, m, p, x}، ورمز البداية هو A، أي من الخيارات التالية صحيح:",
    "choices": [
-    "الإجابة a",
-    "الإجابة b",
-    "الإجابة c",
-    "الإجابة d",
-    "الإجابة e (None of the answers)"
+    "Follow(B) = First(A)",
+    "Follow(B) = Follow(A)",
+    "Follow(B) = Follow(E)",
+    "Follow(B) = First(E)",
+    "None of the answers"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcm601-h-pr5-why.png",
-    "alt": "الملاحظة / الحل من الملف الأصلي"
-   },
+   "why": "الرمز B يظهر في آخر القاعدتين A → CB و B → pCB، فمجموعة Follow(B) هي Follow(A) = { b , $ }. أما First(A) و First(E) فتساويان { a , x }، و Follow(E) هي ‎{ m , p , b , $ }‎.‏",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr6",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr6-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\nS → ABt\nA → dB\nA → aS\nA → c\nB → AS\nB → b\nحيث مجموعة الرموز المنتهية هي Terminals = { a, b, c, t}، أي من الخيارات التالية صحيح:",
    "choices": [
-    "الإجابة a",
-    "الإجابة b",
-    "الإجابة c",
-    "الإجابة d",
-    "الإجابة e (None of the answers)"
+    "First(S) = Follow(S)",
+    "First(S) = Follow(B)",
+    "First(A) = Follow(A)",
+    "First(S) = First(A)",
+    "None of the answers"
    ],
    "answer": 3,
-   "why": {
-    "image": "images/bcm601-h-pr6-why.png",
-    "alt": "الملاحظة / الحل من الملف الأصلي"
-   },
+   "why": "القاعدة الوحيدة للرمز S تبدأ بالرمز A، و A لا يعطي ε، فتكون First(S) = First(A) = { a , c , d }.",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr7",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr7-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\nS → aB | bA\nA → a | aS | bAA\nB → b | bS | aBB\nحيث مجموعة الرموز المنتهية هي Terminals = { a , b }، أي من الخيارات التالية صحيح:",
    "choices": [
-    "الإجابة a",
-    "الإجابة b",
-    "الإجابة c",
-    "الإجابة d",
-    "الإجابة e (None of the answers)"
+    "First(S) = Follow(S)",
+    "First(S) = Follow(A)",
+    "First(A) = Follow(A)",
+    "First(S) = First(A)",
+    "None of the answers"
    ],
    "answer": 3,
-   "why": {
-    "image": "images/bcm601-h-pr7-why.png",
-    "alt": "الملاحظة / الحل من الملف الأصلي"
-   },
+   "why": "قواعد كل من S و A تبدأ بالرمزين a و b، فتكون First(S) = First(A) = { a , b }. أما مجموعات Follow فتضم $ أيضاً لأن S رمز البداية، فلا تساوي أي مجموعة First.",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr8",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr8-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\nS → E\nE → id ( E )\nE → ( E ; E )\nE → ( E )\nE → id\nحيث مجموعة الرموز المنتهية هي Terminals = { id , ; , ( , ) }، ورمز البداية هو A، أي من الخيارات التالية صحيح:",
    "choices": [
-    "الإجابة a",
-    "الإجابة b",
-    "الإجابة c",
-    "الإجابة d",
-    "الإجابة e (None of the answers)"
+    "First(S) = First(E)",
+    "First(S) = Follow(S)",
+    "First(S) = Follow(E)",
+    "Follow(S) = Follow(E)",
+    "None of the answers"
    ],
    "answer": 0,
-   "why": {
-    "image": "images/bcm601-h-pr8-why.png",
-    "alt": "الملاحظة / الحل من الملف الأصلي"
-   },
+   "why": "القاعدة الوحيدة للرمز S هي S → E، فتكون First(S) = First(E) = { ( , id }. أما ‎Follow(S) = { $ }‎ و ‎Follow(E) = { ; , ) , $ }‎ فمختلفتان.",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr9",
    "kind": "single",
-   "text": "أي من الخيارات التالية يمثل قيمتي First وFollow الصحيحتين؟",
-   "images": [
-    {
-     "image": "images/bcm601-h-pr9-1.png",
-     "alt": "صورة مرافقة للسؤال"
-    }
-   ],
+   "text": "لتكن لدينا القواعد التالية:\nS → Ba\nB → cP|bP|P|ε\nP → dS\nحيث مجموعة الرموز المنتهية هي Terminals = {a, b, c, d}، ورمز البداية هو S أوجد First , Follow\nأي من الخيارات التالية يمثل قيمتي First وFollow الصحيحتين؟",
    "choices": [
     "First(S) = {a} و ‎Follow(S) = {$}‎",
     "First(S) = {a,b,c,d} و Follow(S) = {a,$}",
@@ -1603,23 +1550,14 @@
     "First(S) = {a,b,c,d} و ‎Follow(S) = {$}‎"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcm601-h-pr9-why.png",
-    "alt": "السؤال والحل كما ورد في الملف الأصلي"
-   },
+   "why": "القاعدة S → Ba تأخذ First(B) دون ε وهي b و c و d، ثم تضيف a لأن B قد يكون ε. وللرمز S في الآخر من P → dS نأخذ Follow(P) = Follow(B) = { a }، ونضيف $ لأنه رمز البداية.",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr10",
    "kind": "single",
-   "text": "أي من الخيارات التالية يمثل قيمتي First وFollow الصحيحتين؟",
-   "images": [
-    {
-     "image": "images/bcm601-h-pr10-1.png",
-     "alt": "صورة مرافقة للسؤال"
-    }
-   ],
+   "text": "لتكن لدينا القواعد التالية:\nS → A\nA → xaAb\nA → aAcAb\nA → aAb\nA → x\nحيث مجموعة الرموز المنتهية هي Terminals = {a, b, c, x}، ورمز البداية هو S أوجد First , Follow\nأي من الخيارات التالية يمثل قيمتي First وFollow الصحيحتين؟",
    "choices": [
     "First(A) = {x,a} و Follow(A) = {b,c}",
     "First(A) = {x} و Follow(A) = {$,b}",
@@ -1627,124 +1565,112 @@
     "First(A) = {x,a,b} و Follow(A) = {$,c}"
    ],
    "answer": 2,
-   "why": {
-    "image": "images/bcm601-h-pr10-why.png",
-    "alt": "السؤال والحل كما ورد في الملف الأصلي"
-   },
+   "why": "قواعد A تبدأ إما بالرمز x أو بالرمز a فقط. وفي يمين القواعد يأتي بعد A الرمزان b و c، ومن S → A نضيف ‎Follow(S) = { $ }‎.‏",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr11",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr11-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\nS → aAB|bA|ε\nA → aAb|ε\nB → bB|c\nحيث مجموعة الرموز المنتهية هي Terminals = {a, b, c}، ورمز البداية هو S عندئذ السطر الموافق لـ S في جدول التغطية LL(1) (LL(1)parsing table) هو:",
    "choices": [
     {
-     "image": "images/bcm601-h-pr11-A.png",
-     "alt": "الخيار A"
+     "image": "images/bcm601-h-pr11-n1.png",
+     "alt": "السطر الموافق لـ S: تحت a: S → aAB، تحت b: S → bA"
     },
     {
-     "image": "images/bcm601-h-pr11-B.png",
-     "alt": "الخيار B"
+     "image": "images/bcm601-h-pr11-n2.png",
+     "alt": "السطر الموافق لـ S: تحت a: S → aAB، تحت b: S → bA، تحت ‎$: S → ε‎"
     },
     {
-     "image": "images/bcm601-h-pr11-C.png",
-     "alt": "الخيار C"
+     "image": "images/bcm601-h-pr11-n3.png",
+     "alt": "السطر الموافق لـ S: تحت ‎$: S → ε‎"
     },
     {
-     "image": "images/bcm601-h-pr11-D.png",
-     "alt": "الخيار D"
+     "image": "images/bcm601-h-pr11-n4.png",
+     "alt": "السطر الموافق لـ S: تحت a: A → aAB، تحت b: B → bB"
     }
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcm601-h-pr11-why.png",
-    "alt": "الملاحظة / الحل من الملف الأصلي"
-   },
+   "why": "القاعدة S → aAB توضع تحت a، والقاعدة S → bA تحت b. أما S → ε فتوضع تحت رموز Follow(S) وهي $ فقط.",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr12",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr12-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\nA → BCD\nB → b|ε\nC → cd|ε\nD → e|ε\nحيث مجموعة الرموز المنتهية هي Terminals = {b, c, d, e}، ورمز البداية هو A عندئذ السطر الموافق لـ B في جدول التغطية LL(1) (LL(1)parsing table) هو:",
    "choices": [
     {
-     "image": "images/bcm601-h-pr12-A.png",
-     "alt": "الخيار A"
+     "image": "images/bcm601-h-pr12-n1.png",
+     "alt": "السطر الموافق لـ B: تحت b: B → ε، تحت c: B → b، تحت e: B → b، تحت ‎$: B → b‎"
     },
     {
-     "image": "images/bcm601-h-pr12-B.png",
-     "alt": "الخيار B"
+     "image": "images/bcm601-h-pr12-n2.png",
+     "alt": "السطر الموافق لـ B: تحت b: B → ε، تحت c: B → b، تحت e: B → b"
     },
     {
-     "image": "images/bcm601-h-pr12-C.png",
-     "alt": "الخيار C"
+     "image": "images/bcm601-h-pr12-n3.png",
+     "alt": "السطر الموافق لـ B: تحت b: B → b، تحت c: B → ε، تحت e: B → ε، تحت ‎$: B → ε‎"
     },
     {
-     "image": "images/bcm601-h-pr12-D.png",
-     "alt": "الخيار D"
+     "image": "images/bcm601-h-pr12-n4.png",
+     "alt": "السطر الموافق لـ B: تحت b: B → ε، تحت c: B → ε، تحت e: A → ε"
     }
    ],
    "answer": 2,
-   "why": {
-    "image": "images/bcm601-h-pr12-why.png",
-    "alt": "الملاحظة / الحل من الملف الأصلي"
-   },
+   "why": "القاعدة B → b توضع تحت b. والقاعدة B → ε توضع تحت رموز Follow(B)، وهي c و e و $ لأن C و D قد يكونان ε.",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr13",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr13-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\n‎E → TE′‎\nE′ → +TE′|ε\n‎T → FT′‎\nT′ → *FT′|ε\nF → (E)| Id\nحيث مجموعة الرموز المنتهية هي Terminals = {Id, +, *, (, )}، ورمز البداية هو E عندئذ السطر الموافق لـ ‎T'‎ في جدول التغطية LL(1) (LL(1)parsing table) هو:",
    "choices": [
     {
-     "image": "images/bcm601-h-pr13-A.png",
-     "alt": "الخيار A"
+     "image": "images/bcm601-h-pr13-n1.png",
+     "alt": "السطر الموافق لـ ‎T'‎: تحت Id: T' → ε، تحت ‎*: T' → ε‎، تحت (: T' → ε، تحت ): T' → ε"
     },
     {
-     "image": "images/bcm601-h-pr13-B.png",
-     "alt": "الخيار B"
+     "image": "images/bcm601-h-pr13-n2.png",
+     "alt": "السطر الموافق لـ ‎T'‎: تحت ‎+: T' → ε‎، تحت ‎*: T' → ε‎، تحت ‎(‎:‏ T' → F، تحت ‎$: T' → ε‎"
     },
     {
-     "image": "images/bcm601-h-pr13-C.png",
-     "alt": "الخيار C"
+     "image": "images/bcm601-h-pr13-n3.png",
+     "alt": "السطر الموافق لـ ‎T'‎: تحت Id: T' → ε، تحت ‎+: T' → FT‎، تحت ‎(‎:‏ T' → ε، تحت ‎$: T' → ε‎"
     },
     {
-     "image": "images/bcm601-h-pr13-D.png",
-     "alt": "الخيار D"
+     "image": "images/bcm601-h-pr13-n4.png",
+     "alt": "السطر الموافق لـ ‎T'‎: تحت ‎+: T' → ε‎، تحت ‎*: T' → *FT'‎، تحت ‎)‎:‏ T' → ε، تحت ‎$: T' → ε‎"
     }
    ],
    "answer": 3,
-   "why": {
-    "image": "images/bcm601-h-pr13-why.png",
-    "alt": "الحل التفصيلي"
-   },
+   "why": "القاعدة ‎T′ → *FT′‎ توضع تحت *. والقاعدة T′ → ε توضع تحت رموز Follow(T′) وهي + و ‎)‎ و $.",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr14",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr14-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\nA → A + B | B\nB → int | (A)\nعند إزالة العودية اليسارية تصبح القواعد:",
    "choices": [
-    "الإجابة a",
-    "الإجابة b",
-    "الإجابة c",
-    "الإجابة d"
+    {
+     "image": "images/bcm601-h-pr14-n1.png",
+     "alt": "A → BA′، A′ → +BA′ | ε، B → int | (A)"
+    },
+    {
+     "image": "images/bcm601-h-pr14-n2.png",
+     "alt": "A → BA′، A′ → +BA | ε، B → int(A)"
+    },
+    {
+     "image": "images/bcm601-h-pr14-n3.png",
+     "alt": "A → BA، A′ → +A′ | ε، B → int(A)"
+    },
+    {
+     "image": "images/bcm601-h-pr14-n4.png",
+     "alt": "A → BA، A′ → +BA، B → int(A)"
+    }
    ],
    "answer": 0,
    "topic": "التمارين العملية",
@@ -1753,10 +1679,7 @@
   {
    "id": "bcm601-h-pr15",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr15-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "يحوي النحو الصرفي التالي عودية يسارية:\nS → ScA | B\nA → Aa | ε\nB → Bb | d | e\nيمثل النحو التالي النحو المكافئ للنحو السابق بعد حذف العودية اليسارية:\n‎S → BS′‎\nS′ → cAS′ | ε\n‎A → A′‎\nA′ → aA′ | ε\n‎B → dB′ | eB′‎\nB′ → bB′ | ε",
    "choices": [
     "صح",
     "خطأ"
@@ -1768,38 +1691,33 @@
   {
    "id": "bcm601-h-pr16",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr16-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "يحوي النحو الصرفي التالي عودية يسارية:\nS → Aa | b\nA → Ac | Sd | ε\nأي من الخيارات التالية تمثل النحو المكافئ للنحو السابق بعد حذف العودية اليسارية:",
    "choices": [
     {
-     "image": "images/bcm601-h-pr16-A.png",
-     "alt": "الخيار A"
+     "image": "images/bcm601-h-pr16-n1.png",
+     "alt": "S → Aa | b، A → bdA′ | A′،‏ ‎A′ → cA′ | adA′‎"
     },
     {
-     "image": "images/bcm601-h-pr16-B.png",
-     "alt": "الخيار B"
+     "image": "images/bcm601-h-pr16-n2.png",
+     "alt": "S → Aa | b، A → bdA | A، A′ → cA | adA"
     },
     {
-     "image": "images/bcm601-h-pr16-C.png",
-     "alt": "الخيار C"
+     "image": "images/bcm601-h-pr16-n3.png",
+     "alt": "S → Aa | b، A → bdA′ | A′، A′ → cA′ | adA′ | ε"
     },
     {
-     "image": "images/bcm601-h-pr16-D.png",
-     "alt": "الخيار D"
+     "image": "images/bcm601-h-pr16-n4.png",
+     "alt": "S → Aa | b، A → bdA′ | A′، A′ → cA | adA | ε"
     }
    ],
    "answer": 2,
-   "topic": "التمارين العملية"
+   "topic": "التمارين العملية",
+   "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr17",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr17-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد الصرفية التالية، والمطلوب حساب المعاملات اليسارية المشتركة:\nE → T + E | T\nT → int * T | int | (E)\nهل حساب المعاملات اليسارية التالي صحيح للقواعد السابقة أم خاطئ؟\nE → TX\nT → (E) | intY\nX → +E | ε\nY → *T | ε",
    "choices": [
     "صحيح",
     "خاطئ"
@@ -1811,15 +1729,24 @@
   {
    "id": "bcm601-h-pr19",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr19-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية:\nE → int | int + E | int − E | E − (E)\nحيث مجموعة الرموز المنتهية هي Terminals = { int , + , − , ( , ) }، ورمز البداية هو E عند إزالة المعاملات اليسارية المشتركة (Left Factoring)، تنتج القواعد التالية:",
    "choices": [
-    "الإجابة a",
-    "الإجابة b",
-    "الإجابة c",
-    "الإجابة d"
+    {
+     "image": "images/bcm601-h-pr19-n1.png",
+     "alt": "E → int | E′ | E-(E)، E′ → int+E | int-E"
+    },
+    {
+     "image": "images/bcm601-h-pr19-n2.png",
+     "alt": "E → E′ | E′+E | E′-E | E′-(E′)، E′ → ε | int | E"
+    },
+    {
+     "image": "images/bcm601-h-pr19-n3.png",
+     "alt": "E → int | int E′ | E-(E)، E′ → +E | -E"
+    },
+    {
+     "image": "images/bcm601-h-pr19-n4.png",
+     "alt": "E → int E′ | E-(E)، E′ → ε | +E | -E"
+    }
    ],
    "answer": 3,
    "topic": "التمارين العملية",
@@ -1828,29 +1755,20 @@
   {
    "id": "bcm601-h-pr21",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr21-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ليكن لدينا النحو الصرفي التالي التالية:\nG = ({a, b, c}, {S, T}, S, P)\nP: S ==> aTb| c\nT ==> cSS| S\nتكون شجرة الاشتقاق الناجمة عن الاشتقاق اليساري للكلمة (accacbb) هي الشجرة التالية\nS ==> aTb ==> acSSb ==> acSaTbb ==> acSaSbb ==> acSacbb ==> accacbb",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcm601-h-pr21-why.png",
-    "alt": "تصحيح من الملف الأصلي"
-   },
+   "why": "الاشتقاق المعطى يستبدل في كل خطوة الرمز S الأيمن أولاً، فهو اشتقاق يميني. الاشتقاق اليساري يبدأ من الرمز الأيسر:\nS ==> aTb ==> acSSb ==> accSb ==> accaTbb ==> accaSbb ==> accacbb",
    "topic": "التمارين العملية",
    "fixedOrder": true
   },
   {
    "id": "bcm601-h-pr22",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr22-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القاعدة S → aSbS | c ولنأخذ الجملة: u = aaacbaacbcbcbcbacbc، بالاعتماد على مبدأ التحليل الصاعد ستكون الجملة السابقة صحيحة.",
    "choices": [
     "صح",
     "خطأ"
@@ -1862,10 +1780,7 @@
   {
    "id": "bcm601-h-pr23",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr23-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القاعدة التالية، حيث يعبر S عن رمز البداية وحيث T رمز ونريد تحليل الكلمة W = accbbadbc باستخدام تحليل النازل هل هذه الجملة صحيحة أم خاطئة؟\nS → aSbT|cT|d\nT → aT|bS|c",
    "choices": [
     "صحيحة",
     "خاطئة"
@@ -1877,10 +1792,7 @@
   {
    "id": "bcm601-h-pr25",
    "kind": "single",
-   "text": {
-    "image": "images/bcm601-h-pr25-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا القواعد التالية\nE → T | T + E\nT → int | int * E\nحيث مجموعة الرموز المنتهية هي Terminals = { + , * , int }، ورمز البداية هو E القواعد السابقة غامضة",
    "choices": [
     "صح",
     "خطأ"

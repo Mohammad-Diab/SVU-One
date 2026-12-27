@@ -758,10 +758,7 @@
   {
    "id": "bai501-h-chx1_23",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-chx1_23-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لدينا الصيغة التالية ما نوع هذه الصيغة:\n‎(P ∪ Q) ∪ (¬P ∩ ¬Q)‎",
    "choices": [
     "valid",
     "Has 2 models",
@@ -774,10 +771,7 @@
   {
    "id": "bai501-h-chx1_24",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-chx1_24-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لدينا الصيغة التالية ما نوع هذه الصيغة:\n‎(P ⇒ Q) ∪ (Q ⇒ P)‎",
    "choices": [
     "الصيغة صالحة (valid) وقابلة للتحقق (Satisfiable)",
     "الصيغة غير صالحة (invalid) وغير قابلة للتحقق (Unsatisfiable)"
@@ -788,13 +782,10 @@
   {
    "id": "bai501-h-chx1_25",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-chx1_25-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لدينا الصيغة التالية هي صيغة صالحة (valid).\n‎(P ⇒ r) ⇒ (¬P ∪ r)‎",
    "choices": [
     "True",
-    "Flase"
+    "False"
    ],
    "answer": 0,
    "topic": "CH1 – أسئلة امتحانية هامة",
@@ -819,10 +810,7 @@
   {
    "id": "bai501-h-chx1_33",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-chx1_33-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "الصيغة التالية هي صيغة صالحة (Valid):\n‎(P → Q) → (¬P → ¬Q)‎",
    "choices": [
     "True/Yes",
     "False/NO",
@@ -886,10 +874,13 @@
   {
    "id": "bai501-h-chx2_31",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-chx2_31-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "الصيغة التالية هي صيغة صالحة valid.",
+   "images": [
+    {
+     "image": "images/bai501-h-chx2_31-n1.png",
+     "alt": "∀x,y (p(x,y) → (p(y,x) → ∀z p(z,z)))"
+    }
+   ],
    "choices": [
     "True",
     "False"

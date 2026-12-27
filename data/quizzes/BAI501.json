@@ -3206,27 +3206,18 @@
   {
    "id": "bai501-h-ch1_2",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch1_2-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "لتكن لدينا مجموعة الصيغ التالية:\nيمكن مما سبق برهان:",
+   "images": [
     {
-     "image": "images/bai501-h-ch1_2-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch1_2-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch1_2-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch1_2-D.png",
-     "alt": "الخيار D"
+     "image": "images/bai501-h-ch1_2-n1.png",
+     "alt": "P ⇒ (R ∪ S); ¬P ⇒ (R ∪ S); ¬S; (R ∪ U) ⇒ Q"
     }
+   ],
+   "choices": [
+    "Q",
+    "¬Q",
+    "S",
+    "لا يوجد خيار صحيح"
    ],
    "answer": 0,
    "topic": "CH1"
@@ -3234,27 +3225,18 @@
   {
    "id": "bai501-h-ch1_5",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch1_5-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "الشكل النظامي للصيغة التالية:",
+   "images": [
     {
-     "image": "images/bai501-h-ch1_5-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch1_5-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch1_5-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch1_5-D.png",
-     "alt": "الخيار D"
+     "image": "images/bai501-h-ch1_5-n1.png",
+     "alt": "¬((Smoke ⇒ Fire) ⇒ ((Smoke ∩ Heat) ⇒ Fire))"
     }
+   ],
+   "choices": [
+    "True",
+    "False",
+    "Smoke ∪ Fire",
+    "غير ذلك"
    ],
    "answer": 1,
    "topic": "CH1"
@@ -3285,32 +3267,24 @@
     }
    ],
    "answer": 0,
-   "topic": "CH1"
+   "topic": "CH1",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch1_11",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch1_11-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "ليكن لدينا الصيغ التالية:\nوالحقائق: {A, F}\nما سيكون ترتيب القواعد المنفذة عند تطبيق استراتيجية السلسلة الخلفية للوصول للهدف H :",
+   "images": [
     {
-     "image": "images/bai501-h-ch1_11-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch1_11-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch1_11-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch1_11-D.png",
-     "alt": "الخيار D"
+     "image": "images/bai501-h-ch1_11-n1.png",
+     "alt": "Rule 1: IF A & B & C THEN D; Rule 2: IF D & F THEN G; Rule 3: IF E THEN F; Rule 4: IF F THEN B; Rule 5: IF B THEN C; Rule 6: IF G THEN H; Rule 7: IF I THEN J; Rule 8: IF A & F THEN H"
     }
+   ],
+   "choices": [
+    "4, 5, 1, 2, 6",
+    "4, 5, 2, 1, 6",
+    "4, 5, 6, 2, 1",
+    "غير ذلك"
    ],
    "answer": 0,
    "topic": "CH1"
@@ -3318,10 +3292,13 @@
   {
    "id": "bai501-h-ch1_12",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch1_12-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن مجموعة القواعد التالية:\nوحيث الحقيقة الوحيدة الصحيحة هي A . والهدف هو F\nفي استراتيجية السلسلة الأمامية تكون عدد الحلقات cycles للوصول للهدف:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch1_12-n1.png",
+     "alt": "R1: A → B; R2: A → C; R3: B → C; R4: C → D; R5: D → E; R6: G → F; R7: E → F; R8: H → G"
+    }
+   ],
    "choices": [
     "3",
     "4",
@@ -3334,10 +3311,13 @@
   {
    "id": "bai501-h-ch1_13",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch1_13-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن مجموعة القواعد التالية:\nوحيث الحقيقة الوحيدة الصحيحة هي A . والهدف هو F\nفي استراتيجية السلسلة الخلفية يكون عدد القواعد المنفذة Fired للوصول للهدف:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch1_13-n1.png",
+     "alt": "R1: A → B; R2: A → C; R3: B → C; R4: C → D; R5: D → E; R6: G → F; R7: E → F; R8: H → G"
+    }
+   ],
    "choices": [
     "3",
     "4",
@@ -3368,22 +3348,10 @@
    "kind": "single",
    "text": "حدد الصيغة الصالحة (Valid) فيما يلي:",
    "choices": [
-    {
-     "image": "images/bai501-h-ch1_15-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch1_15-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch1_15-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch1_15-D.png",
-     "alt": "الخيار D"
-    }
+    "((P → Q) ∩ (Q → R)) → (P → R)",
+    "(P → Q) → (¬P → ¬Q)",
+    "(P ∪ (¬P ∪ ¬Q)) → P",
+    "((P → R) ∪ (Q → R)) → ((P ∪ Q) → R)"
    ],
    "answer": 0,
    "topic": "CH1",
@@ -3392,10 +3360,7 @@
   {
    "id": "bai501-h-ch1_17",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch1_17-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ليكن لدينا الصيغة التالية:\n‎(p ⇔ q) ⇒ (¬p ∩ r)‎\nتكون هذه الصيغة خاطئة (False) في جدول الحقيقة:",
    "choices": [
     "مرة واحدة",
     "مرتان",
@@ -3408,27 +3373,12 @@
   {
    "id": "bai501-h-ch1_18",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch1_18-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ما هو الشكل النظامي للصيغة التالية:\n‎(p ⇒ q) ⇔ (p ⇒ r)‎",
    "choices": [
-    {
-     "image": "images/bai501-h-ch1_18-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch1_18-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch1_18-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch1_18-D.png",
-     "alt": "الخيار D"
-    }
+    "(¬q ∪ ¬p ∪ r) ∩ (¬r ∪ ¬p ∪ q)",
+    "True",
+    "False",
+    "لا يوجد إجابة صحيحة"
    ],
    "answer": 0,
    "topic": "CH1"
@@ -3438,119 +3388,74 @@
    "kind": "single",
    "text": "أي مما يلي هو نمذجة للحقيقة التالية: John has exactly one brother",
    "choices": [
-    {
-     "image": "images/bai501-h-ch1_19-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch1_19-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch1_19-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch1_19-D.png",
-     "alt": "الخيار D"
-    }
+    "∃x,y brother(John,x) ∩ brother(John,y) ∩ x = y",
+    "∃x brother(John,x) ⇒ ∀y(brother(John,y) ⇒ x = y)",
+    "∃x brother(John,x) ⇒ ∀y(brother(John,y) ∩ x = y)",
+    "غير ذلك"
    ],
    "answer": 3,
-   "why": {
-    "image": "images/bai501-h-ch1_19-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "النمذجة الصحيحة للعبارة السابقة:\n‎∃x brother(John,x) ∩ ∀y(brother(John,y) ⇒ x = y)‎\nأي يوجد أخ، وكل أخ هو نفسه. الخيار الأول يقول إن له أخا واحدا على الأقل، والخياران الثاني والثالث يربطان الجزأين باقتضاء بدل «و».",
    "topic": "CH1",
    "fixedOrder": true
   },
   {
    "id": "bai501-h-ch1_20",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch1_20-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "الصيغة التالية:\n‎((P ⇒ Q) ∩ Q) ⇒ P‎",
    "choices": [
-    {
-     "image": "images/bai501-h-ch1_20-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch1_20-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch1_20-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch1_20-D.png",
-     "alt": "الخيار D"
-    }
+    "قابلة للتحقيق satisfiable",
+    "غير قابلة للتحقيق unsatisfiable",
+    "صالحة valid",
+    "ولا خيار مما سبق"
    ],
    "answer": 0,
-   "topic": "CH1"
+   "topic": "CH1",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch1_21",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch1_21-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "الشكل النظامي للصيغة التالية:",
+   "images": [
     {
-     "image": "images/bai501-h-ch1_21-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch1_21-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch1_21-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch1_21-D.png",
-     "alt": "الخيار D"
+     "image": "images/bai501-h-ch1_21-n1.png",
+     "alt": "¬(¬((P ⇒ Q) ⇒ (P ⇒ R)) ⇒ ¬(P ⇒ (Q ⇒ R)))"
     }
    ],
+   "choices": [
+    "False",
+    "True",
+    "P ∪ Q",
+    "ولا خيار مما سبق"
+   ],
    "answer": 0,
-   "topic": "CH1"
+   "topic": "CH1",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch1_22",
    "kind": "single",
    "text": "ليكن لدينا المعارف التالية If it is raining, then the temperature is above freezing, and if it is above freezing in some place and the other place is warmer, then it is also above freezing there. It is raining in Moscow. The weather in London is warmer than in Moscow. It is warmer in Rome than in London. يمكن من هذه القواعد برهان:",
    "choices": [
-    {
-     "image": "images/bai501-h-ch1_22-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch1_22-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch1_22-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch1_22-D.png",
-     "alt": "الخيار D"
-    }
+    "It is above freezing in Rome",
+    "It is above freezing in London",
+    "It is above freezing in Moscow",
+    "كل ما سبق"
    ],
    "answer": 3,
-   "topic": "CH1"
+   "topic": "CH1",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch2_1",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch2_1-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ليكن لدينا:\nحدد العبارة الخاطئة فيما يلي:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch2_1-n1.png",
+     "alt": "1- P(x,y,y), P(f(C),C,v); 2- P(x,f(x)), P(x,y), P(g(u),u); 3- P(a,X), P(Y,f(Y)); 4- Parents(x,father(x),mother(Bill)), Parents(Bill,father(y),z)"
+    }
+   ],
    "choices": [
     "الفقرتان في (1) قابلتان للتوحيد",
     "الفقرات الثلاث في (2) قابلة للتوحيد",
@@ -3563,10 +3468,13 @@
   {
    "id": "bai501-h-ch2_3",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch2_3-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا مجموعة القواعد التالية:\nيمكن مما سبق برهان\n‎∀x ∀y R(x,y) ⇒ R(y,x)‎",
+   "images": [
+    {
+     "image": "images/bai501-h-ch2_3-n1.png",
+     "alt": "∀x ∀y ∀z (R(x,y) ∩ R(x,z)) ⇒ R(y,z); ∀x ∀y R(x,y) ⇒ ∃u(R(u,x) ∩ R(u,y))"
+    }
+   ],
    "choices": [
     "صح",
     "خطأ",
@@ -3579,10 +3487,13 @@
   {
    "id": "bai501-h-ch2_11",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch2_11-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "حدد عدد الحالات غير قابلة للتوحيد من الثنائيات الأربعة التالية:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch2_11-n1.png",
+     "alt": "p(g(y),x,f(g(y))) and p(z,h(z,w),f(w)); R(f(x),y) and R(z,g(w)); R(f(x),x) and R(y,g(y)); P[f(x),y,g(y)] and P[f(x),z,g(x)]"
+    }
+   ],
    "choices": [
     "0",
     "1",
@@ -3595,10 +3506,13 @@
   {
    "id": "bai501-h-ch2_16",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch2_16-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ليكن لدينا:\nv(x) : x is vegetarian (نباتي)\nm(y) : y is meat (لحم)\ne(x,y) : x eats y (يأكل)\nما هي الجمل المتكافئة فيما يلي؟",
+   "images": [
+    {
+     "image": "images/bai501-h-ch2_16-n1.png",
+     "alt": "A. ∀x v(x) ⇔ (∀y e(x,y) ⇒ ¬m(y)); B. ∀x v(x) ⇔ (¬(∃y m(y) ∩ e(x,y))); C. ∀x (∃y m(y) ∩ e(x,y)) ⇔ ¬v(x); D. ∀x (¬(∀y m(y) ⇒ ¬e(x,y))) ⇔ ¬v(x)"
+    }
+   ],
    "choices": [
     "A, B, C and D",
     "A and B only",
@@ -3612,10 +3526,13 @@
   {
    "id": "bai501-h-ch2_19",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch2_19-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ما عدد الأزواج الغير قابلة للتوحيد (unification) فيما يلي؟",
+   "images": [
+    {
+     "image": "images/bai501-h-ch2_19-n1.png",
+     "alt": "1) {P(x,f(y),z), P(g(a),f(w),u)}; 2) {P(x,f(x)), P(f(x),x)}; 3) {P(a,x), P(a,y)}; 4) {P(a,x), P(b,x)}; 5) {P(x), R(x)}; 6) {Q(h(x,y),w), Q(h(g(v),a),f(v))}"
+    }
+   ],
    "choices": [
     "1",
     "2",
@@ -3628,27 +3545,18 @@
   {
    "id": "bai501-h-ch2_21",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch2_21-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "لتكن الصيغة التالية:\nيكون الشكل النظامي للصيغة:",
+   "images": [
     {
-     "image": "images/bai501-h-ch2_21-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch2_21-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch2_21-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch2_21-D.png",
-     "alt": "الخيار D"
+     "image": "images/bai501-h-ch2_21-n1.png",
+     "alt": "∃z ∀y ∀x ∃y1 ∀x1 ((¬P(x,y) ∨ Q(y,z)) ∧ (R(x1,y1) ∨ Q(z,y1)))"
     }
+   ],
+   "choices": [
+    "((¬P(x,y) ∨ Q(y,c)) ∧ (R(x1,f(y,x)) ∨ Q(c,f(y,x))))",
+    "((¬P(x,y) ∨ Q(y,c1)) ∧ (R(x1,c2) ∨ Q(c1,c2)))",
+    "((¬P(x,y) ∨ Q(y,c)) ∧ (R(x1,f(z,y,x)) ∨ Q(c,f(z,y,x))))",
+    "لا يوجد إجابة صحيحة"
    ],
    "answer": 0,
    "topic": "CH2"
@@ -3656,10 +3564,13 @@
   {
    "id": "bai501-h-ch2_22",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch2_22-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن لدينا الصيغتين التاليتين:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch2_22-n1.png",
+     "alt": "¬∀x {P(x) ∨ ∃y [Q(y) ∧ P(y)]}; ∃x {¬P(x) ∧ ∀y [(P(y) → ¬Q(y)) ∨ (Q(y) → ¬P(y))]}"
+    }
+   ],
    "choices": [
     "للصيغتين نفس الشكل النظامي",
     "الشكل النظامي للصيغة الأولى هو نفي الشكل النظامي للصيغة الثانية",
@@ -3673,27 +3584,18 @@
   {
    "id": "bai501-h-ch2_24",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch2_24-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "لتكن لدينا الصيغة التالية:\nعند وضع الصيغة بالشكل النظامي ينتج ثوابت سكوليم من الشكل:",
+   "images": [
     {
-     "image": "images/bai501-h-ch2_24-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch2_24-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch2_24-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch2_24-D.png",
-     "alt": "الخيار D"
+     "image": "images/bai501-h-ch2_24-n1.png",
+     "alt": "(∀x∃y P(x) ⇒ (Q(x) ∧ M(y,x))) ∨ ¬(∃x R(x) ∧ S(x))"
     }
+   ],
+   "choices": [
+    "f(x)",
+    "C",
+    "f(x,y)",
+    "ولا خيار مما سبق"
    ],
    "answer": 0,
    "topic": "CH2",
@@ -3702,38 +3604,37 @@
   {
    "id": "bai501-h-ch2_25",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch2_25-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "لتكن لدينا الصيغة التالية:\nعند وضع الصيغة بالشكل النظامي ينتج ثوابت سكوليم من الشكل:",
+   "images": [
     {
-     "image": "images/bai501-h-ch2_25-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch2_25-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch2_25-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch2_25-D.png",
-     "alt": "الخيار D"
+     "image": "images/bai501-h-ch2_25-n1.png",
+     "alt": "∀x [∀y A(y) ⇒ L(x,y)] ⇒ [∃z L(z,x)]"
     }
    ],
+   "choices": [
+    "C, f(x), g(x)",
+    "C1, C2, f(x)",
+    "C1, C2, f(x,y)",
+    "ولا خيار مما سبق"
+   ],
    "answer": 3,
-   "topic": "CH2"
+   "topic": "CH2",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch3_2",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch3_2-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن مجموعة القواعد التالية واحتمالاتها:\nمع معاملات الثقة:\nيكون معامل الثقة لـ H مساوياً إلى:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch3_2-n1.png",
+     "alt": "Rule1: IF A OR B THEN C (certainty factor 0.3); Rule2: IF C OR D THEN H (certainty factor −0.8); Rule3: IF E OR F THEN H (certainty factor 0.2)"
+    },
+    {
+     "image": "images/bai501-h-ch3_2-n2.png",
+     "alt": "CF (A) = 0.2; CF (B) = 0.5; CF (D) = 0.3; CF (E) = −0.6; CF (F) = −0.7"
+    }
+   ],
    "choices": [
     "0.33",
     "0.66",
@@ -3747,27 +3648,22 @@
   {
    "id": "bai501-h-ch3_3",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch3_3-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "لتكن مجموعة القواعد التالية واحتمالاتها:\nمع معاملات الثقة:\nيكون معامل الثقة لـ H مساوياً إلى:",
+   "images": [
     {
-     "image": "images/bai501-h-ch3_3-A.png",
-     "alt": "الخيار A"
+     "image": "images/bai501-h-ch3_3-n1.png",
+     "alt": "Rule1: IF A OR B THEN C (certainty factor 0.3); Rule2: IF C OR D THEN H (certainty factor 0.8); Rule3: IF E OR F THEN H (certainty factor 0.2)"
     },
     {
-     "image": "images/bai501-h-ch3_3-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch3_3-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch3_3-D.png",
-     "alt": "الخيار D"
+     "image": "images/bai501-h-ch3_3-n2.png",
+     "alt": "CF (A) = 0.2; CF (B) = 0.5; CF (D) = 0.3; CF (E) = −0.6; CF (F) = −0.7"
     }
+   ],
+   "choices": [
+    "0.66",
+    "−0.13",
+    "0.33",
+    "0.13"
    ],
    "answer": 3,
    "topic": "CH3"
@@ -3775,39 +3671,35 @@
   {
    "id": "bai501-h-ch3_5",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch3_5-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "لتكن لدينا مجموعة القواعد التالية مع معاملات التوكيد:\nوبفرض أن لدينا معاملات التوكيد التالية للمشاهدات:\nاحسب معامل التوكيد للفرضية:\nCF (\"Battery is bad\")",
+   "images": [
     {
-     "image": "images/bai501-h-ch3_5-A.png",
-     "alt": "الخيار A"
+     "image": "images/bai501-h-ch3_5-n1.png",
+     "alt": "R1: If engine does not start Then Battery is bad CF=0.3; R2: If lights do not come on Then Battery is bad CF=0.8; R3: If horn does not work Then Battery is bad CF=0.5"
     },
     {
-     "image": "images/bai501-h-ch3_5-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch3_5-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch3_5-D.png",
-     "alt": "الخيار D"
+     "image": "images/bai501-h-ch3_5-n2.png",
+     "alt": "CF (\"horn does not work\") = 1; CF (\"engine does not start\") = −1; CF (\"lights do not come on\") = −1"
     }
    ],
+   "choices": [
+    "−0.72",
+    "0.72",
+    "0.27",
+    "ولا خيار مما سبق"
+   ],
    "answer": 0,
-   "topic": "CH3"
+   "topic": "CH3",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch4_1a",
    "kind": "single",
-   "text": "سؤال 1 – الفقرة 1:\nماذا سيكون الناتج باعتماد خوارزمية العمق أولاً؟",
+   "text": "سؤال 1 – الفقرة 1:\nليكن البيان التالي وحيث المطلوب الانتقال من A إلى E\nعلماً بأن لدينا تقدير للمسافة بين كل عقدة والعقدة E كما يلي:\nماذا سيكون الناتج باعتماد خوارزمية العمق أولاً؟",
    "images": [
     {
-     "image": "images/bai501-h-ch4_1a-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_1a-n1.png",
+     "alt": "بيان غير موجه: AB=16, AC=6, AD=9, BD=6, BE=4, CD=7, CE=8, DE=10، وجدول التقدير: A=10, B=2, C=8, D=5, E=0"
     }
    ],
    "choices": [
@@ -3823,11 +3715,11 @@
   {
    "id": "bai501-h-ch4_1b",
    "kind": "single",
-   "text": "سؤال 1 – الفقرة 2:\nماذا سيكون الناتج باعتماد خوارزمية العرض أولاً؟",
+   "text": "سؤال 1 – الفقرة 2:\nليكن البيان التالي وحيث المطلوب الانتقال من A إلى E\nعلماً بأن لدينا تقدير للمسافة بين كل عقدة والعقدة E كما يلي:\nماذا سيكون الناتج باعتماد خوارزمية العرض أولاً؟",
    "images": [
     {
-     "image": "images/bai501-h-ch4_1b-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_1a-n1.png",
+     "alt": "بيان غير موجه: AB=16, AC=6, AD=9, BD=6, BE=4, CD=7, CE=8, DE=10، وجدول التقدير: A=10, B=2, C=8, D=5, E=0"
     }
    ],
    "choices": [
@@ -3843,11 +3735,11 @@
   {
    "id": "bai501-h-ch4_1c",
    "kind": "single",
-   "text": "سؤال 1 – الفقرة 3:\nماذا سيكون الناتج باعتماد خوارزمية الكلفة المنتظمة؟",
+   "text": "سؤال 1 – الفقرة 3:\nليكن البيان التالي وحيث المطلوب الانتقال من A إلى E\nعلماً بأن لدينا تقدير للمسافة بين كل عقدة والعقدة E كما يلي:\nماذا سيكون الناتج باعتماد خوارزمية الكلفة المنتظمة؟",
    "images": [
     {
-     "image": "images/bai501-h-ch4_1c-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_1a-n1.png",
+     "alt": "بيان غير موجه: AB=16, AC=6, AD=9, BD=6, BE=4, CD=7, CE=8, DE=10، وجدول التقدير: A=10, B=2, C=8, D=5, E=0"
     }
    ],
    "choices": [
@@ -3863,11 +3755,11 @@
   {
    "id": "bai501-h-ch4_1d",
    "kind": "single",
-   "text": "سؤال 1 – الفقرة 4:\nماذا سيكون الناتج باعتماد خوارزمية تسلق الكتلة؟",
+   "text": "سؤال 1 – الفقرة 4:\nليكن البيان التالي وحيث المطلوب الانتقال من A إلى E\nعلماً بأن لدينا تقدير للمسافة بين كل عقدة والعقدة E كما يلي:\nماذا سيكون الناتج باعتماد خوارزمية تسلق التلة؟",
    "images": [
     {
-     "image": "images/bai501-h-ch4_1d-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_1a-n1.png",
+     "alt": "بيان غير موجه: AB=16, AC=6, AD=9, BD=6, BE=4, CD=7, CE=8, DE=10، وجدول التقدير: A=10, B=2, C=8, D=5, E=0"
     }
    ],
    "choices": [
@@ -3883,15 +3775,11 @@
   {
    "id": "bai501-h-ch4_1e",
    "kind": "single",
-   "text": "سؤال 1 – الفقرة 5:",
+   "text": "سؤال 1 – الفقرة 5:\nليكن البيان التالي وحيث المطلوب الانتقال من A إلى E\nعلماً بأن لدينا تقدير للمسافة بين كل عقدة والعقدة E كما يلي:\nماذا سيكون الناتج باعتماد خوارزمية ‎A*‎ ؟",
    "images": [
     {
-     "image": "images/bai501-h-ch4_1e-1.png",
-     "alt": "صورة مرافقة للسؤال"
-    },
-    {
-     "image": "images/bai501-h-ch4_1e-2.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_1a-n1.png",
+     "alt": "بيان غير موجه: AB=16, AC=6, AD=9, BD=6, BE=4, CD=7, CE=8, DE=10، وجدول التقدير: A=10, B=2, C=8, D=5, E=0"
     }
    ],
    "choices": [
@@ -3915,7 +3803,8 @@
     "ولا خيار من الخيارات الثلاثة السابقة"
    ],
    "answer": 3,
-   "topic": "CH4"
+   "topic": "CH4",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch4_2b",
@@ -3928,7 +3817,8 @@
     "ولا خيار من الخيارات الثلاثة السابقة"
    ],
    "answer": 1,
-   "topic": "CH4"
+   "topic": "CH4",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch4_2c",
@@ -3941,15 +3831,19 @@
     "ولا خيار من الخيارات الثلاثة السابقة"
    ],
    "answer": 2,
-   "topic": "CH4"
+   "topic": "CH4",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch4_3",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch4_3-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ليكن لدينا مسألة البحث التالية من s إلى g :\nمع قيمة التجريبية كما يلي:\nh(a,2), h(b,3), h(c,4), h(d,3), h(e,2), h(f,1), h(g,0), h(h,4), h(i,5), h(j,6), h(k,5), h(l,6), h(s,4).\nتكون كلفة المسار الناتج بتطبيق خوارزمية تسلق التلة Hill Climbing :",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_3-n1.png",
+     "alt": "بيان موجه: s>k 2, s>c 1, s>a 2, k>l 1, c>d 1, d>e 1, e>f 1, f>g 1, a>b 2, b>h 2, b>g 3, h>i 2, i>j 1, i>g 5"
+    }
+   ],
    "choices": [
     "5",
     "7",
@@ -3963,15 +3857,11 @@
   {
    "id": "bai501-h-ch4_4a",
    "kind": "single",
-   "text": "سؤال 4 – الفقرة 1:",
+   "text": "سؤال 4 – الفقرة 1:\nليكن البيان اللعبة البسيطة التالية ‎(4-puzzle)‎ :\nوليكن لدينا التجريبيتين التاليتين:\nh1 مسافة مانهاتن لوضع الفراغ في مكانه\nh2 عدد الخانات الموجودة في غير مكانها الصحيح (لا نحسب الفراغ).\nمثلاً للحالة الابتدائية يكون: h1 = 1, h2 = 3\nيكون عدد الحالات المختلفة التي سيتم توليدها حتى الوصول للهدف (بما فيها الحالة الابتدائية والنهائية) بتطبيق الخوارزمية ‎A*‎ مع التجريبية h1:",
    "images": [
     {
-     "image": "images/bai501-h-ch4_4a-1.png",
-     "alt": "صورة مرافقة للسؤال"
-    },
-    {
-     "image": "images/bai501-h-ch4_4a-2.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_4a-n1.png",
+     "alt": "الحالة الابتدائية Start: فراغ، ‎1 / 3‎،‏ 2. الهدف Goal: 1، 2 / فراغ، 3"
     }
    ],
    "choices": [
@@ -3987,15 +3877,11 @@
   {
    "id": "bai501-h-ch4_5a",
    "kind": "single",
-   "text": "سؤال 5 – الفقرة 1:",
+   "text": "سؤال 5 – الفقرة 1:\nليكن البيان التالي والذي يُمثل الطرق الممكنة بين مجموعة من المدن والمسافات بينها. وليكن المطلوب الانتقال من المدينة A إلى المدينة E:\nيعطي تطبيق خوارزمية البحث بالعرض أولاً Breadth-First Search الحل:",
    "images": [
     {
-     "image": "images/bai501-h-ch4_5a-1.png",
-     "alt": "صورة مرافقة للسؤال"
-    },
-    {
-     "image": "images/bai501-h-ch4_5a-2.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_5a-n1.png",
+     "alt": "بيان غير موجه: AB=20, AC=15, AD=7, BC=6, BD=6, BE=3, CD=5, CE=5, DE=10"
     }
    ],
    "choices": [
@@ -4005,20 +3891,17 @@
     "ولا خيار من الخيارات الثلاثة السابقة"
    ],
    "answer": 0,
-   "topic": "CH4"
+   "topic": "CH4",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch4_5b",
    "kind": "single",
-   "text": "سؤال 5 – الفقرة 2:",
+   "text": "سؤال 5 – الفقرة 2:\nليكن البيان التالي والذي يُمثل الطرق الممكنة بين مجموعة من المدن والمسافات بينها. وليكن المطلوب الانتقال من المدينة A إلى المدينة E:\nيعطي تطبيق خوارزمية ‎A*‎ مع تجريبية h=0 الحل :",
    "images": [
     {
-     "image": "images/bai501-h-ch4_5b-1.png",
-     "alt": "صورة مرافقة للسؤال"
-    },
-    {
-     "image": "images/bai501-h-ch4_5b-2.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_5a-n1.png",
+     "alt": "بيان غير موجه: AB=20, AC=15, AD=7, BC=6, BD=6, BE=3, CD=5, CE=5, DE=10"
     }
    ],
    "choices": [
@@ -4028,20 +3911,17 @@
     "ولا خيار من الخيارات الثلاثة السابقة"
    ],
    "answer": 3,
-   "topic": "CH4"
+   "topic": "CH4",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch4_6a",
    "kind": "single",
-   "text": "سؤال 6 – الفقرة 1:",
+   "text": "سؤال 6 – الفقرة 1:\nليكن المطلوب الآن مسألة البائع الجوال على نفس البيان السابق والذي ينطلق من A ويعود إلى A\nيعطي تطبيق خوارزمية ‎A*‎ مع تجريبية عدد الأقواس الناقصة * كلفة أكبر قوس الحل:",
    "images": [
     {
-     "image": "images/bai501-h-ch4_6a-1.png",
-     "alt": "صورة مرافقة للسؤال"
-    },
-    {
-     "image": "images/bai501-h-ch4_6a-2.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_5a-n1.png",
+     "alt": "بيان غير موجه: AB=20, AC=15, AD=7, BC=6, BD=6, BE=3, CD=5, CE=5, DE=10"
     }
    ],
    "choices": [
@@ -4056,15 +3936,11 @@
   {
    "id": "bai501-h-ch4_6b",
    "kind": "single",
-   "text": "سؤال 6 – الفقرة 2:",
+   "text": "سؤال 6 – الفقرة 2:\nليكن المطلوب الآن مسألة البائع الجوال على نفس البيان السابق والذي ينطلق من A ويعود إلى A\nيعطي تطبيق خوارزمية ‎A*‎ مع تجريبية عدد الأقواس الناقصة * كلفة أصغر قوس الحل:",
    "images": [
     {
-     "image": "images/bai501-h-ch4_6b-1.png",
-     "alt": "صورة مرافقة للسؤال"
-    },
-    {
-     "image": "images/bai501-h-ch4_6b-2.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_5a-n1.png",
+     "alt": "بيان غير موجه: AB=20, AC=15, AD=7, BC=6, BD=6, BE=3, CD=5, CE=5, DE=10"
     }
    ],
    "choices": [
@@ -4079,11 +3955,11 @@
   {
    "id": "bai501-h-ch4_6c",
    "kind": "single",
-   "text": "سؤال 6 – الفقرة 3:\nتكون كلفة الحل الأمثل للمسألة:",
+   "text": "سؤال 6 – الفقرة 3:\nليكن المطلوب الآن مسألة البائع الجوال على نفس البيان السابق والذي ينطلق من A ويعود إلى A\nتكون كلفة الحل الأمثل للمسألة:",
    "images": [
     {
-     "image": "images/bai501-h-ch4_6c-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_5a-n1.png",
+     "alt": "بيان غير موجه: AB=20, AC=15, AD=7, BC=6, BD=6, BE=3, CD=5, CE=5, DE=10"
     }
    ],
    "choices": [
@@ -4098,11 +3974,11 @@
   {
    "id": "bai501-h-ch4_6d",
    "kind": "single",
-   "text": "سؤال 6 – الفقرة 4:\nيوجد للمسألة بنفس الكلفة:",
+   "text": "سؤال 6 – الفقرة 4:\nليكن المطلوب الآن مسألة البائع الجوال على نفس البيان السابق والذي ينطلق من A ويعود إلى A\nيوجد للمسألة بنفس الكلفة:",
    "images": [
     {
-     "image": "images/bai501-h-ch4_6d-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_5a-n1.png",
+     "alt": "بيان غير موجه: AB=20, AC=15, AD=7, BC=6, BD=6, BE=3, CD=5, CE=5, DE=10"
     }
    ],
    "choices": [
@@ -4117,15 +3993,11 @@
   {
    "id": "bai501-h-ch4_8a",
    "kind": "single",
-   "text": "سؤال 8 – الفقرة 1:",
+   "text": "سؤال 8 – الفقرة 1:\nليكن البيان التالي والذي يمثل الطرق الممكنة بين مجموعة من المدن والمسافات بينها.\nوالمطلوب حل مسألة البائع الجوال الذي ينطلق من A ليعود إليها باستخدام خوارزمية ‎A*‎ مع التجريبية التالية: عدد الأقواس الناقصة.\nيعطي تطبيق الخوارزمية ‎A*‎ مع التجريبية السابقة الكلفة:",
    "images": [
     {
-     "image": "images/bai501-h-ch4_8a-1.png",
-     "alt": "صورة مرافقة للسؤال"
-    },
-    {
-     "image": "images/bai501-h-ch4_8a-2.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_8a-n1.png",
+     "alt": "بيان غير موجه: AB=2, AC=2, AD=4, AE=3, BC=6, BD=1, BE=3, CD=1, CE=8, DE=1"
     }
    ],
    "choices": [
@@ -4135,16 +4007,17 @@
     "ولا خيار من الخيارات السابقة"
    ],
    "answer": 0,
-   "topic": "CH4"
+   "topic": "CH4",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch4_8c",
    "kind": "single",
-   "text": "سؤال 8 – الفقرة 3:\nيكون عدد الحلول الأمثلية للمسألة السابقة",
+   "text": "سؤال 8 – الفقرة 3:\nليكن البيان التالي والذي يمثل الطرق الممكنة بين مجموعة من المدن والمسافات بينها.\nوالمطلوب حل مسألة البائع الجوال الذي ينطلق من A ليعود إليها باستخدام خوارزمية ‎A*‎ مع التجريبية التالية: عدد الأقواس الناقصة.\nيكون عدد الحلول الأمثلية للمسألة السابقة",
    "images": [
     {
-     "image": "images/bai501-h-ch4_8c-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch4_8a-n1.png",
+     "alt": "بيان غير موجه: AB=2, AC=2, AD=4, AE=3, BC=6, BD=1, BE=3, CD=1, CE=8, DE=1"
     }
    ],
    "choices": [
@@ -4154,32 +4027,24 @@
     "ولا خيار من الخيارات السابقة"
    ],
    "answer": 0,
-   "topic": "CH4"
+   "topic": "CH4",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch4_9",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch4_9-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "ليكن لدينا مسألة البحث التالية: نقطة البداية S. يوجد هدفين G1 و G2 .\nتمثل الأرقام على الأسهم كلفة الانتقال من عقدة لأخرى كما تُمثل الأرقام على العقد تقدير لكلفة الوصول للهدف.\nوبفرض أن الخوارزميات غير المطلعة تختار دائماً الفرع اليساري عندما يكون هنالك خيار بين أكثر من فرع.\nحدد الجملة الخاطئة فيما يلي:",
+   "images": [
     {
-     "image": "images/bai501-h-ch4_9-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch4_9-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch4_9-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch4_9-D.png",
-     "alt": "الخيار D"
+     "image": "images/bai501-h-ch4_9-n1.png",
+     "alt": "بيان موجه: S>A 1, S>B 8, S>C 4, C>B 2, A>D 5, A>H 12, D>H 2, B>H 1, B>G1 4, B>J 4, C>E 2, C>F 6, E>F 10, F>G2 2, H>J 4, J>G2 2، والتقدير على العقد: A=7, B=10, C=5, D=4, E=7, F=9, H=6, J=8, G1=0, G2=0"
     }
+   ],
+   "choices": [
+    "نصل إلى الهدف G2 بتطبيق خوارزمية العمق أولاً",
+    "نصل إلى الهدف G1 بتطبيق خوارزمية العرض أولاً",
+    "نصل إلى الهدف G1 بتطبيق خوارزمية ‎A*‎",
+    "ولا خيار"
    ],
    "answer": 3,
    "topic": "CH4"
@@ -4187,10 +4052,13 @@
   {
    "id": "bai501-h-ch4_11",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch4_11-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ليكن البيان التالي والتجريبيات الموافقة:",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_11-n1.png",
+     "alt": "بيان موجه: S>A 5, S>B 2, B>C 2, B>D 1, A>G 5, C>G 2, D>G 5. التجريبيات ‎(H1, H2, H3): S 0,5,6‎ ؛ A 0,3,5 ؛ B 0,4,2 ؛ C 0,2,5 ؛ D 0,5,3 ؛ G 0,0,0"
+    }
+   ],
    "choices": [
     "لا تعيد جميع التجريبيات نفس الحل",
     "تعيد جميع التجريبيات الحل التالي: S,B,C,G",
@@ -4204,10 +4072,13 @@
   {
    "id": "bai501-h-ch4_12",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch4_12-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ليكن لدينا مسألة البحث التالية: نقطة البداية S . والهدف G :\nما هي العقد التي ستقوم الخوارزمية ‎A*‎ بتطويرها؟",
+   "images": [
+    {
+     "image": "images/bai501-h-ch4_12-n1.png",
+     "alt": "بيان موجه: S>A 2, S>B 1, S>G 9, A>C 2, A>D 3, B>D 2, B>E 4, C>G 4, D>G 4، وقيم h: S=6, A=0, B=6, C=4, D=1, E=10, G=0"
+    }
+   ],
    "choices": [
     "S,A,D,B,D,G",
     "S,B,D,G",
@@ -4221,27 +4092,18 @@
   {
    "id": "bai501-h-ch4_13",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch4_13-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "ليكن لدينا بيان البحث التالي من S إلى G مع التجريبية أدناه:\nماذا سيكون محتوى القائمة CLOSE في نهاية البحث :",
+   "images": [
     {
-     "image": "images/bai501-h-ch4_13-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch4_13-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch4_13-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch4_13-D.png",
-     "alt": "الخيار D"
+     "image": "images/bai501-h-ch4_13-n1.png",
+     "alt": "بيان: S>A 3, S>C 8, S-G 50, A>C 6, A>B 12, C>D 3, D>B 6, D>G 16, B>G 11. تقدير المسافة إلى G: S=22, A=20, B=8, C=12, D=10, G=0"
     }
+   ],
+   "choices": [
+    "G(B,26), B(A,23), A(S,23), D(C,21), C(S,20), S(−,22)",
+    "G(B,26), B(A,23), A(S,23), D(C,21), C(S,21), S(−,22)",
+    "G(D,26), B(A,23), A(S,23), D(C,21), C(S,20), S(−,22)",
+    "غير ذلك"
    ],
    "answer": 0,
    "topic": "CH4"
@@ -4249,27 +4111,18 @@
   {
    "id": "bai501-h-ch5_1",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch5_1-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "لتكن الشجرة التالية وحيث أن اللاعب MAX هو الذي يبدأ اللعب:\nتقوم الخوارزمية ألفا-بيتا بحساب قيم الأوراق التالية:",
+   "images": [
     {
-     "image": "images/bai501-h-ch5_1-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bai501-h-ch5_1-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bai501-h-ch5_1-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bai501-h-ch5_1-D.png",
-     "alt": "الخيار D"
+     "image": "images/bai501-h-ch5_1-n1.png",
+     "alt": "شجرة لعب جذرها A (Maximizer): الأوراق P=8, Q=2, R=1, S=6, T=2, U=7, V=1, W=4, X=3, Y=9, Z=2, AA=1, BB=6, CC=3, DD=4, EE=7"
     }
+   ],
+   "choices": [
+    "P, Q, R, T, U, V, X, Y, Z, BB, CC, DD",
+    "P, Q, R, T, U, X, Y, Z, BB, CC",
+    "P, Q, R, T, U, V, X, Y, Z, BB",
+    "غير ذلك"
    ],
    "answer": 1,
    "topic": "CH5"
@@ -4280,8 +4133,8 @@
    "text": "لتكن الشجرة اللعب التالية والمطلوب إيجاد قيم الأوراق كي نستطيع تحقيق القطعين الظاهرين:",
    "images": [
     {
-     "image": "images/bai501-h-ch5_3-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch5_3-n1.png",
+     "alt": "شجرة لعب MAX / MIN / MAX / MIN: قطع على الفرع الثالث من الجذر، وقطع على الفرع الثاني من عقدة MIN الوسطى"
     }
    ],
    "choices": [
@@ -4291,15 +4144,13 @@
     "ولا خيار من الخيارات الثلاث السابقة"
    ],
    "answer": 3,
-   "topic": "CH5"
+   "topic": "CH5",
+   "fixedOrder": true
   },
   {
    "id": "bai501-h-ch5_5",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch5_5-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ليكن لدينا اللعبة التالية بثلاثة لاعبين: يوجد ثلاثة أبراج يحوي البرج الأول قرص والثاني قرص والثالث قرصين. يمكن للاعب أن يأخذ قرص أو أكثر إنما من نفس البرج. اللاعب الذي يربح هو اللاعب الذي بعد أن يلعب لا يبقى أي قرص في الأبراج أي يجعل اللعبة (0,0,0). تكون إذاً الحالة الابتدائية هي (1,1,2) ومنها يمكن للاعب الأول أن ينقل اللعبة إلى أحد الحالات الثلاث التالية:\n(0,1,2) يأخذ قرص من برج يحوي قرص\n(1,1,0) يأخذ قرصين من البرج الذي يحوي قرصين\n(1,1,1) يأخذ قرص من البرج الذي يحوي قرصين\nماذا يجب أن يلعب اللاعب الذي يبدأ كي يربح في النهاية:",
    "choices": [
     "يأخذ قرص من برج يحوي قرص",
     "يأخذ قرص من البرج الذي يحوي قرصين",
@@ -4313,11 +4164,11 @@
   {
    "id": "bai501-h-ch5_6a",
    "kind": "single",
-   "text": "سؤال 6 – الفقرة 1:\nتنفذ الخوارزمية ألفا-بيتا:",
+   "text": "سؤال 6 – الفقرة 1:\nلتكن شجرة اللعب التالية:\nتنفذ الخوارزمية ألفا-بيتا:",
    "images": [
     {
-     "image": "images/bai501-h-ch5_6a-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch5_6a-n1.png",
+     "alt": "شجرة لعب MAX / MIN / MAX، الأوراق: L=4, M=8, N=9, O=3, P=2, Q=−2, R=9, S=−1, T=8, U=4, V=3, W=6, X=5, Y=7, Z=1"
     }
    ],
    "choices": [
@@ -4332,11 +4183,11 @@
   {
    "id": "bai501-h-ch5_6b",
    "kind": "single",
-   "text": "سؤال 6 – الفقرة 2:\nما عدد الأوراق التي لن نحتاج لمعرفة قيمها عند تطبيق ألفا - بيتا؟",
+   "text": "سؤال 6 – الفقرة 2:\nلتكن شجرة اللعب التالية:\nما عدد الأوراق التي لن نحتاج لمعرفة قيمها عند تطبيق ألفا - بيتا؟",
    "images": [
     {
-     "image": "images/bai501-h-ch5_6b-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bai501-h-ch5_6a-n1.png",
+     "alt": "شجرة لعب MAX / MIN / MAX، الأوراق: L=4, M=8, N=9, O=3, P=2, Q=−2, R=9, S=−1, T=8, U=4, V=3, W=6, X=5, Y=7, Z=1"
     }
    ],
    "choices": [
@@ -4351,10 +4202,13 @@
   {
    "id": "bai501-h-ch5_7",
    "kind": "single",
-   "text": {
-    "image": "images/bai501-h-ch5_7-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتكن شجرة اللعب التالية:\nما عدد الأوراق التي لن نحتاج لمعرفة قيمها؟",
+   "images": [
+    {
+     "image": "images/bai501-h-ch5_7-n1.png",
+     "alt": "شجرة لعب Max / Min / Max: (A): 5,5 ثم 2,3,4 ثم 7,1,1,8. (B) وقيمتها ‎3: 3,2‎ ثم 8,6,3 ثم 2,1,4,3. ‎(C): 1,6‎ ثم 4,6,5 ثم 1 ثم 7,3,2"
+    }
+   ],
    "choices": [
     "12",
     "14",

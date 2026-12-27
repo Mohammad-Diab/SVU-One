@@ -905,128 +905,77 @@
   {
    "id": "bsp501-h-chx_1",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_1-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "اوجد الأقطاب والأصفار:",
+   "images": [
     {
-     "image": "images/bsp501-h-chx_1-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bsp501-h-chx_1-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bsp501-h-chx_1-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bsp501-h-chx_1-D.png",
-     "alt": "الخيار D"
+     "image": "images/bsp501-h-chx_1-n1.png",
+     "alt": "H(z) = (z^-1 − 0.5z^-2) / (1 + 1.2z^-1 + 0.45z^-2)"
     }
    ],
+   "choices": [
+    "الأصفار: Z = 0.5 ، الأقطاب: P₁ = −0.6 + 0.3j , P₂ = −0.6 − 0.3j",
+    "الأصفار: Z = 0.5 ، الأقطاب: P₁ = 0.6 + 0.3j , P₂ = 0.6 − 0.3j",
+    "الأصفار: Z = −0.5 ، الأقطاب: P₁ = 1.2 + 0.3j , P₂ = 1.2 − 0.3j",
+    "الأصفار: Z = −0.5 ، الأقطاب: P₁ = −1.2 + 0.3j , P₂ = −1.2 − 0.3j"
+   ],
    "answer": 0,
-   "why": {
-    "image": "images/bsp501-h-chx_1-why.png",
-    "alt": "الحل التفصيلي من الملف"
-   },
+   "why": "نضرب البسط والمقام بـ z² فيصبح البسط z − 0.5 والمقام z² + 1.2z + 0.45.\nالصفر يعدم البسط: z = 0.5\nالقطبان يعدمان المقام: Δ = 1.44 − 1.8 = −0.36، فالقطبان:\n‎(−1.2 ± 0.6j) / 2 = −0.6 ± 0.3j‎",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
   {
    "id": "bsp501-h-chx_2",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_2-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "اوجد معادلة الفروق من تابع النقل:",
+   "images": [
     {
-     "image": "images/bsp501-h-chx_2-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bsp501-h-chx_2-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bsp501-h-chx_2-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bsp501-h-chx_2-D.png",
-     "alt": "الخيار D"
+     "image": "images/bsp501-h-chx_2-n1.png",
+     "alt": "H(z) = (z^2 − 1) / (z^2 + 1.3z + 0.36)"
     }
    ],
+   "choices": [
+    "y(n) = −x(n) − x(n − 2) − 1.3y(n − 1) − 0.36y(n − 2)",
+    "y(n) = x(n) + x(n − 2) − 1.3y(n − 1) − 0.36y(n − 2)",
+    "y(n) = −x(n) + x(n − 2) − 1.3y(n − 1) − 0.36y(n − 2)",
+    "y(n) = x(n) − x(n − 2) − 1.3y(n − 1) − 0.36y(n − 2)"
+   ],
    "answer": 3,
-   "why": {
-    "image": "images/bsp501-h-chx_2-why.png",
-    "alt": "الحل التفصيلي من الملف"
-   },
+   "why": "نقسم البسط والمقام على z²، ثم نضرب الطرفين بالوسطين حيث H(z) = Y(z) / X(z):\nY(z)(1 + 1.3z⁻¹ + 0.36z⁻²) = X(z)(1 − z⁻²)\nكل z⁻¹ تعني تأخيرا بعينة واحدة، ثم نعزل y(n) فتنتقل حدود y إلى الطرف الآخر بإشارة سالبة.",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
   {
    "id": "bsp501-h-chx_3",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_3-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "ما هي قيم a, b في تفريق الكسر:",
+   "images": [
     {
-     "image": "images/bsp501-h-chx_3-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bsp501-h-chx_3-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bsp501-h-chx_3-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bsp501-h-chx_3-D.png",
-     "alt": "الخيار D"
+     "image": "images/bsp501-h-chx_3-n1.png",
+     "alt": "X(z) = 1 / ((1 − 0.5z^-1)(1 + 0.8z^-1))"
     }
    ],
+   "choices": [
+    "a = 8/13 , b = 18/13",
+    "a = 18/13 , b = 8/13",
+    "a = 8/13 , b = 5/13",
+    "a = 5/13 , b = 8/13"
+   ],
    "answer": 3,
-   "why": {
-    "image": "images/bsp501-h-chx_3-why.png",
-    "alt": "الحل التفصيلي من الملف"
-   },
+   "why": "نكتب الكسر على شكل حدين: a فوق ‎(1 − 0.5z⁻¹)‎ وb فوق ‎(1 + 0.8z⁻¹)‎، ثم نوحد المقامات ونقارن البسط بالعدد 1:\na + b = 1\n0.8a − 0.5b = 0\nفيكون a = 5/13 و b = 8/13",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
   {
    "id": "bsp501-h-chx_4",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_4-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "أي من هذه القيم هي لتحويل فورييه المتقطع : X(n) = [−1, 3, 7, 5]",
    "choices": [
-    {
-     "image": "images/bsp501-h-chx_4-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bsp501-h-chx_4-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bsp501-h-chx_4-C.png",
-     "alt": "الخيار C"
-    }
+    "8 − 2j",
+    "22",
+    "−8 + 2j"
    ],
    "answer": 2,
-   "why": {
-    "image": "images/bsp501-h-chx_4-why.png",
-    "alt": "الحل التفصيلي من الملف"
-   },
+   "why": "نحسب التحويل عند كل k حيث N = 4:\nX(0) = −1 + 3 + 7 + 5 = 14\nX(1) = −1 − 3j − 7 + 5j = −8 + 2j\nX(2) = −1 − 3 + 7 − 5 = −2\nX(3) = −1 + 3j − 7 − 5j = −8 − 2j\nالقيمة الموجودة بين الخيارات هي X(1).",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
@@ -1049,27 +998,15 @@
    "text": "أوجد معادلة الفروق المتوافقة مع الشكل المجاور:",
    "images": [
     {
-     "image": "images/bsp501-h-chx_6-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bsp501-h-chx_6-n1.png",
+     "alt": "مخطط صندوقي: x(n) بمعامل 0.5، وx(n) بعد تأخيرين بمعامل ‎−0.5‎، وy(n) بعد تأخير بمعامل ‎−1.3‎، وبعد تأخيرين بمعامل ‎−0.36‎، وكلها تدخل الجامع الذي خرجه y(n)"
     }
    ],
    "choices": [
-    {
-     "image": "images/bsp501-h-chx_6-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bsp501-h-chx_6-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bsp501-h-chx_6-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bsp501-h-chx_6-D.png",
-     "alt": "الخيار D"
-    }
+    "y(n) = 0.5x(n) + 0.5x(n − 2) − 1.3y(n − 1) − 0.36y(n − 2)",
+    "y(n) = 0.5x(n) − 0.5x(n − 2) + 1.3y(n − 1) − 0.36y(n − 2)",
+    "y(n) = 0.5x(n) − 0.5x(n − 2) − 1.3y(n − 1) − 0.36y(n − 2)",
+    "y(n) = 0.5x(n) + 0.5x(n − 2) + 1.3y(n − 1) − 0.36y(n − 2)"
    ],
    "answer": 2,
    "topic": "الأسئلة الامتحانية"
@@ -1080,12 +1017,12 @@
    "text": "أي الأشكال التالية هي مرشح عودي IIR :",
    "images": [
     {
-     "image": "images/bsp501-h-chx_7-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bsp501-h-chx_7-n1.png",
+     "alt": "الرسم A: الدخل x(n) بمعامل 1، وx(n−1) بمعامل 1.2، وx(n−2) بمعامل 0.36، تجمع فتعطي y(n)"
     },
     {
-     "image": "images/bsp501-h-chx_7-2.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bsp501-h-chx_7-n2.png",
+     "alt": "الرسم B: الدخل x(n) بمعامل 0.1936، وx(n−1) بمعامل ‎−0.1936‎، والخرج السابق y(n−1) بمعامل ‎−0.6128‎، تجمع فتعطي y(n)"
     }
    ],
    "choices": [
@@ -1093,10 +1030,7 @@
     "الرسم B"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bsp501-h-chx_7-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "المرشح العودي IIR يعيد الخرج السابق إلى الدخل. الشكل B فيه تغذية راجعة:\ny(n) = −0.6128y(n−1) + 0.1936x(n) − 0.1936x(n−1)\nأما الشكل A فمرشح لا عودي FIR لأنه يعتمد على الدخل فقط:\ny(n) = x(n) + 1.2x(n−1) + 0.36x(n−2)",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
@@ -1123,7 +1057,8 @@
     }
    ],
    "answer": 1,
-   "topic": "الأسئلة الامتحانية"
+   "topic": "الأسئلة الامتحانية",
+   "fixedOrder": true
   },
   {
    "id": "bsp501-h-chx_9",
@@ -1148,104 +1083,51 @@
     }
    ],
    "answer": 3,
-   "topic": "الأسئلة الامتحانية"
+   "topic": "الأسئلة الامتحانية",
+   "fixedOrder": true
   },
   {
    "id": "bsp501-h-chx_10",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_10-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ما هي قيم y الناتجة بالترابط (Correlation):\nx = [2, 2, 1]\nh = [1, 2, 3]",
    "choices": [
-    {
-     "image": "images/bsp501-h-chx_10-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bsp501-h-chx_10-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bsp501-h-chx_10-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bsp501-h-chx_10-D.png",
-     "alt": "الخيار D"
-    }
+    "y = [5, 7, 9, 10, 1]",
+    "y = [6, 7, 8, 9, 1]",
+    "y = [6, 10, 9, 4, 1]",
+    "y = [5, 10, 9, 4, 1]"
    ],
    "answer": 2,
-   "why": {
-    "image": "images/bsp501-h-chx_10-why.png",
-    "alt": "الحل التفصيلي من الملف"
-   },
+   "why": "نمرر القناع h على x بعد إضافة أصفار على الطرفين، ونجمع الجداءات عند كل موضع:\n‎2×3 = 6‎\n‎2×2 + 2×3 = 10‎\n‎2×1 + 2×2 + 1×3 = 9‎\n‎2×1 + 1×2 = 4‎\n‎1×1 = 1‎",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
   {
    "id": "bsp501-h-chx_12",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_12-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ما هي قيم ACF الناتجة بالترابط الذاتي (Auto Correlation Function):\nx = [1, 2, 3]",
    "choices": [
-    {
-     "image": "images/bsp501-h-chx_12-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bsp501-h-chx_12-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bsp501-h-chx_12-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bsp501-h-chx_12-D.png",
-     "alt": "الخيار D"
-    }
+    "ACF = [1, 0.857, 0.643]",
+    "ACF = [1, 0.257, 0.443]",
+    "ACF = [1, 0.157, 0.643]",
+    "ACF = [1, 0.357, 0.143]"
    ],
    "answer": 0,
-   "why": {
-    "image": "images/bsp501-h-chx_12-why.png",
-    "alt": "الحل التفصيلي من الملف"
-   },
+   "why": "نحسب أولا متوسط المربعات: ‎(1 + 4 + 9) / 3 = 4.6667‎، ثم نقسم متوسط الجداءات عند كل إزاحة عليه:\nACF(0) = (14 / 3) / 4.6667 = 1\nACF(1) = ((2×1 + 3×2) / 2) / 4.6667 = 0.857\nACF(2) = ((3×1) / 1) / 4.6667 = 0.643",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
   {
    "id": "bsp501-h-chx_13",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_13-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ما هي قيم الناتجة بالطي (Convolution):\nx = [2, 2, 1]\nh = [3, 2, 1]",
    "choices": [
-    {
-     "image": "images/bsp501-h-chx_13-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bsp501-h-chx_13-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bsp501-h-chx_13-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bsp501-h-chx_13-D.png",
-     "alt": "الخيار D"
-    }
+    "y = [5, 7, 9, 10, 1]",
+    "y = [6, 7, 8, 9, 1]",
+    "y = [6, 10, 9, 4, 1]",
+    "y = [5, 10, 9, 4, 1]"
    ],
    "answer": 2,
-   "why": {
-    "image": "images/bsp501-h-chx_13-why.png",
-    "alt": "الحل التفصيلي من الملف"
-   },
+   "why": "في الطي نعكس القناع h أولا فيصبح ‎[1, 2, 3]‎، ثم نمرره على x كما في الترابط:\n‎2×3 = 6‎\n‎2×2 + 2×3 = 10‎\n‎2×1 + 2×2 + 1×3 = 9‎\n‎2×1 + 1×2 = 4‎\n‎1×1 = 1‎",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
@@ -1293,10 +1175,7 @@
   {
    "id": "bsp501-h-chx_16",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_16-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ما هو أصغر تردد تقطيع للإشارة x(t) = 10cos²(200πt) ، الذي يحافظ على جميع الترددات في الإشارة دون أن يحدث تزييف ترددي؟",
    "choices": [
     "100 Hz",
     "200 Hz",
@@ -1315,10 +1194,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bsp501-h-chx_17-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "ينتج عن تحويل فورييه لإشارة متقطعة قيم (عينات) مرقمة بالدليل k، ولا بد من حساب لاحق لمعرفة التردد المقابل لكل عينة من تردد التقطيع وعدد العينات.",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
@@ -1380,10 +1256,7 @@
   {
    "id": "bsp501-h-chx_21",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_21-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "يعتبر النظام الاتي هو نظام سببي: y(n) = x(n) + x(n + 1)",
    "choices": [
     "صح",
     "خطأ"
@@ -1395,10 +1268,7 @@
   {
    "id": "bsp501-h-chx_22",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_22-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "النظام الاتي هو نظام بذاكرة وأيضا يعتبر سببي: y(n) = x(n) + x(n − 1)",
    "choices": [
     "صح",
     "خطأ"
@@ -1410,27 +1280,12 @@
   {
    "id": "bsp501-h-chx_23",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_23-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "يعتبر النظام الاتي هو نظام متجانس ونظام تجميعي: S(x) = 2x + 1",
    "choices": [
-    {
-     "image": "images/bsp501-h-chx_23-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bsp501-h-chx_23-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bsp501-h-chx_23-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bsp501-h-chx_23-D.png",
-     "alt": "الخيار D"
-    }
+    "النظام متجانس وتجميعي أيضاً.",
+    "النظام متجانس وليس تجميعي.",
+    "النظام ليس متجانس ولكنه تجميعي.",
+    "النظام ليس متجانس وليس تجميعي."
    ],
    "answer": 3,
    "topic": "الأسئلة الامتحانية"
@@ -1475,7 +1330,8 @@
     }
    ],
    "answer": 1,
-   "topic": "الأسئلة الامتحانية"
+   "topic": "الأسئلة الامتحانية",
+   "fixedOrder": true
   },
   {
    "id": "bsp501-h-chx_26",
@@ -1538,10 +1394,7 @@
     "متقطعة أو مستمرة"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bsp501-h-chx_31-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "حسب إمكانية التنبؤ تكون الإشارة محددة (يمكن حساب قيمها) أو عشوائية. التصنيف حسب التناظر يعطي زوجية أو فردية، وحسب الاستمرارية يعطي متقطعة أو مستمرة.",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
@@ -1644,10 +1497,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bsp501-h-chx_40-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "الثبات مع الزمن يعني أن إزاحة إشارة الدخل تؤدي إلى إزاحة إشارة الخرج بالمقدار نفسه.",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
@@ -1678,19 +1528,19 @@
   {
    "id": "bsp501-h-chx_43",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_43-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "قانون شانون هو:",
+   "images": [
+    {
+     "image": "images/bsp501-h-chx_43-n1.png",
+     "alt": "fs = 2 fmax"
+    }
+   ],
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bsp501-h-chx_43-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "قانون شانون يشترط أن يكون تردد التقطيع أكبر من ضعف التردد الأعظمي أو يساويه. أما المساواة، أي ضعف التردد الأعظمي تماما، فهي قانون نايكوست.",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
@@ -1728,10 +1578,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bsp501-h-chx_47-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "الأقطاب هي القيم التي تعدم المقام. أما القيم التي تعدم البسط فهي الأصفار.",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
@@ -1870,10 +1717,7 @@
   {
    "id": "bsp501-h-chx_62",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_62-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "إشارة التابع الإسي تكون متزايد عندما يكون أساس التابع الأسي أكبر من الواحد : a > 1.",
    "choices": [
     "صح",
     "خطأ"
@@ -1953,35 +1797,24 @@
     }
    ],
    "answer": 2,
-   "topic": "الأسئلة الامتحانية"
+   "topic": "الأسئلة الامتحانية",
+   "fixedOrder": true
   },
   {
    "id": "bsp501-h-chx_69",
    "kind": "single",
-   "text": "مانوع هذه الإشارة :",
+   "text": "ما نوع هذه الإشارة :",
    "images": [
     {
-     "image": "images/bsp501-h-chx_69-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bsp501-h-chx_69-n1.png",
+     "alt": "إشارة δ(t): سهم شاقولي ارتفاعه 1 عند t = 0، وصفر فيما عدا ذلك"
     }
    ],
    "choices": [
-    {
-     "image": "images/bsp501-h-chx_69-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bsp501-h-chx_69-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bsp501-h-chx_69-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bsp501-h-chx_69-D.png",
-     "alt": "الخيار D"
-    }
+    "إشارة المستطيلة (The Unit Rectangle rect)",
+    "إشارة الجيبية (The Sinusoidal Signal)",
+    "إشارة الخطوة الواحدية (The Unit step)",
+    "إشارة النبضة الواحدية – ديراك (The Unit Impulse)"
    ],
    "answer": 3,
    "topic": "الأسئلة الامتحانية"
@@ -1989,27 +1822,18 @@
   {
    "id": "bsp501-h-chx_70",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_70-1.png",
-    "alt": "صورة السؤال"
-   },
-   "choices": [
+   "text": "تكون الإشارة ذات الصفة :",
+   "images": [
     {
-     "image": "images/bsp501-h-chx_70-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bsp501-h-chx_70-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bsp501-h-chx_70-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bsp501-h-chx_70-D.png",
-     "alt": "الخيار D"
+     "image": "images/bsp501-h-chx_70-n1.png",
+     "alt": "f(t) = 0 if t ≠ 0 ، f(t) = 1 if t = 0"
     }
+   ],
+   "choices": [
+    "إشارة المستطيلة (The Unit Rectangle rect)",
+    "إشارة الجيبية (The Sinusoidal Signal)",
+    "إشارة الخطوة الواحدية (The Unit step)",
+    "إشارة النبضة الواحدية – ديراك (The Unit Impulse)"
    ],
    "answer": 3,
    "topic": "الأسئلة الامتحانية"
@@ -2116,7 +1940,8 @@
     }
    ],
    "answer": 1,
-   "topic": "الأسئلة الامتحانية"
+   "topic": "الأسئلة الامتحانية",
+   "fixedOrder": true
   },
   {
    "id": "bsp501-h-chx_78",
@@ -2231,10 +2056,7 @@
   {
    "id": "bsp501-h-chx_85",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_85-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "إذا كانت K في الإشارة n(Kt) أكبر من الواحد تكون العملية :",
    "choices": [
     "Attenuation",
     "Amplify",
@@ -2247,10 +2069,7 @@
   {
    "id": "bsp501-h-chx_86",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_86-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "إذا كان لدينا x(t) → kx(t) وكانت ‎0 < K < 1‎ تكون:",
    "choices": [
     "Attenuation",
     "Amplify",
@@ -2263,19 +2082,13 @@
   {
    "id": "bsp501-h-chx_87",
    "kind": "single",
-   "text": {
-    "image": "images/bsp501-h-chx_87-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "عندما نضع nT بدل t يسمى الدور بالثواني.",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bsp501-h-chx_87-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "وضع nT بدل t يسمى تقطيع الإشارة، حيث T دور التقطيع وn رقم العينة.",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
@@ -2298,8 +2111,8 @@
    "text": "أي من رسمات تمثل Hanning window:",
    "images": [
     {
-     "image": "images/bsp501-h-chx_90-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bsp501-h-chx_90-n1.png",
+     "alt": "منحنيان بمحور Samples من 1 إلى 64 ومحور Amplitude من 0 إلى 1: الرسم A طرفاه عند 0.08 تقريبا، والرسم B طرفاه عند 0"
     }
    ],
    "choices": [
@@ -2307,10 +2120,7 @@
     "الرسم B"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bsp501-h-chx_90-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "نافذة Hanning تبدأ وتنتهي عند الصفر، وهي الرسم B. الرسم A يبدأ وينتهي عند 0.08 تقريبا، وهي نافذة Hamming.",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   },
@@ -2320,8 +2130,8 @@
    "text": "أي من رسمات تمثل Gaussian window:",
    "images": [
     {
-     "image": "images/bsp501-h-chx_91-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bsp501-h-chx_91-n1.png",
+     "alt": "منحنيان بمحور Samples من 1 إلى 64 ومحور Amplitude من 0 إلى 1: الرسم A طرفاه عند 0.05 تقريبا، والرسم B أضيق وطرفاه عند 0"
     }
    ],
    "choices": [
@@ -2329,10 +2139,7 @@
     "الرسم B"
    ],
    "answer": 0,
-   "why": {
-    "image": "images/bsp501-h-chx_91-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "الرسم A طرفاه عند 0.05 تقريبا، وهي نافذة Gaussian. الرسم B أضيق ويبدأ وينتهي عند الصفر، وهي نافذة Blackman.",
    "topic": "الأسئلة الامتحانية",
    "fixedOrder": true
   }

@@ -1415,8 +1415,8 @@
    "text": "ما خرج :",
    "images": [
     {
-     "image": "images/bmp601-h-exam_14-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bmp601-h-exam_14-n1.png",
+     "alt": "Toast.makeText(getApplicationContext(), \"Hello SVU Students\", Toast.LENGTH_LONG).show();"
     }
    ],
    "choices": [
@@ -1540,8 +1540,8 @@
    "text": "ما الذي يفعله الكود التالي ؟",
    "images": [
     {
-     "image": "images/bmp601-h-exam_25-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bmp601-h-exam_25-n1.png",
+     "alt": "Intent intent = new Intent(this, ActivityName.class);\nstartActivity(intent);"
     }
    ],
    "choices": [
@@ -1559,8 +1559,8 @@
    "text": "لنفترض أن لديك جزء التعليمات البرمجي التالي ، يقوم جزء التعليمات البرمجي بنقل اسم المستخدم المضمن في et_Username من النشاط الأول إلى النشاط الثاني\nأي من الأسطر المرقمة السابقة يحتوي على خطأ في البرمجة ؟",
    "images": [
     {
-     "image": "images/bmp601-h-exam_26-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bmp601-h-exam_26-n1.png",
+     "alt": "1) Intent intent = new Intent(First.this, Second.class);\n2) Bundle b = new Bundle();\n3) b.putString(\"Username\", et_Username.getText().toString());\n4) intent.putExtra(b);\n5) startActivity(intent);"
     }
    ],
    "choices": [
@@ -1606,8 +1606,8 @@
    "text": "في التعليمات التالية يتم استخدام الإجرائية التالية لإضافة قوائم :\nما هو ناتج تنفيذ الإجرائية السابقة ؟",
    "images": [
     {
-     "image": "images/bmp601-h-exam_29-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bmp601-h-exam_29-n1.png",
+     "alt": "public boolean onCreateOptionsMenu(Menu menu) {\n    return super.onCreateOptionsMenu(menu);\n    menu.add(0, 1, 0, \"Reset\");\n    menu.add(0, 2, 1, \"Quit\");\n}"
     }
    ],
    "choices": [
@@ -1645,8 +1645,8 @@
    "text": "إلى ماذا يشير الوسيط this في العبارة البرمجية التالية ؟",
    "images": [
     {
-     "image": "images/bmp601-h-exam_32-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bmp601-h-exam_32-n1.png",
+     "alt": "Toast.makeText(this, String.valueOf(100), Toast.LENGTH_LONG);"
     }
    ],
    "choices": [
@@ -1664,8 +1664,8 @@
    "text": "ما هو خرج تنفيذ التعليمة التالية ؟",
    "images": [
     {
-     "image": "images/bmp601-h-exam_33-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bmp601-h-exam_33-n1.png",
+     "alt": "Toast.makeText(this, String.valueOf(100), Toast.LENGTH_LONG);"
     }
    ],
    "choices": [
@@ -2053,8 +2053,8 @@
    "text": "ما هي قيمة المتحول result بعد تنفيذ النص البرمجي التالي في بيئة أندرويد؟",
    "images": [
     {
-     "image": "images/bmp601-h-exam_80-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bmp601-h-exam_80-n1.png",
+     "alt": "SharedPreferences sharedPref = getSharedPreferences(\"MyPrefs\", Context.MODE_PRIVATE);\nSharedPreferences.Editor editor = sharedPref.edit();\n\neditor.putString(\"hi\", \"helow\");\neditor.putString(\"finish\", \"thanks\");\neditor.apply();\n\nString result = sharedPref.getString(\"helow\", \"finish\");"
     }
    ],
    "choices": [

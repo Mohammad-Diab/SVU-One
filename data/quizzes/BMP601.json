@@ -4312,18 +4312,21 @@
    "text": "ما هي الشيفرة التي ستكتبها لإنشاء مصفوفة في ملف String s.xml ؟",
    "choices": [
     {
-     "image": "images/bmp601-h-ite5_1-A.png",
-     "alt": "الخيار A"
+     "image": "images/bmp601-h-ite5_1-n1.png",
+     "alt": "<String -array name=”days”>\n<item>Sunday</item>\n<item>Monday</item>\n<item>Tuesday</item>\n<String -array/>"
     },
     {
-     "image": "images/bmp601-h-ite5_1-B.png",
-     "alt": "الخيار B"
+     "image": "images/bmp601-h-ite5_1-n2.png",
+     "alt": "<String  name=”days”>\n<item>Sunday</item>\n<item>Monday</item>\n<item>Tuesday</item>\n< String/>"
     },
     {
-     "image": "images/bmp601-h-ite5_1-C.png",
-     "alt": "الخيار C"
+     "image": "images/bmp601-h-ite5_1-n3.png",
+     "alt": "string item[3];\n<item>Sunday</item>\n<item>Monday</item>\n<item>Tuesday</item>"
     },
-    "لا شيء مما سبق"
+    {
+     "image": "images/bmp601-h-ite5_1-n4.png",
+     "alt": "لا شيء مما سبق"
+    }
    ],
    "answer": 0,
    "topic": "واجهة المستخدم والعناصر الأساسية (CH5)",
@@ -4539,8 +4542,8 @@
    "text": "ماذا تفعل الكتلة التالي من التعليمات البرمجية ؟",
    "images": [
     {
-     "image": "images/bmp601-h-ite6_10-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bmp601-h-ite6_10-n1.png",
+     "alt": "Toast toast = Toast.makeText(this,\"Android ATC\",\nToast.LENGTH_LONG);\ntoast.setGravity(Gravity.TOP|Gravity.RIGHT, 0, 0); toast.show(\n);"
     }
    ],
    "choices": [
@@ -4991,18 +4994,21 @@
    "text": "تريد تخزين اسم موقع الويب باستخدام SharedPrefrences . اختر الخيار الصحيح للقيام بذلك :",
    "choices": [
     {
-     "image": "images/bmp601-h-ite10_7-A.png",
-     "alt": "الخيار A"
+     "image": "images/bmp601-h-ite10_7-n1.png",
+     "alt": "SharedPreferences obj=getSharedPreferences(\"MySharedFile\",\nContext.MODE_PRIVATE);\nobj.putString(“name”, “CareerRide.com”);\nobj.commit();"
     },
     {
-     "image": "images/bmp601-h-ite10_7-B.png",
-     "alt": "الخيار B"
+     "image": "images/bmp601-h-ite10_7-n2.png",
+     "alt": "SharedPreferences obj= new SharedPreferences (\"MySharedFile\",\nContext.MODE_PRIVATE);\nString n=obj.getString(\"name\", null);"
     },
     {
-     "image": "images/bmp601-h-ite10_7-C.png",
-     "alt": "الخيار C"
+     "image": "images/bmp601-h-ite10_7-n3.png",
+     "alt": "SharedPreferences obj=getSharedPreferences(\"MySharedFile\",\nContext.MODE_PRIVATE);\nEditor editor=obj.edit();\neditor.putString(“name”, “CareerRide.com”);\neditor.commit();"
     },
-    "لا شيء مما سبق"
+    {
+     "image": "images/bmp601-h-ite10_7-n4.png",
+     "alt": "لا شيء مما سبق"
+    }
    ],
    "answer": 2,
    "topic": "حفظ المعطيات بشكل دائم (CH10)",
@@ -5014,18 +5020,21 @@
    "text": "تريد قراءة اسم موقع الويب باستخدام SharedPrefrences . اختر الخيار الصحيح للقيام بذلك :",
    "choices": [
     {
-     "image": "images/bmp601-h-ite10_8-A.png",
-     "alt": "الخيار A"
+     "image": "images/bmp601-h-ite10_8-n1.png",
+     "alt": "SharedPreferences obj=getSharedPreferences(\"MySharedFile \",\nContext.MODE_PRIVATE);\nString n=obj.getString(\"name\", null);"
     },
     {
-     "image": "images/bmp601-h-ite10_8-B.png",
-     "alt": "الخيار B"
+     "image": "images/bmp601-h-ite10_8-n2.png",
+     "alt": "SharedPreferences obj= new SharedPreferences (\"MySharedFile\",\nContext.MODE_PRIVATE);\nString n=obj.getString(\"name\", null);"
     },
     {
-     "image": "images/bmp601-h-ite10_8-C.png",
-     "alt": "الخيار C"
+     "image": "images/bmp601-h-ite10_8-n3.png",
+     "alt": "String n=obj.getString(\"name\", null);"
     },
-    "لا شيء مما سبق"
+    {
+     "image": "images/bmp601-h-ite10_8-n4.png",
+     "alt": "لا شيء مما سبق"
+    }
    ],
    "answer": 0,
    "topic": "حفظ المعطيات بشكل دائم (CH10)",

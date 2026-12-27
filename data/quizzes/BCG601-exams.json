@@ -1188,16 +1188,13 @@
   {
    "id": "bcg601-h-chx_2",
    "kind": "single",
-   "text": "عندما لا يريد المبرمج الرسم والإظهار على كامل الشاشة فإنه يستخدم التابع Main :port",
+   "text": "عندما لا يريد المبرمج الرسم والإظهار على كامل الشاشة فإنه يستخدم التابع Main port:",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_2-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "التابع الصحيح هو view port، وهو الذي يحدد جزء النافذة الذي يتم الرسم فيه.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1210,10 +1207,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_4-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "يمكن باستخدام مجموعة من المثلثات تشكيل مضلعات مقعرة أو محدبة، فالنتيجة ليست مضلعا محدبا دوما.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1238,29 +1232,20 @@
     "خطأ"
    ],
    "answer": 0,
-   "why": {
-    "image": "images/bcg601-h-chx_7-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "القص Clipping يحذف الأغراض الكاملة أو أجزاء الأغراض الواقعة خارج view volume، ويبقي ما داخله.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
   {
    "id": "bcg601-h-chx_9",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_9-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "تقوم shadow mask بمزج الألوان الثلاثة (الأحمر، الأخضر، الأزرق) وتحديد اللون الخليط للبيكسل المراد إظهاره:",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_9-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "قناع الظل shadow mask صفيحة معدنية مثقوبة توجه شعاع كل مدفع إلى الفسفور الخاص به، ولا تمزج الألوان. المزج يحدث في عين المشاهد لتقارب النقاط.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1279,10 +1264,7 @@
   {
    "id": "bcg601-h-chx_11",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_11-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "تستخدم إحدى الخوارزميتين Flood Fill & Boundary Fill في تعبئة المضلعات:",
    "choices": [
     "صح",
     "خطأ"
@@ -1300,10 +1282,7 @@
     "خطأ"
    ],
    "answer": 0,
-   "why": {
-    "image": "images/bcg601-h-chx_13-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "تحتاج DDA في كل خطوة إلى تدوير القيمة الحقيقية إلى أقرب عدد صحيح، فهي لم تتحاش عملية التدوير التي تستهلك الوقت.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1322,10 +1301,7 @@
   {
    "id": "bcg601-h-chx_15",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_15-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "في الإسقاط الأيزومتري (isometric)، تكون الزوايا التي يضعها الغرض (مستوي الإسقاط) مع المحاور الثلاثة الأساسية للمشهد متساوية:",
    "choices": [
     "صح",
     "خطأ"
@@ -1375,10 +1351,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_19-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "يتضمن التحويل بين النافذة Window ومنفذ العرض Viewport إزاحة Translation، فمصفوفته تآلفية Affine وليست خطية دوما. وهي مصفوفة مركبة من ثلاث عمليات متتالية.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1415,10 +1388,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_25-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "لا توجد في Midpoint عمليات ضرب، وكل حساباتها على أعداد صحيحة، وهذا من محاسنها.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1469,19 +1439,13 @@
   {
    "id": "bcg601-h-chx_30",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_30-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "في الـ Raster Display تعاني فقط الصور التي يتم تمثيل Pixel فيها ب ‎32 bit‎ من مشكلة Flickering:",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_30-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "ترتبط مشكلة Flickering بمعدل التحديث Refresh Rate، ولا علاقة لها بعدد البتات لكل بيكسل.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1494,10 +1458,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_31-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "تظهر المستقيمات المائلة في Raster Display مدرجة لأنها تقرب إلى بيكسلات. المستقيمات النظيفة ميزة Vector Display.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1550,10 +1511,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_38-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "المستخدم في الإحياء والإظهار الحقيقي هو double buffer، أما Vector Display فيستخدم في الراسمات.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1624,19 +1582,13 @@
   {
    "id": "bcg601-h-chx_48",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_48-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "يتواجد 3 أنماط لمسية هي resistive, negative, capacitive:",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_48-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "الأنماط الثلاثة هي resistive, surface wave, capacitive، ولا يوجد نمط negative.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1649,10 +1601,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_49-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "يستخدم Adobe Photoshop في تعديل ومعالجة الصور ثنائية البعد. أما النمذجة والإحياء ثلاثي الأبعاد فلهما برامج مثل Blender وMaya و3ds Max.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1743,19 +1692,13 @@
   {
    "id": "bcg601-h-chx_60",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_60-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتجنب الخبو يجري الإنعاش بمعدل 60 مرة بالدقيقة على الأقل:",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_60-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "المعدل المطلوب 60 مرة بالثانية على الأقل، وليس بالدقيقة.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1784,10 +1727,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_62-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "يستخدم الجداء الشعاعي: إذا بقيت إشارته نفسها بين كل ضلعين متتاليين كان المضلع محدبا، وإذا تغيرت كان مقعرا.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1816,10 +1756,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_65-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "تفحص Boundary Fill لون البيكسل قبل تلوينه فلا تعيد تلوينه. تكرار تلوين البيكسل نفسه من مساوئ خوارزمية Moving The Pen.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1874,38 +1811,26 @@
   {
    "id": "bcg601-h-chx_71",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_71-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لون نقطة P وفق النظام RGB حيث فيه P(1, 1, 1) هو أبيض:",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 0,
-   "why": {
-    "image": "images/bcg601-h-chx_71-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "اجتماع المركبات الثلاث بقيمتها العظمى يعطي الأبيض. الأسود (0,0,0)، والأحمر (1,0,0)، والأخضر (0,1,0)، والأزرق (0,0,1).",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
   {
    "id": "bcg601-h-chx_74",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_74-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "يتم ترتيب الحواف في قائمة الحواف Edge Table من الأسفل إلى الأعلى حسب تزايد إحداثيات y لرأس (vertex) الحافة السفلى:",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 0,
-   "why": {
-    "image": "images/bcg601-h-chx_74-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "هذا ترتيب Edge Table. أما قائمة الحواف الفعالة Edge Active Table فلا ترتب بهذه الطريقة، بل حسب x نقاط التقاطع مع خط المسح، ولو ذكرت في السؤال لكانت الإجابة «خطأ».",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -1964,19 +1889,13 @@
   {
    "id": "bcg601-h-chx_83",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_83-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "في النظام اللوني الحقيقي True Color System بدون شفافية يتم تعديل كل بيكسل ب 32 بت فقط:",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_83-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "بدون شفافية يكون العدد عادة 24 بت: 8 بتات لكل من الأحمر والأخضر والأزرق.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -2011,10 +1930,7 @@
   {
    "id": "bcg601-h-chx_87",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_87-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "التحويلات الهندسية هي تبديلية: انسحاب T1 ثم انسحاب T2:",
    "choices": [
     "صح",
     "خطأ"
@@ -2026,19 +1942,13 @@
   {
    "id": "bcg601-h-chx_90",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_90-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "يسمى ال Frame Buffer الذي تمثل فيه كل بيكسل بـ 1 بت باسم pixmap:",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_90-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "عندما يمثل كل بيكسل ببت واحد يسمى bitmap، أما pixmap فلأكثر من بت لكل بيكسل.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -2078,10 +1988,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_93-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "الترتيب الصحيح: انسحاب نحو المركز، ثم تدوير، ثم انسحاب عكوس.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -2134,10 +2041,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_100-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "الحزم الثلاث التي تطلقها أجهزة CRT حزم إلكترونية عديمة اللون وغير مرئية. تصدر الألوان RGB من الطبقة الفسفورية على سطح الشاشة الداخلي عند اصطدام الإلكترونات بها.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -2188,10 +2092,7 @@
   {
    "id": "bcg601-h-chx_105",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_105-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "تسمى الرؤية التي يؤمنها head mounted display (HMD) بالرؤية stereoscopic:",
    "choices": [
     "صح",
     "خطأ"
@@ -2203,16 +2104,13 @@
   {
    "id": "bcg601-h-chx_106",
    "kind": "single",
-   "text": "لا ترتبط دقة الاظهار Resolution في CRT بنظام الانحراف والتركيز :focusing and defection system",
+   "text": "لا ترتبط دقة الاظهار Resolution في CRT بنظام الانحراف والتركيز focusing and deflection system:",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_106-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "ترتبط بهما ارتباطا وثيقا، لأن نظامي التركيز والانحراف يحددان مدى صغر بقعة شعاع الإلكترونات على الفسفور.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -2225,10 +2123,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_107-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "تساوي الكثافة عند تساوي المساحات خاصية Un-weighted. أما في Weighted فالمساحة الأقرب إلى مركز البيكسل تؤثر أكثر.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -2269,10 +2164,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_110-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "تتحدد الدقة بعدد البيكسلات الأفقية والعمودية فقط. أما عدد البتات في كل بيكسل فيحدد العمق اللوني، أي عدد الألوان.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -2285,10 +2177,7 @@
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_111-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "تعتمد Cohen-Sutherland على نافذة قص مستطيلة فقط. الخوارزمية التي تعمم للقص بمضلع محدب هي Cyrus-Beck.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
@@ -2319,10 +2208,7 @@
   {
    "id": "bcg601-h-chx_117",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_117-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "إذا كان عدد نقاط التحكم في منحني Bezier هو N فإن درجة كثير الحدود تكون N-1:",
    "choices": [
     "صح",
     "خطأ"
@@ -2346,29 +2232,20 @@
   {
    "id": "bcg601-h-chx_123",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_123-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "تتميز خوارزمية Digital Differential Analyzer بقدرتها على تحاشي العمليات بالفاصلة العائمة Floating point (real) :",
    "choices": [
     "صح",
     "خطأ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_123-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "تجمع DDA ميلا حقيقيا في كل خطوة، فهي تستخدم الفاصلة العائمة. الخوارزمية التي تتحاشاها هي Bresenham.",
    "topic": "صح / خطأ",
    "fixedOrder": true
   },
   {
    "id": "bcg601-h-chx_124",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_124-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "عند تمثيل شبكة المضلعات (polygon mesh) باستخدام كلاً من قائمة الرؤوس (vertex list) وقائمة المضلعات (Polygon list) يتم تخزين كل رأس مرة واحدة فقط.",
    "choices": [
     "صح",
     "خطأ"
@@ -2380,10 +2257,7 @@
   {
    "id": "bcg601-h-chx_125",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_125-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "في حال تمثيل شبكة المضلعات (Polygon Mesh) عن طريق تحديد إحداثيات الرؤوس لكل مضلع بشكل مستقل (Explicit Representation) ، فإن هذا سوف يستهلك ذاكرة بحجم كبير بسبب تكرار تخزين إحداثيات الرؤوس المشتركة.",
    "choices": [
     "صح",
     "خطأ"
@@ -2395,10 +2269,7 @@
   {
    "id": "bcg601-h-chx_126",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_126-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "يمكننا رسم 4 مضلعات رباعية (Quadrilaterals) من خلال 10 نقاط فقط في مكتبة OpenGL",
    "choices": [
     "صح",
     "خطأ"
@@ -2412,22 +2283,10 @@
    "kind": "single",
    "text": "في الإسقاط isometric تكون:",
    "choices": [
-    {
-     "image": "images/bcg601-h-chx_129-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bcg601-h-chx_129-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bcg601-h-chx_129-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bcg601-h-chx_129-D.png",
-     "alt": "الخيار D"
-    }
+    "الزوايا بين مرتسمات المحاور الأساسية الثلاثة على الشاشة متساوية وتساوي 120 درجة، ويُطبّق نفس عامل التقييس على كافة المحاور",
+    "الزوايا بين مرتسمات المحاور الأساسية الثلاثة على الشاشة متساوية وتساوي 120 درجة، ويُطبّق نفس عامل التقييس على محورين فقط.",
+    "الزوايا بين مرتسمات المحاور الأساسية الثلاثة على الشاشة متساوية وتساوي 120 درجة، ويُطبّق نفس عامل التقييس على محور وحيد فقط.",
+    "الزوايا بين مرتسمات المحاور الأساسية الثلاثة على الشاشة قائمة وتساوي 90 درجة، ويُطبّق نفس عامل التقييس على كافة المحاور."
    ],
    "answer": 0,
    "topic": "اختيار من متعدد"
@@ -2449,27 +2308,12 @@
   {
    "id": "bcg601-h-chx_132",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_132-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "كم نقطة لرسم 3 خطوط من نمط gline-strip:",
    "choices": [
-    {
-     "image": "images/bcg601-h-chx_132-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bcg601-h-chx_132-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bcg601-h-chx_132-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bcg601-h-chx_132-D.png",
-     "alt": "الخيار D"
-    }
+    "2",
+    "3",
+    "4",
+    "5"
    ],
    "answer": 2,
    "topic": "اختيار من متعدد"
@@ -2479,34 +2323,23 @@
    "kind": "single",
    "text": "اختر الإجابة الصحيحة:",
    "choices": [
-    {
-     "image": "images/bcg601-h-chx_133-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bcg601-h-chx_133-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bcg601-h-chx_133-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bcg601-h-chx_133-D.png",
-     "alt": "الخيار D"
-    }
+    "في الحالة العامة يتعلق الإسقاط projection بمحدد وحيد فقط هو توضع مستوى الإسقاط.",
+    "في الإسقاط isometric تكون الزاوية بين مستوي الإسقاط ومحاور الإحداثيات 90 درجة ويطبق نفس التقييس على كافة المحاور.",
+    "تعرف الأنظمة البيانية أنها وسيط ربط بين التطبيقات البرمجية والمستخدم.",
+    "كل ما سبق صحيح"
    ],
    "answer": 2,
-   "topic": "اختيار من متعدد"
+   "topic": "اختيار من متعدد",
+   "fixedOrder": true
   },
   {
    "id": "bcg601-h-chx_134",
    "kind": "single",
-   "text": "نستخدم المصفوفة التالية عند إجراء أحد التحويلات الهندسية المتجانسة :Homogenous Geometrical Transformation",
+   "text": "نستخدم المصفوفة التالية عند إجراء أحد التحويلات الهندسية المتجانسة Homogenous Geometrical Transformation:",
    "images": [
     {
-     "image": "images/bcg601-h-chx_134-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bcg601-h-chx_134-n1.png",
+     "alt": "مصفوفة 4×4 أسطرها: X 0 0 0 ثم ‎0 X 0 0‎ ثم ‎0 0 X 0‎ ثم ‎0 0 0 1‎"
     }
    ],
    "choices": [
@@ -2569,10 +2402,7 @@
   {
    "id": "bcg601-h-chx_138",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_138-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "لتدوير غرض بزاوية 45 درجة حول نقطة ثابتة ‎(4.0, 5.0, 6.0)‎ باستخدام OpenGL نكتب الترميز التالي ومن اليسار إلى اليمين:",
    "choices": [
     "glMatrixMode(GL_MODELVIEW); glLoadidentity(); glRotatef(45.0 , -4.0, -5.0, 6.0)",
     "glMatrixMode(GL_MODELVIEW); glLoadidentity(); glTranslatef(-4.0 , -5.0, 6.0)",
@@ -2639,10 +2469,7 @@
   {
    "id": "bcg601-h-chx_142",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_142-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "في أي من خوارزميات التلوين التالية عند تلوين البيكسل بلون معين (Fill color) يتم التحقق من شرطين هما لون البيكسل لا يساوي لون الحدود (border color) - لون البيكسل لا يساوي اللون (Fill color):",
    "choices": [
     "Boundary Fill Algorithm",
     "Flood Fill Algorithm",
@@ -2659,14 +2486,14 @@
    "text": "ما قيمة المصفوفة الموجودة في قمة المكدس بعد تنفيذ التعليمات التالية:",
    "images": [
     {
-     "image": "images/bcg601-h-chx_143-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bcg601-h-chx_143-n1.png",
+     "alt": "Loadidentity(); PushMatrix(); Translate (2, 2); DrawTable(); PushMatrix; Rotatez(45); Translate (3, 1); Draw Book()"
     }
    ],
    "choices": [
-    "|*Rz (45) *T (3,1)",
-    "|*T (2,2) *Rz (45) *T (3,1)",
-    "|*Rz (45) *Rz (45) *T(2,2)",
+    "I*Rz (45) *T (3,1)",
+    "I*T (2,2) *Rz (45) *T (3,1)",
+    "I*Rz (45) *Rz (45) *T(2,2)",
     "T (3,1)"
    ],
    "answer": 1,
@@ -2690,14 +2517,11 @@
   {
    "id": "bcg601-h-chx_146",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_146-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "كل النقاط ما عدا واحدة تمثل نفس النقطة:",
    "images": [
     {
-     "image": "images/bcg601-h-chx_146-2.png",
-     "alt": "صورة السؤال"
+     "image": "images/bcg601-h-chx_146-n1.png",
+     "alt": "أربع نقاط بإحداثيات متجانسة: P1 = (3, 4, 2, 0.5)، P2 = (9, 12, 6, 1)، P3 = (24, 32, 16, 4)، P4 = (18, 24, 12, 3)"
     }
    ],
    "choices": [
@@ -2712,36 +2536,22 @@
   {
    "id": "bcg601-h-chx_148",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_148-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "من أفضل (Boundary Fill):\n‎4 Fill: ____   8 Fill: ____‎",
    "images": [
     {
-     "image": "images/bcg601-h-chx_148-2.png",
-     "alt": "صورة السؤال"
+     "image": "images/bcg601-h-chx_148-n1.png",
+     "alt": "شبكتان لحدود زرقاء من مربعين متصلين قطريا: في ‎4 Fill‎ امتلأ المربع السفلي فقط بالأحمر، وفي ‎8 Fill‎ امتلأ المربعان"
     }
    ],
    "choices": [
-    {
-     "image": "images/bcg601-h-chx_148-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bcg601-h-chx_148-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bcg601-h-chx_148-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bcg601-h-chx_148-D.png",
-     "alt": "الخيار D"
-    }
+    "4",
+    "8",
+    "جميع ما سبق صحيح.",
+    "جميع ما سبق خاطئ"
    ],
    "answer": 1,
-   "topic": "اختيار من متعدد"
+   "topic": "اختيار من متعدد",
+   "fixedOrder": true
   },
   {
    "id": "bcg601-h-chx_149",
@@ -2803,22 +2613,10 @@
    "kind": "single",
    "text": "اختر الإجابة الصحيحة:",
    "choices": [
-    {
-     "image": "images/bcg601-h-chx_156-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bcg601-h-chx_156-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bcg601-h-chx_156-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bcg601-h-chx_156-D.png",
-     "alt": "الخيار D"
-    }
+    "في خوارزمية weightedarea تكون كافة البكسلات في منطقة مرتبطة بالمستقيم المراد رسمه لها نفس الكثافة الضوئية intensity.",
+    "يمكن ببساطة تغيير ابعاد الاغراض في مشهد عن طريق تغيير ابعاد view port.",
+    "تعطي خوارزمية Bresenham نتائج جيدة فقط من اجل المستقيمات ذات ميل أصغر من 1,0.",
+    "كل الإجابات خاطئة."
    ],
    "answer": 1,
    "topic": "اختيار من متعدد"
@@ -2892,8 +2690,8 @@
    "text": "نستخدم المصفوفة التالية عند إجراء أحد التحويلات الهندسية المتجانسة Homogenous Geometrical Transformation:",
    "images": [
     {
-     "image": "images/bcg601-h-chx_162-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bcg601-h-chx_162-n1.png",
+     "alt": "مصفوفة 4×4 أسطرها: ‎2 0 0 0‎ ثم ‎0 5 0 0‎ ثم ‎0 0 3 0‎ ثم ‎0 0 0 1‎"
     }
    ],
    "choices": [
@@ -2910,27 +2708,12 @@
   {
    "id": "bcg601-h-chx_164",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_164-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "يكون اللون نقيًا (Completely Pure Color) وبنسبة نقاء ‎100%‎ ، عندما:",
    "choices": [
-    {
-     "image": "images/bcg601-h-chx_164-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bcg601-h-chx_164-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bcg601-h-chx_164-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bcg601-h-chx_164-D.png",
-     "alt": "الخيار D"
-    }
+    "يكون الفرق بين Ew و Ed أكبر ما يمكن",
+    "يكون Ew = Ed",
+    "يوجد طول موجة واحد مسيطر وتكون Ew = 0",
+    "لا يوجد طول موجة مسيطر وتكون Ew مساوية للصفر"
    ],
    "answer": 2,
    "topic": "اختيار من متعدد"
@@ -2938,33 +2721,15 @@
   {
    "id": "bcg601-h-chx_165",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_165-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "يكون نقاء اللون (Purity) مساوياً لـ ‎0%‎ عندما:",
    "choices": [
-    {
-     "image": "images/bcg601-h-chx_165-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bcg601-h-chx_165-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bcg601-h-chx_165-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bcg601-h-chx_165-D.png",
-     "alt": "الخيار D"
-    }
+    "يكون Ew مساوياً للصفر",
+    "يوجد طول موجة واحد مسيطر",
+    "لا يوجد طول موجة مسيطر وتكون Ew = Ed",
+    "يكون الفرق بين Ew و Ed أكبر ما يمكن"
    ],
    "answer": 2,
-   "why": {
-    "image": "images/bcg601-h-chx_165-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "نقاء ‎0%‎ يعني لونا أبيض: لا توجد موجة مسيطرة وEw = Ed. ونقاء ‎100%‎ يعني لونا نقيا: موجة واحدة مسيطرة وEw = 0.",
    "topic": "اختيار من متعدد",
    "fixedOrder": true
   },
@@ -2988,8 +2753,8 @@
    "text": "أكمل الفراغ السابع في الشكل (***):",
    "images": [
     {
-     "image": "images/bcg601-h-chx_169-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bcg601-h-chx_169-n1.png",
+     "alt": "مخطط Planar Geometric Projection: يتفرع إلى 1 و2، و2 إلى 3 و6، و3 إلى 4، و4 إلى 5، و6 إلى 7 وCavalier"
     }
    ],
    "choices": [
@@ -2999,10 +2764,7 @@
     "لا شيء مما سبق صحيح"
    ],
    "answer": 2,
-   "why": {
-    "image": "images/bcg601-h-chx_169-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "الإسقاط المستوي نوعان: Perspective (1) وParallel (2). يتفرع Parallel إلى Orthographic (3) وOblique (6). من Orthographic يتفرع Axonometric (4) ثم Isometric (5)، ومن Oblique يتفرع Cabinet (7) وCavalier.",
    "topic": "اختيار من متعدد",
    "fixedOrder": true
   },
@@ -3023,86 +2785,43 @@
   {
    "id": "bcg601-h-chx_171",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_171-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ما هي طريقة تمثيل شبكة المضلعات (polygon mesh) التي تعطي أكبر قدر من معلومات الاتصال ضمن الشبكة؟",
    "choices": [
-    {
-     "image": "images/bcg601-h-chx_171-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bcg601-h-chx_171-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bcg601-h-chx_171-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bcg601-h-chx_171-D.png",
-     "alt": "الخيار D"
-    }
+    "data structure: (قائمة الرؤوس) vertex list",
+    "data structure: (قائمة الرؤوس) ‎vertex list &‎ (قائمة المضلعات) polygon list",
+    "data structure: (قائمة الرؤوس) ‎vertex list &‎ (قائمة المضلعات) ‎polygon list &‎ (قائمة الحواف) edge list",
+    "لا شيء مما سبق صحيح"
    ],
    "answer": 2,
-   "topic": "اختيار من متعدد"
+   "topic": "اختيار من متعدد",
+   "fixedOrder": true
   },
   {
    "id": "bcg601-h-chx_172",
    "kind": "single",
    "text": "حدد الإجابة الصحيحة:",
    "choices": [
-    {
-     "image": "images/bcg601-h-chx_172-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bcg601-h-chx_172-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bcg601-h-chx_172-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bcg601-h-chx_172-D.png",
-     "alt": "الخيار D"
-    }
+    "من أهم مساوئ المكتبة OpenGL بأنها مرتبطة بالآلة device-dependent graphics",
+    "التحويلات الهندسية التالية هي تبديلية: الدوران rotation بزاوية q ثم دوران بزاوية y",
+    "يحافظ التقييس (scale) على الأطوال والزوايا",
+    "كل الإجابات السابقة خاطئة"
    ],
    "answer": 1,
-   "topic": "اختيار من متعدد"
+   "topic": "اختيار من متعدد",
+   "fixedOrder": true
   },
   {
    "id": "bcg601-h-chx_173",
    "kind": "single",
-   "text": {
-    "image": "images/bcg601-h-chx_173-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "اختر الإجابة الصحيحة، علمياً عند إجراء عملية القص (Clipping) للمضلعات:",
    "choices": [
-    {
-     "image": "images/bcg601-h-chx_173-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bcg601-h-chx_173-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bcg601-h-chx_173-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bcg601-h-chx_173-D.png",
-     "alt": "الخيار D"
-    }
+    "قص مضلع محدب (Convex Polygon) ينتج عنه مضلع محدب وحيد أو أكثر",
+    "قص مضلع مقعر (Concave Polygon) قد ينتج عنه عدة مضلعات منفصلة",
+    "كل ما سبق صحيح",
+    "كل ما سبق خاطئ"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bcg601-h-chx_173-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "الخيار الأول خاطئ بسبب عبارة «أو أكثر»: تقاطع مضلع محدب مع نافذة قص محدبة يعطي مضلعا محدبا وحيدا ولا ينقسم إلى مضلعين. ولو وردت العبارة بدون «أو أكثر» لصح الخياران الأول والثاني معا.",
    "topic": "اختيار من متعدد",
    "fixedOrder": true
   },

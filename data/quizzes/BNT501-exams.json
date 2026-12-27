@@ -813,27 +813,12 @@
   {
    "id": "bnt501-h-chx_3",
    "kind": "single",
-   "text": {
-    "image": "images/bnt501-h-chx_3-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "أي مما يلي ليس من أنماط تدفق المعطيات (Data Flow) في الشبكات ؟",
    "choices": [
-    {
-     "image": "images/bnt501-h-chx_3-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bnt501-h-chx_3-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bnt501-h-chx_3-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bnt501-h-chx_3-D.png",
-     "alt": "الخيار D"
-    }
+    "التراسل البسيط (Simplex)",
+    "التراسل نصف المزدوج (Half-duplex)",
+    "التراسل المزدوج الكامل (Full-duplex)",
+    "التراسل الآلي"
    ],
    "answer": 3,
    "topic": "تمارين امتحانية"
@@ -864,7 +849,8 @@
     }
    ],
    "answer": 3,
-   "topic": "تمارين امتحانية"
+   "topic": "تمارين امتحانية",
+   "fixedOrder": true
   },
   {
    "id": "bnt501-h-chx_6",
@@ -888,22 +874,10 @@
    "kind": "single",
    "text": "من مزايا التبديل بالرزم :",
    "choices": [
-    {
-     "image": "images/bnt501-h-chx_7-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bnt501-h-chx_7-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bnt501-h-chx_7-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bnt501-h-chx_7-D.png",
-     "alt": "الخيار D"
-    }
+    "الكفاءة في معالجة الأخطاء",
+    "ضمان تأخير ثابت ومنخفض جداً",
+    "حجز مسار مخصص وثابت بين المرسل والمستقبل",
+    "عدم الحاجة لوجود عناوين (IP Addresses) داخل الرزم"
    ],
    "answer": 0,
    "topic": "تمارين امتحانية"
@@ -911,27 +885,12 @@
   {
    "id": "bnt501-h-chx_10",
    "kind": "single",
-   "text": {
-    "image": "images/bnt501-h-chx_10-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ما هو نوع أوساط النقل الموجهة الذي يُستخدم عند الحاجة إلى عرض حزمة واسع (Broadband) ، خاصة لتقديم خدمات في الزمن الحقيقي؟",
    "choices": [
-    {
-     "image": "images/bnt501-h-chx_10-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bnt501-h-chx_10-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bnt501-h-chx_10-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bnt501-h-chx_10-D.png",
-     "alt": "الخيار D"
-    }
+    "الكوابل المحورية (Coaxial Cables)",
+    "الأسلاك المجدولة غير المحمية (UTP)",
+    "الأسلاك المجدولة المحمية (STP)",
+    "أزواج الأسلاك المجدولة (Twisted Pair)"
    ],
    "answer": 0,
    "topic": "تمارين امتحانية"
@@ -959,7 +918,8 @@
     }
    ],
    "answer": 2,
-   "topic": "تمارين امتحانية"
+   "topic": "تمارين امتحانية",
+   "fixedOrder": true
   },
   {
    "id": "bnt501-h-chx_13",
@@ -979,22 +939,10 @@
    "kind": "single",
    "text": "ما هو الجهاز الذي يستخدم للعنونة المنطقية ؟",
    "choices": [
-    {
-     "image": "images/bnt501-h-chx_17-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bnt501-h-chx_17-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bnt501-h-chx_17-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bnt501-h-chx_17-D.png",
-     "alt": "الخيار D"
-    }
+    "المسير (Router)",
+    "المبدل (Switch)",
+    "المجمع (Hub)",
+    "المكرر (Repeater)"
    ],
    "answer": 0,
    "topic": "تمارين امتحانية"
@@ -1035,7 +983,8 @@
     }
    ],
    "answer": 1,
-   "topic": "تمارين امتحانية"
+   "topic": "تمارين امتحانية",
+   "fixedOrder": true
   },
   {
    "id": "bnt501-h-chx_21",
@@ -1060,15 +1009,13 @@
     }
    ],
    "answer": 2,
-   "topic": "تمارين امتحانية"
+   "topic": "تمارين امتحانية",
+   "fixedOrder": true
   },
   {
    "id": "bnt501-h-chx_22",
    "kind": "single",
-   "text": {
-    "image": "images/bnt501-h-chx_22-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "تقسم أوساط النقل الموجهة (Guided Media) إلى:",
    "choices": [
     "نحاسية وضوئية.",
     "سلكية ولاسلكية.",
@@ -1115,7 +1062,8 @@
     }
    ],
    "answer": 2,
-   "topic": "تمارين امتحانية"
+   "topic": "تمارين امتحانية",
+   "fixedOrder": true
   },
   {
    "id": "bnt501-h-chx_26",
@@ -1140,29 +1088,18 @@
     }
    ],
    "answer": 0,
-   "topic": "تمارين امتحانية"
+   "topic": "تمارين امتحانية",
+   "fixedOrder": true
   },
   {
    "id": "bnt501-h-chx_27",
    "kind": "single",
    "text": "ما هي وظيفة طبقة النقل في نموذج OSI ؟",
    "choices": [
-    {
-     "image": "images/bnt501-h-chx_27-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bnt501-h-chx_27-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bnt501-h-chx_27-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bnt501-h-chx_27-D.png",
-     "alt": "الخيار D"
-    }
+    "إضافة العناوين الفيزيائية (MAC Addresses) للأجهزة",
+    "تشفير البيانات وتغيير صيغتها لتناسب التطبيقات",
+    "تحديد أفضل مسار (Best Path) عبر الشبكات المتباعدة",
+    "التقطيع في الإرسال وإعادة التجميع في الاستقبال"
    ],
    "answer": 3,
    "topic": "تمارين امتحانية"
@@ -1294,10 +1231,7 @@
   {
    "id": "bnt501-h-chx_39",
    "kind": "single",
-   "text": {
-    "image": "images/bnt501-h-chx_39-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "في حال لدينا شبكة تتألف من 4 أجهزة مضيف، يجب اختيار عنوان شبكة Classless ببادئة (Prefix) تساوي:",
    "choices": [
     "30",
     "29",
@@ -1305,10 +1239,7 @@
     "27"
    ],
    "answer": 1,
-   "why": {
-    "image": "images/bnt501-h-chx_39-why.png",
-    "alt": "ملاحظة من الملف"
-   },
+   "why": "نضيف إلى الأجهزة الأربعة 3 عناوين محجوزة فيصبح العدد 7. أصغر قوة للعدد 2 تكفي هي ‎2³ = 8‎، أي 3 خانات للمضيف، فالبادئة ‎32 − 3 = 29‎.‏",
    "topic": "تمارين امتحانية",
    "fixedOrder": true
   },
@@ -1372,27 +1303,12 @@
   {
    "id": "bnt501-h-chx_55",
    "kind": "single",
-   "text": {
-    "image": "images/bnt501-h-chx_55-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ما هو تعريف عملية التلخيص (Summarization - Supernetting) ؟",
    "choices": [
-    {
-     "image": "images/bnt501-h-chx_55-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bnt501-h-chx_55-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bnt501-h-chx_55-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bnt501-h-chx_55-D.png",
-     "alt": "الخيار D"
-    }
+    "تقسيم عنوان شبكة رئيسي واحد إلى عدة شبكات جزئية أصغر ببادئة (Prefix) أكبر.",
+    "تجميع مجموعة من عناوين الشبكة ضمن عنوان واحد تكون قيمة البادئة فيه أقل من قيمة البادئة للأصناف الأصلية بهدف اختزال جداول التوجيه.",
+    "إضافة ترويسة (Header) وتذييل (Trailer) لكتلة المعطيات عند انتقالها من الطبقات العليا إلى الدنيا.",
+    "عملية تحويل العناوين المنطقية (IP) إلى عناوين فيزيائية (MAC) لتسهيل عمل المسيرات."
    ],
    "answer": 1,
    "topic": "تمارين امتحانية"
@@ -1400,27 +1316,12 @@
   {
    "id": "bnt501-h-chx_56",
    "kind": "single",
-   "text": {
-    "image": "images/bnt501-h-chx_56-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ما هو المسمى ورمز الدال على عملية \"التجزئة التقليدية\"‏ (Traditional Subnetting) ؟",
    "choices": [
-    {
-     "image": "images/bnt501-h-chx_56-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bnt501-h-chx_56-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bnt501-h-chx_56-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bnt501-h-chx_56-D.png",
-     "alt": "الخيار D"
-    }
+    "VLSM (التجزئة متغيرة طول قناع الشبكة)",
+    "Aggregation (عملية التجميع أو التلخيص)",
+    "CIDR (توجيه النطاق الداخلي غير التابع للأصناف)",
+    "FLSM (التجزئة ثابتة طول قناع الشبكة)"
    ],
    "answer": 3,
    "topic": "تمارين امتحانية"
@@ -1482,29 +1383,18 @@
     }
    ],
    "answer": 1,
-   "topic": "تمارين امتحانية"
+   "topic": "تمارين امتحانية",
+   "fixedOrder": true
   },
   {
    "id": "bnt501-h-chx_64",
    "kind": "single",
    "text": "فيما يخص البروتوكول OSPF:",
    "choices": [
-    {
-     "image": "images/bnt501-h-chx_64-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bnt501-h-chx_64-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bnt501-h-chx_64-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bnt501-h-chx_64-D.png",
-     "alt": "الخيار D"
-    }
+    "يستخدم الإصدار الثاني (OSPFv2) للعنونة المصنفة (Classful) فقط",
+    "يستخدم الإصدار الثاني للعنونة غير مصنفة Classless والإصدار الثالث للعنونة IPv6",
+    "الإصدار الثالث (OSPFv3) لا يدعم العنونة IPv4",
+    "يعمل الإصدار الثاني والثالث مع عناوين IPv4 فقط"
    ],
    "answer": 1,
    "topic": "تمارين امتحانية"
@@ -1526,22 +1416,10 @@
    "kind": "single",
    "text": "عند المقارنة بين ترويسة إطار HDLC وإطار إيثرنت، ما هي الوظيفة المشتركة للحقل المسمى \"Type\" في كلا البروتوكولين؟",
    "choices": [
-    {
-     "image": "images/bnt501-h-chx_69-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bnt501-h-chx_69-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bnt501-h-chx_69-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bnt501-h-chx_69-D.png",
-     "alt": "الخيار D"
-    }
+    "تحديد العنوان الفيزيائي للجهاز الذي يجب أن يستلم الإطار.",
+    "تحديد نوع بروتوكول الطبقة الثالثة (مثل IPv4 أو IPv6) الذي تم تغليفه داخل الإطار.",
+    "إبلاغ المستقبل ببداية إطار جديد وتحقيق التزامن.",
+    "التحكم في تدفق البيانات ومنع حدوث حلقات (Loops) في الشبكة."
    ],
    "answer": 1,
    "topic": "تمارين امتحانية",
@@ -1566,27 +1444,12 @@
   {
    "id": "bnt501-h-chx_71",
    "kind": "single",
-   "text": {
-    "image": "images/bnt501-h-chx_71-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "ما هو نمط العنونة الذي تُستخدم معلوماته من قبل المسيرات (Routers) على الشبكة للاستدلال على الشبكة التي تنتمي إليها الطرفية المستقبلة (مكان الإرسال المقصود) وتوجيه الرسالة نحوها؟",
    "choices": [
-    {
-     "image": "images/bnt501-h-chx_71-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bnt501-h-chx_71-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bnt501-h-chx_71-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bnt501-h-chx_71-D.png",
-     "alt": "الخيار D"
-    }
+    "العنونة الفيزيائية (Physical Addressing)",
+    "العنونة المنطقية (Logical Addressing)",
+    "عنونة التطبيقات (Application Addressing)",
+    "العنونة المخصصة (Specific Addressing)"
    ],
    "answer": 1,
    "topic": "تمارين امتحانية"
@@ -1594,27 +1457,12 @@
   {
    "id": "bnt501-h-chx_72",
    "kind": "single",
-   "text": {
-    "image": "images/bnt501-h-chx_72-1.png",
-    "alt": "صورة السؤال"
-   },
+   "text": "تُستخدم أرقام المنافذ (Port Numbers) كأداة أساسية لتحقيق العنونة التطبيقية في الشبكات؛ أي من الخيارات التالية يمثل الربط الصحيح بين البروتوكول ورقم المنفذ \"المحجوز\"‏ (Well-known Port) الخاص به؟",
    "choices": [
-    {
-     "image": "images/bnt501-h-chx_72-A.png",
-     "alt": "الخيار A"
-    },
-    {
-     "image": "images/bnt501-h-chx_72-B.png",
-     "alt": "الخيار B"
-    },
-    {
-     "image": "images/bnt501-h-chx_72-C.png",
-     "alt": "الخيار C"
-    },
-    {
-     "image": "images/bnt501-h-chx_72-D.png",
-     "alt": "الخيار D"
-    }
+    "بروتوكول نقل الملفات (FTP Data) يعمل عبر المنفذ 25",
+    "بروتوكول نظام أسماء النطاقات (DNS) يعمل عبر المنفذ 80",
+    "بروتوكول نقل النص الفائق الآمن (HTTPS) يعمل عبر المنفذ 443",
+    "بروتوكول استلام البريد الإلكتروني (POP3) يعمل عبر المنفذ 53"
    ],
    "answer": 2,
    "topic": "تمارين امتحانية"

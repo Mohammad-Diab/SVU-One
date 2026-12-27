@@ -1570,11 +1570,11 @@
    "text": "لدينا التالي:\nما هو عدد السجلات الناتج في حال تنفيذ الاستعلام التالي؟",
    "images": [
     {
-     "image": "images/bdbl501-h-lb16-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bdbl501-h-lb16-n1.png",
+     "alt": "عمودان: ID1 قيمه 0، 2، 4، 12، و ID2 قيمه 6، 8، 10، 9"
     },
     {
-     "image": "images/bdbl501-h-lb16-c2.png",
+     "image": "images/bdbl501-h-lb16-n2.png",
      "alt": "SELECT * FROM A RIGHT JOIN B ON A.ID1 = B.ID2;"
     }
    ],
@@ -1616,11 +1616,11 @@
    "text": "لدينا التالي:\nما هو عدد السجلات الناتج في حال تنفيذ الاستعلام التالي؟",
    "images": [
     {
-     "image": "images/bdbl501-h-lb18-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bdbl501-h-lb18-n1.png",
+     "alt": "عمودان: ID1 قيمه 0، 2، 4، 12، و ID2 قيمه 6، 8، 10، 9"
     },
     {
-     "image": "images/bdbl501-h-lb18-c2.png",
+     "image": "images/bdbl501-h-lb18-n2.png",
      "alt": "SELECT * FROM A INNER JOIN B ON 1=2;"
     }
    ],
@@ -1706,12 +1706,12 @@
    "text": "لدينا الحالة التالية:\nما هي نتيجة الاستعلام الأخير بعد تنفيذ التالي:",
    "images": [
     {
-     "image": "images/bdbl501-h-lb23-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bdbl501-h-lb23-n1.png",
+     "alt": "SQL>create table test(id number primary key,ename varchar2(20));\nTable created.\n\nSQL>create table clonetest as select * from test;\nTable created.\n\nSQL>create or replace trigger copy_test after insert\non test\nfor each row\nbegin\ninsert into clonetest values (:new.id,:new.ename);\nend;\n/\nTrigger created."
     },
     {
-     "image": "images/bdbl501-h-lb23-2.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bdbl501-h-lb23-n2.png",
+     "alt": "insert into test values(1,'samer');\ninsert into test values(2,'ziad');\ninsert into test values(1,'mazen');\ncommit;\nselect * from clonetest;"
     }
    ],
    "choices": [
@@ -1748,8 +1748,8 @@
    "text": "ما نتيجة تنفيذ التالي:",
    "images": [
     {
-     "image": "images/bdbl501-h-lb25-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bdbl501-h-lb25-n1.png",
+     "alt": "create table get_id (id number);\ninsert into get_id values (20);\ncommit;\ninsert into get_id values(30);\nRollback;"
     }
    ],
    "choices": [
@@ -1767,12 +1767,12 @@
    "text": "ما الخطأ في الاستعلام التالي:",
    "images": [
     {
-     "image": "images/bdbl501-h-lb27-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bdbl501-h-lb27-n1.png",
+     "alt": "select department_id, sum(salary)\nfrom employees\ngroup by department_id\norder by first_name;"
     }
    ],
    "choices": [
-    "order by fisrt_name",
+    "order by first_name",
     "group by department_id",
     "from employees",
     "Select sum(salary)"
@@ -1786,8 +1786,8 @@
    "text": "ما هو الاستدعاء الصحيح للإجرائية:",
    "images": [
     {
-     "image": "images/bdbl501-h-lb29-1.png",
-     "alt": "صورة مرافقة للسؤال"
+     "image": "images/bdbl501-h-lb29-n1.png",
+     "alt": "create or replace procedure proc1( v_name in varchar2, v_num out number)\nis\nbegin\nselect employee_id into v_num from employees where first_name = v_name;\nend;"
     }
    ],
    "choices": [
